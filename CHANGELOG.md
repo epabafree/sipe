@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.37.0
+
+Added XAT 2022 (100 questions) and the QA & DI section of XAT 2021 (28 questions), with 21 set cards, under `07 XAT ▸ Papers`. The 2021 paper card is titled as a QA & DI section.
+
+- XAT 2022, QA Q56–58: the five-university enrolment chart is redrawn with every value labelled, and the set solution works through the four clues.
+- XAT 2022, QA Q59–61: the broken-pencil frequency chart is redrawn.
+- XAT 2022, QA Q62–64: the six candidates’ answers are given as a phone-width table (one row per question), and the set solution gives the unique answer key.
+- XAT 2022, QA Q66–68: the ten-day candlestick chart is redrawn, with open, close and high tabulated in the set solution.
+- XAT 2022, GK: the five-item matching questions are given as two lists (P–T and I–V).
+- XAT 2022, VALR: the two poems are set out line by line.
+- XAT 2021, QA Q10 and Q12–14: the magic square and the incentive scheme are given as tables.
+- XAT 2021, QA Q22–24: the patients’ height–weight–age bubble chart is redrawn.
+- Formulas in both papers are typeset as maths.
+
 ## v0.36.0
 
 Added XAT 2024 and XAT 2023: 201 questions (52 VALR, 43 DM, 56 QA & DI, 50 GK) and 35 set cards. XAT now has its own top-level branch, `07 XAT ▸ Papers`, and the four papers already added move there from `06 Papers & Mocks`.

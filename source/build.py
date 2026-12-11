@@ -400,7 +400,7 @@ def main():
         # keep the paper's own section order
         secs.sort(key=lambda s: min(q["qno"] for q in xq if q["section"] == s))
         full = {s: sum(1 for q in xq if q["section"] == s) for s in secs}
-        xdata = json.dumps({"title": f"{xat_name(xy)} · {len(xq)} questions", "full": full, "questions": xq, "order": secs,
+        xdata = json.dumps({"title": f"{xat_name(xy)}{' · QA & DI section' if secs == ['XQA'] else ''} · {len(xq)} questions", "full": full, "questions": xq, "order": secs,
                             "secn": {s: SECN[s] for s in secs}, "scheme": XAT_SCHEME}, ensure_ascii=False).replace("<", "\\u003c")
         add(f"{D_XAT}::{xy}", M_MOCK, [f"XAT{xy}", xat_name(xy), xdata], ["Card::Mock", "Source::XAT", f"Paper::XAT_{xy}"],
             f"xat-{xy}", 47_000_000 + (2100 - xy), "mock")

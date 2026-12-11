@@ -78,7 +78,7 @@ class Xat:
         m = re.match(r"\s*((?:Read|Go through) the (?:following|information|poem)[^\n]*?(?:follows?|follow)\.?)\s*(?:\n|Comprehension:)", context)
         if m:
             directions = directions or m.group(1); context = context[m.end():]
-        context = re.sub(r"^\s*Comprehension:\s*\n", "", context)
+        context = re.sub(r"^\s*Comprehension:\s*", "", context)
         if sec == "DM": concept = (concept or "") + DM_METHOD
         self.groups[gid] = dict(sid=f"XAT{self.year}_P_{sec}_{a:03d}", title=title, directions=directions,
                                 context=html(context),

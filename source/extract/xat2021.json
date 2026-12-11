@@ -1,0 +1,383 @@
+{
+ "year": 2021,
+ "q": {
+  "1": {
+   "sec": "XQA",
+   "q": "If where m and n are positive real numbers, then which of the following must be true?",
+   "opts": [
+    "1\n\n​ = n 1 1\n\n​ + m",
+    "m = n",
+    "m + 2 n = 2 1",
+    "1\n\n​ = n 1 2\n\n​ + m",
+    "No values of m and n can satisfy the given equation"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "2": {
+   "sec": "XQA",
+   "q": "Mr. Jose buys some eggs. After bringing the eggs home, he finds two to be rotten and throws them away. Of the remaining eggs, he puts five-ninth in his fridge, and brings the rest to his mother’s house. She cooks two eggs and puts the rest in her fridge. If her fridge cannot hold more than five eggs, what is the maximum possible number of eggs bought by Mr. Jose?",
+   "opts": [
+    "9",
+    "17",
+    "11",
+    "20",
+    "29"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "3": {
+   "sec": "XQA",
+   "q": "Mohan has some money (₹M) that he divides in the ratio of 1:2. He then deposits the smaller amount in a savings scheme that offers a certain rate of interest, and the larger amount in another savings scheme that offers half of that rate of interest. Both interests compound yearly. At the end of two years, the total interest earned from the two savings schemes is ₹830. It is known that one of the interest rates is 10% and that Mohan deposited more than ₹1000 in each saving scheme at the start. What is the value of M?",
+   "opts": [
+    "7500",
+    "6000",
+    "To solve this, the other interest rate must also be given.",
+    "4500",
+    "12000"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "4": {
+   "sec": "XQA",
+   "q": "A small store has five units of a new phone model in stock: two white, two black, and one red. Three customers arrive at the shop to buy a unit each. Each one has a pre- determined choice of the colour and will not buy a unit of any other colour. All the three customers are equally likely to have chosen any of the three colours. What is the probability that the store will be able to satisfy all the three customers?",
+   "opts": [
+    "​5 4",
+    "​9 7",
+    "​3 2",
+    "​9 8",
+    "​3 1"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "5": {
+   "sec": "XQA",
+   "q": "At any point of time, let x be the smaller of the two angles made by the hour hand with the minute hand on an analogue clock (in degrees). During the time interval from 2:30 p.m. to 3:00 p.m., what is the minimum possible value of x?",
+   "opts": [
+    "45",
+    "105",
+    "90",
+    "0",
+    "75"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "6": {
+   "sec": "XQA",
+   "q": "One third of the buses from City A to City B stop at City C, while the rest go non-stop to City B. One third of the passengers, in the buses stopping at City C, continue to City B, while the rest alight at City C. All the buses have equal capacity and always start full from City A. What proportion of the passengers going to City B from City A travel by a bus stopping at City C? ​7 1",
+   "opts": [
+    "​9 1",
+    "​3 1",
+    "​9 7",
+    "​9 4",
+    ""
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "7": {
+   "sec": "XQA",
+   "q": "Rajesh, a courier delivery agent, starts at point A and makes a delivery each at points B, C and D, in that order. He travels in a straight line between any two consecutive points. The following are known: (i) AB and CD intersect at a right angle at E, and (ii) BC, CE and ED are respectively 1.3 km, 0.5 km and 2.5 km long. If AD is parallel to BC, then what is the total distance (in km) that Rajesh covers in travelling from A to D?",
+   "opts": [
+    "10.2",
+    "12",
+    "11.5",
+    "5.5",
+    "18"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "8": {
+   "sec": "XQA",
+   "q": "Let if and 1 if x = 1, -1. Let if and 3 if x = 1. ​ g(x) f(x)\n\nWhat is the minimum possible values of ?",
+   "opts": [
+    "​2 1",
+    "-1",
+    "​4 1",
+    "​3 1",
+    "1"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "9": {
+   "sec": "XQA",
+   "q": "Swati can row a boat on still water at a speed of 5 km/hr. However, on a given river, it takes her 1 hour more to row the boat 12 km upstream than downstream. One day, Swati rows the boat on this river from X to Y, which is N km upstream from X. Then she rows back to X immediately. If she takes at least 2 hours to complete this round trip, what is the minimum possible value of N?",
+   "opts": [
+    "3",
+    "4.8",
+    "2",
+    "3.6",
+    "2.1"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "10": {
+   "sec": "XQA",
+   "q": "Rahul has just made a magic square, in which, the sum of the cells along any row, column or diagonal, is the same number N. The entries in the cells are given as expressions in x, y, and Z. Find N?\n\n[[IMG:p007_4]]",
+   "opts": [
+    "12",
+    "36",
+    "21",
+    "40",
+    "24"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "11": {
+   "sec": "XQA",
+   "q": "On the bank of the pristine Tunga river, a deer and a tiger are joyfully playing with each other. The deer notices that it is 40 steps away from the tiger and starts running towards it. At the same time, the tiger starts running away from the deer. Both run on the same straight line. For every five steps the deer takes, the tiger takes six. However, the deer takes only two steps to cover the distance that the tiger covers in three. In how many steps can the deer catch the tiger?",
+   "opts": [
+    "200",
+    "To solve this, the length of a deer’s step must also be given.",
+    "120",
+    "360",
+    "320"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "12": {
+   "sec": "XQA",
+   "q": "What BEST is known about the team compositions for the projects rated C?",
+   "opts": [
+    "The three teams have two, three and six members respectively.",
+    "All are either two-member or three-member teams.",
+    "All are three-member teams.",
+    "One is the six-member team, the rest are two-member teams.",
+    "All are two-member teams."
+   ],
+   "group": "12-14",
+   "ans": "E"
+  },
+  "13": {
+   "sec": "XQA",
+   "q": "What BEST is known about the team composition for the project rated A*?",
+   "opts": [
+    "A three-member team",
+    "Either a three-member team or the six-member team",
+    "A two-member team",
+    "Either a two-member team or a three-member team",
+    "The six-member team"
+   ],
+   "group": "12-14",
+   "ans": "A"
+  },
+  "14": {
+   "sec": "XQA",
+   "q": "Total amount of money paid for projects rated A (in lakhs of Rupees) is:",
+   "opts": [
+    "19",
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "group": "12-14",
+   "ans": "E"
+  },
+  "15": {
+   "sec": "XQA",
+   "q": "What is the number of happy male shoppers?",
+   "opts": [
+    "10",
+    "15",
+    "5",
+    "20",
+    "40"
+   ],
+   "group": "15-17",
+   "ans": "D"
+  },
+  "16": {
+   "sec": "XQA",
+   "q": "Which among the following is the lowest?",
+   "opts": [
+    "Number of neutral first-time female shoppers",
+    "Number of unhappy first-time female shoppers",
+    "Number of unhappy first-time male shoppers",
+    "Number of neutral first-time male shoppers",
+    "Number of happy returning male shoppers"
+   ],
+   "group": "15-17",
+   "ans": "A"
+  },
+  "17": {
+   "sec": "XQA",
+   "q": "Which among the following cannot be determined uniquely?",
+   "opts": [
+    "The number of first-time happy male shoppers",
+    "The number of returning male shoppers",
+    "All the numbers can be determined uniquely",
+    "The number of returning unhappy female shoppers",
+    "The number of first-time neutral male shoppers"
+   ],
+   "group": "15-17",
+   "ans": "C"
+  },
+  "18": {
+   "sec": "XQA",
+   "q": "The six faces of a wooden cube of side 6 cm are labelled A, B, C, D, E and F respectively. Three of these faces A, B, and C are each adjacent to the other two, and are painted red. The other three faces are not painted. Then, the wooden cube is neatly cut into 216 little cubes of equal size. How many of the little cubes have no sides painted?",
+   "opts": [
+    "125",
+    "135",
+    "91",
+    "108",
+    "100"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "19": {
+   "sec": "XQA",
+   "q": "ABC is a triangle with integer-valued sides AB = 1, BC >1, and CA >1. If D is the mid-point of AB, then, which of the following options is the closest to the maximum possible value of the angle ACD (in degrees)?",
+   "opts": [
+    "15",
+    "30",
+    "45",
+    "75",
+    "60"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "20": {
+   "sec": "XQA",
+   "q": "Find z, if it is known that: a: −y + 2 x = 2 20 y − 3 2x − 2 4z ≥−12\n\nb: and c: x, y and z are all positive integers",
+   "opts": [
+    "Any integer greater than 0 and less than 24",
+    "24",
+    "We need one more equation to find z",
+    "6",
+    "1"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "21": {
+   "sec": "XQA",
+   "q": "An encryption system operates as follows: (k ≤26)\n\nStep 1. Fix a number k .\n\nStep 2. For each word, swap the first k letters from the front with the last k letters from the end in reverse order. If a word contains less than 2k letters, write the entire word in reverse order. Step 3. Replace each letter by a letter k spaces ahead in the alphabet. If you cross Z in the process to move k steps ahead, start again from A. Example: k = 2: zebra --> arbez --> ctdgb.\n\nIf the word “flight” becomes “znmorl” after encryption, then the value of k:",
+   "opts": [
+    "5",
+    "4",
+    "7",
+    "Cannot be determined uniquely from the given information",
+    "6"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "22": {
+   "sec": "XQA",
+   "q": "The average age of the female patients who weigh 50 kg or above is approximately",
+   "opts": [
+    "62",
+    "65",
+    "68",
+    "70",
+    "Cannot be determined from the given data"
+   ],
+   "group": "22-24",
+   "ans": "A"
+  },
+  "23": {
+   "sec": "XQA",
+   "q": "The highest BMI among all patients is approximately",
+   "opts": [
+    "20",
+    "33",
+    "30",
+    "27",
+    "23"
+   ],
+   "group": "22-24",
+   "ans": "D"
+  },
+  "24": {
+   "sec": "XQA",
+   "q": "The BMI of the oldest person considered as normal weight is approximately",
+   "opts": [
+    "20",
+    "25",
+    "22",
+    "24",
+    "19"
+   ],
+   "group": "22-24",
+   "ans": "A"
+  },
+  "25": {
+   "sec": "XQA",
+   "q": "The topmost point of a perfectly vertical pole is marked A. The pole stands on a flat ground at point D. The points B and C are somewhere between A and D on the pole. From a point E, located on the ground at a certain distance from D, the points A, B and C are at angles of 60, 45 and 30 degrees respectively. What is AB : BC : CD?",
+   "opts": [
+    "(3 + ​) : 3 (1 + ​) : 3 1",
+    "(3 − ​) : 3 1 : ( ​ − 3 1)",
+    "1 : 1 : 1",
+    "(3 − ​) : 3 ( ​ − 3 1) : 1",
+    "( ​ − 3 1) : 1 : (3 − ​) 3"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "26": {
+   "sec": "XQA",
+   "q": "Two circles P and Q, each of radius 2 cm, pass through each other’s centres. They intersect at points A and B. A circle R is drawn with diameter AB. What is the area of overlap (in square cm) between the circles R and P?",
+   "opts": [
+    "​ − 3 8π 2 ​3",
+    "​ 3 8π",
+    "​ − 3 13π\n\n​3",
+    "​ − 6 17π 2 ​3",
+    "​ − 6 17π\n\n​3"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "27": {
+   "sec": "XQA",
+   "q": "Four friends, Ashish, Brian, Chaitra, and Dorothy, decide to jog for 30 minutes inside a stadium with a circular running track that is 200 metres long. The friends run at different speeds. Ashish completes a lap exactly every 60 seconds. Likewise, Brian, Chaitra and Dorothy complete a lap exactly every 1 minute 30 seconds, 40 seconds and 1 minute 20 seconds respectively. The friends begin together at the start line exactly at 4 p.m. What is the total of the numbers of laps the friends would have completed when they next cross the start line together ?",
+   "opts": [
+    "43",
+    "36",
+    "They will never be at the start line together again before 4:30 p.m.",
+    "47",
+    "28"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "28": {
+   "sec": "XQA",
+   "q": "Zahir and Raman are at the entrance of a dark cave. To enter this cave, they need to open a number lock. Raman sees a note on a rock: “ ... chest of pure diamonds kept for the smart one ... number has six digits ... second last digit is 2, third last is 4 ... divisible by all prime numbers less than 15 ...”. Excited, Zahir and Raman seek your help: which of these can be the first digit of the six-digit number that will help them open the lock?",
+   "opts": [
+    "5",
+    "3",
+    "9",
+    "1",
+    "4"
+   ],
+   "group": null,
+   "ans": "E"
+  }
+ },
+ "groups": {
+  "12-14": {
+   "sec": "XQA",
+   "text": "Read the following scenario and answer the three questions that follow.\n\nA company awards incentives to its employees for successful project performances. It rates successful project performance in categories A*, A, B, and C. Employees, in solo projects rated A*, A, B, and C, are awarded incentives ₹6 lakh, ₹5 lakh, ₹3 lakh, and ₹1 lakh respectively. When a project has multiple team members, the following scheme is used to award the incentives:\n\n[[IMG:p008_4]]\n\nFor example, for a project rated A, with three members, the team lead gets ₹4 lakh, and the other team members get ₹2.5 lakh each. A project always has a single team lead. Six employees: Altaf, Bose, Chakrabarthi, Dipa, Ernie, and Fatima receive a total of ₹45 lakh in incentives by participating in a total of eight different projects that does not involve any other person. Not all six employees are involved in all eight projects. The following are additionally known about these eight projects: 1. One project involves all six employees. Four projects involve three each, and the rest, two each. 2. Exactly three projects are rated C, for which a total of ₹4.8 lakh is paid. 3. Only one project is rated A*."
+  },
+  "15-17": {
+   "sec": "XQA",
+   "text": "Read the following scenario and answer the three questions that follow.\n\nA quick survey at the end of a purchase at buy again.com asks the following three questions to each shopper: 1. Are you shopping at the website for the first time? (YES or NO) 2. Specify your gender: (MALE or FEMALE) 3. How satisfied are you? (HAPPY, NEUTRAL or UNHAPPY)\n\n240 shoppers answer the survey, among whom 65 are first time shoppers. Furthermore:\n\ni. The ratio of the numbers of male to female shoppers is 1 : 2 while the ratio of the numbers of unhappy, happy and neutral shoppers is 3 : 4 : 5 ii. The ratio of the numbers of happy first-time male shoppers, happy returning male shoppers, unhappy female shoppers, neutral male shoppers, neutral female shoppers and happy female shoppers is 1 : 1 : 4 : 4 : 6 : 6 iii. Among the first-time shoppers, the ratio of the numbers of happy male, neutral male, unhappy female and the remaining female shoppers is 1 : 1 : 1 : 2, while the number of happy first-time female shoppers is equal to the number of unhappy first-time male shoppers"
+  },
+  "22-24": {
+   "sec": "XQA",
+   "text": "Read the following scenario and answer the three questions that follow. The following plot describes the height (in cm), weight (in kg), age (in years) and gender (F for female, M for male) of 20 patients visiting a hospital.\n\n[[IMG:p014_4]]\n\nA person’s body mass index (BMI) is calculated as weight (in kg) divided by squared height (measured in square metres). For example, a person weighing 100 kg and of height 100 cm (1m) will have a BMI of 100. A person with BMI less than or equal to 18.5 is considered as underweight, above 18.5 but less than or equal to 25 as normal weight, above 25 but less than or equal to 30 as overweight, and above 30 as obese."
+  }
+ }
+}
