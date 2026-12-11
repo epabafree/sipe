@@ -20,6 +20,7 @@
         {{#OptionB}}<button type="button" class="opt" data-k="2"><span class="key">2</span><span class="txt">{{OptionB}}</span></button>{{/OptionB}}
         {{#OptionC}}<button type="button" class="opt" data-k="3"><span class="key">3</span><span class="txt">{{OptionC}}</span></button>{{/OptionC}}
         {{#OptionD}}<button type="button" class="opt" data-k="4"><span class="key">4</span><span class="txt">{{OptionD}}</span></button>{{/OptionD}}
+%%OPTE%%
       </div>
       <div class="opt-tip" hidden>Tip: right-click (or long-press on a phone) an option to cross it out.</div>
       <div class="tita">
@@ -48,7 +49,7 @@ SIPE.ready(function () {
   var inp = root.querySelector('#tita-in'), go = root.querySelector('#tita-go');
   var tval = root.querySelector('.tval');
   S.apply(); S.toolbar(root);
-  if (root.getAttribute('data-sec') === 'VARC') { var cb = root.querySelector('[data-act=calc]'); if (cb) cb.style.display = 'none'; }
+  if (['VARC', 'VALR', 'DM', 'GK'].indexOf(root.getAttribute('data-sec')) >= 0) { var cb = root.querySelector('[data-act=calc]'); if (cb) cb.style.display = 'none'; }
 
   function show(v) {
     root.classList.add('locked');
@@ -90,7 +91,7 @@ SIPE.ready(function () {
       else ans.split('|').forEach(function (k) { var sk = box.querySelector('.ao[data-k="' + k + '"]'); if (sk) sk.classList.add('on'); });
     }
     var h = document.querySelector('#ans .concept h4');
-    if (h) h.textContent = { QA: 'Key formula', DILR: 'Key idea', VARC: 'Strategy for this question type' }[root.getAttribute('data-sec')] || 'Key idea';
+    if (h) h.textContent = { QA: 'Key formula', XQA: 'Key formula', DILR: 'Key idea', VARC: 'Strategy for this question type', VALR: 'Strategy for this question type', DM: 'Decision principle', GK: 'Background' }[root.getAttribute('data-sec')] || 'Key idea';
     var wt = document.querySelector('#ans .why-title'), wh = document.querySelector('#ans .why h4');
     if (wt && wh) wh.textContent = wt.textContent;
     var ctx = root.querySelector('.ctx');
@@ -126,7 +127,7 @@ SIPE.ready(function () {
     if (document.getElementById('ans')) return;
     var t = e.target && e.target.tagName;
     if (t === 'INPUT' || t === 'TEXTAREA') return;
-    if (type !== 'TITA' && /^[1-4]$/.test(e.key) && root.querySelector('.opt[data-k="' + e.key + '"]')) { e.preventDefault(); e.stopPropagation(); choose(e.key); }
+    if (type !== 'TITA' && /^[1-5]$/.test(e.key) && root.querySelector('.opt[data-k="' + e.key + '"]')) { e.preventDefault(); e.stopPropagation(); choose(e.key); }
   };
   document.addEventListener('keydown', window.__sipeKey, true);
 });

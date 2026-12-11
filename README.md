@@ -67,6 +67,15 @@ Full-length practice mocks in the CAT pattern, under `06 Papers & Mocks ▸ Simp
 | 2023 · Mock 11 | 24 | 20 | 22 | 66 |
 | 2023 · Mock 12 | 24 | 20 | 22 | 66 |
 
+### XAT
+
+Past XAT papers, under `06 Papers & Mocks ▸ XAT`, one deck per year. XAT questions have five options, and each paper keeps its four sections: Verbal & Logical Ability, Decision Making, Quantitative Ability & Data Interpretation, and General Knowledge. The paper card scores with XAT marking (+1, −0.25 for a wrong answer, no negative marking in GK, and −0.10 for each unanswered question beyond eight in the first three sections). XAT questions are kept out of the CAT decks and topic practice.
+
+| Paper | VALR | DM | QA & DI | GK | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| XAT 2026 | 26 | 21 | 28 | 20 | 95 |
+| XAT 2025 | 26 | 21 | 28 | 20 | 95 |
+
 Alongside the question cards there are set cards (a whole RC passage or DILR set on one card), formula and technique cards, a practice card for each topic area, and a card for each paper with a practice mode and a timed mock.
 
 ## Installing
@@ -87,7 +96,7 @@ sipe
 ├── 03 Quantitative Aptitude                   by year and slot
 ├── 04 Practice by Topic
 ├── 05 Formulas & Concepts
-└── 06 Papers & Mocks                          CAT Papers (one card per paper), Simp Mocks
+└── 06 Papers & Mocks                          CAT Papers (one card per paper), Simp Mocks, XAT
 ```
 
 Every card is tagged (`sipe::Topic::QA::Algebra::Quadratic_Equations`, `sipe::Paper::2023_S1`, `sipe::Format::TITA` and so on), which is what the Study Planner and the topic cards use.

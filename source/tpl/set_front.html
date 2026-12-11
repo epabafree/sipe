@@ -22,7 +22,7 @@ SIPE.ready(function () {
   var isBack = !!document.getElementById('ans');
   var tval = root.querySelector('.tval');
   S.apply(); S.toolbar(root);
-  if (root.getAttribute('data-sec') === 'VARC') { var cb = root.querySelector('[data-act=calc]'); if (cb) cb.style.display = 'none'; }
+  if (['VARC', 'VALR', 'DM', 'GK'].indexOf(root.getAttribute('data-sec')) >= 0) { var cb = root.querySelector('[data-act=calc]'); if (cb) cb.style.display = 'none'; }
   var picks = S.ssGet(K) || {};
   var qs = Array.prototype.slice.call(root.querySelectorAll('.sq'));
 

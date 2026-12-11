@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.35.0
+
+Added XAT 2026 and XAT 2025: 190 questions (52 VALR, 42 DM, 56 QA & DI, 40 GK) and 33 set cards, in a new branch, `06 Papers & Mocks ▸ XAT`.
+
+- Five-option question cards (keys 1–5 to answer), with section colours and headings for VALR, Decision Making, QA & DI and GK. The calculator is hidden outside QA & DI.
+- XAT paper cards: practice and timed modes in the paper's own section order, scored with XAT marking (+1, −0.25 for a wrong answer, none in GK, −0.10 per unanswered question beyond eight in VALR, DM and QA & DI).
+- XAT 2026, QA Q23–25: the four-level employee sunburst is drawn, with the hidden head-counts worked out in the solution.
+- XAT 2026, QA Q26–28: the traders' monthly profit table, one row per month, and the inequalities that fix x, y and z.
+- XAT 2026, QA Q15 and Q19: the two-circle square and the lamp frame are drawn.
+- XAT 2025, QA Q20–22: both dumbbell plots of male and female incomes are drawn, and every city's gap is tabulated in the solution.
+- XAT 2025, QA Q23–25: the five-town road network is drawn to scale with its speed limits.
+- XAT 2025, QA Q26–28: the ratings table and the three complete solutions.
+- Cartoons are described in words; matching questions are given as two lists; formulas are typeset as maths.
+- Every Decision Making and VALR answer comes with a reason for the right option and a note on each wrong one; GK answers carry the fact behind them.
+
 ## v0.34.0
 
 Added Simp Mocks 11 and 12 (2023): 132 questions (48 VARC, 40 DILR, 44 QA) and 16 set cards.

@@ -69,3 +69,5 @@ details.pl-more[open] > summary{margin-bottom:10px}
 .chips{margin:2px 0 4px}
 .src{font-size:12.5px; color:var(--accent); font-weight:600; letter-spacing:.01em; margin-bottom:8px}
 .toolnote{font-size:12.5px; color:var(--muted); margin:10px 4px}
+
+.meta .sec.VALR{color:var(--varc)} .meta .sec.DM{color:#8a5a12} .meta .sec.XQA{color:var(--qa)} .meta .sec.GK{color:#3b6aa8}

@@ -25,16 +25,30 @@ MOCK_FULL = {"VARC": 24, "DILR": 20, "QA": 22}
 def mock_name(m): return f"{MOCK_ONE} {m % 100} ({m // 100})"
 def mock_deck(m): return f"{D_PAPERS}::{MOCK_SERIES}::{m // 100}::Mock {m % 100:02d}"
 def mock_qid(m): return f"SM{m % 100:02d}" if m // 100 == 2023 else f"SM{m // 100 % 100}-{m % 100:02d}"
-def q_paper(q): return mock_name(q["mock"]) if q.get("mock") else paper_name(q["year"], q["slot"])
-def q_ptag(q): return f"Paper::{MOCK_TAG}_{q['mock'] // 100}_{q['mock'] % 100:02d}" if q.get("mock") else f"Paper::{q['year']}_S{q['slot']}"
-SECN = {"VARC": "Verbal Ability & Reading Comprehension", "DILR": "Data Interpretation & Logical Reasoning", "QA": "Quantitative Aptitude"}
-SEC_ORDER = {"VARC": 0, "DILR": 1, "QA": 2}
+def xat_name(y): return f"XAT {y}"
+def q_paper(q): return xat_name(q["xat"]) if q.get("xat") else mock_name(q["mock"]) if q.get("mock") else paper_name(q["year"], q["slot"])
+def q_ptag(q):
+    if q.get("xat"): return f"Paper::XAT_{q['xat']}"
+    return f"Paper::{MOCK_TAG}_{q['mock'] // 100}_{q['mock'] % 100:02d}" if q.get("mock") else f"Paper::{q['year']}_S{q['slot']}"
+SECN = {"VARC": "Verbal Ability & Reading Comprehension", "DILR": "Data Interpretation & Logical Reasoning", "QA": "Quantitative Aptitude",
+        "VALR": "Verbal & Logical Ability", "DM": "Decision Making", "XQA": "Quantitative Ability & Data Interpretation", "GK": "General Knowledge"}
+SEC_ORDER = {"VARC": 0, "DILR": 1, "QA": 2, "VALR": 3, "DM": 4, "XQA": 5, "GK": 6}
+XAT_ORDER = ["VALR", "DM", "XQA", "GK"]
+# XAT marking: +1, −0.25 for a wrong answer (none in GK), −0.10 for each unanswered question beyond 8 in Part 1.
+XAT_SCHEME = {"right": 1, "wrong": -0.25, "noNeg": ["GK"], "freeSkips": 8, "skip": -0.10, "skipSecs": ["VALR", "DM", "XQA"],
+              "name": "XAT-style", "exam": "XAT pacing",
+              "rule": "<b>+1</b> for a correct answer, <b>−0.25</b> for a wrong one (no penalty in General Knowledge), and <b>−0.10</b> for every unanswered question beyond 8 in the first three sections",
+              "mins": {"VALR": 55, "DM": 55, "XQA": 60, "GK": 10}}
 
 def rd(p): return open(os.path.join(HERE, "tpl", p), encoding="utf-8").read()
 COMMON, TOOLBAR = rd("common.js"), rd("toolbar.html")
 CSS = rd("style.css") + "\n" + rd("extra.css") + "\n" + rd("mock.css")
+OPTE = '        {{#OptionE}}<button type="button" class="opt" data-k="5"><span class="key">5</span><span class="txt">{{OptionE}}</span></button>{{/OptionE}}'
+AOE = '        {{#OptionE}}<span class="ao" data-k="5"><span class="num">5</span>{{OptionE}}</span>{{/OptionE}}'
+FIVE = False
 def tpl(name):
     s = rd(name).replace("%%COMMON%%", COMMON).replace("%%TOOLBAR%%", TOOLBAR)
+    s = s.replace("%%OPTE%%", OPTE if FIVE else "").replace("%%AOE%%", AOE if FIVE else "")
     # Anki treats {{ }} as field markers — make sure no code accidentally contains them
     bad = [m for m in re.findall(r"\{\{([^}]*)\}\}", s) if not re.fullmatch(r"[#/^]?[A-Za-z]+", m)]
     assert not bad, (name, bad)
@@ -63,6 +77,11 @@ M_PLAN = model(1841100005, "sipe · Study Planner", PLAN_FIELDS, "planner_front.
 M_MOCK = model(1841100006, "sipe · Mock Test", MOCK_FIELDS, "mock_front.html", "{{FrontSide}}")
 TOPIC_FIELDS = ["TopicID", "Title", "SectionName", "DataJSON"]
 M_TOPIC = model(1841100007, "sipe · Topic Practice", TOPIC_FIELDS, "topic_front.html", "{{FrontSide}}")
+# XAT questions have five options: their own note type, so the CAT one stays unchanged.
+Q5_FIELDS = Q_FIELDS[:15] + ["OptionE"] + Q_FIELDS[15:]
+FIVE = True
+M_Q5 = model(1841100008, "sipe · Question (5 options)", Q5_FIELDS, "q_front.html", "q_back.html")
+FIVE = False
 
 # Top-level layout. Numbers keep the decks in this order in every Anki app.
 D_START = f"{ROOT}::00 Start Here"
@@ -98,6 +117,11 @@ for base in MOCK_MODULES + ["b3_s2", "b4_s3", "b5_22s1", "b6_22s2", "b7_22s3", "
     except ModuleNotFoundError: continue
     for extra in ("_dilr", "_qa"): importlib.import_module(base + extra)
     SOURCES += P.sources()
+XAT_MODULES = [f"x{y}" for y in range(2017, 2027)]
+for base in XAT_MODULES:
+    try: X = importlib.import_module(base).X
+    except ModuleNotFoundError: continue
+    SOURCES += X.sources()
 QS = []
 for ex, sol, sec, origin in SOURCES:
     for q in ex:
@@ -106,8 +130,9 @@ for ex, sol, sec, origin in SOURCES:
         subtypes = [t.replace("Subtype::", "") for t in q["topic"] if t.startswith("Subtype::")]
         main_topic = [t.split("::", 1)[1] if t.startswith(sec + "::") else t for t in topics]
         q2 = dict(q)
-        q2.setdefault("slot", 1); q2.setdefault("year", YEAR); q2.setdefault("mock", 0)
-        qid = f"{mock_qid(q2['mock'])}-{sec}-{q['qno']:02d}" if q2["mock"] else f"{q2['year']}-S{q2['slot']}-{sec}-{q['qno']:02d}"
+        q2.setdefault("slot", 1); q2.setdefault("year", YEAR); q2.setdefault("mock", 0); q2.setdefault("xat", 0)
+        if q2["xat"]: qid = f"XAT{q2['xat']}-{sec}-{q['qno']:03d}"
+        else: qid = f"{mock_qid(q2['mock'])}-{sec}-{q['qno']:02d}" if q2["mock"] else f"{q2['year']}-S{q2['slot']}-{sec}-{q['qno']:02d}"
         q2.update(qid=qid, hint=s.get("hint", ""), solution=s["solution"],
                   shortcut=s.get("shortcut", ""), concept=s.get("concept", ""), why=s.get("why", ""),
                   setsol=s.get("setsol", ""), topics=main_topic, subtypes=subtypes)
@@ -121,12 +146,15 @@ for ex, sol, sec, origin in SOURCES:
             q2["context"] = ex_dilr.CONTEXT
         q2["concept"] = stack(q2["concept"])
         QS.append(q2)
-QS.sort(key=lambda q: (q["mock"], q["year"], q["slot"], SEC_ORDER[q["section"]], q["qno"]))
-PYQ = [q for q in QS if not q["mock"]]
+QS.sort(key=lambda q: (q["mock"], q["xat"], q["year"], q["slot"], 0 if q["xat"] else SEC_ORDER[q["section"]], q["qno"]))
+PYQ = [q for q in QS if not q["mock"] and not q["xat"]]
+XQS = [q for q in QS if q["xat"]]
 assert len({q["qid"] for q in QS}) == len(QS)
 
 def q_tags(q):
-    if q["mock"]:
+    if q["xat"]:
+        t = ["Card::Question", f"Section::{q['section']}", "Source::XAT", q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
+    elif q["mock"]:
         t = ["Card::Question", f"Section::{q['section']}", f"Source::{MOCK_TAG}", q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
     else:
         t = ["Card::Question", f"Section::{q['section']}", f"Year::{q['year']}", q_ptag(q), f"Slot::{q['slot']}",
@@ -137,10 +165,11 @@ def q_tags(q):
     return [tagify(x) for x in t]
 
 def q_fields(q):
-    o = (q["options"] + ["", "", "", ""])[:4]
+    n = 5 if q["xat"] else 4
+    o = (q["options"] + [""] * 5)[:n]
     topic = "  ·  ".join(label(x, q["section"]) for x in q["topics"])
     return [q["qid"], q["section"], SECN[q["section"]], q_paper(q), str(q["qno"]), q["qtype"], q["set_id"], q["set_title"],
-            q["directions"], q["context"].strip(), wrap(q["question"]), o[0], o[1], o[2], o[3], q["answer"], q["hint"],
+            q["directions"], q["context"].strip(), wrap(q["question"])] + o + [q["answer"], q["hint"],
             q["solution"], q["setsol"], q["shortcut"], q["concept"], q["why"], topic, q["difficulty"] + " (estimated)"]
 
 # ---------------- set cards ----------------
@@ -167,7 +196,7 @@ for sid in sorted({q["set_id"] for q in QS if q["set_id"]}, key=lambda s: (s.spl
     f = members[0]
     SETS.append(dict(sid=sid, section=f["section"], title=f["set_title"], directions=f["directions"], context=f["context"].strip(),
                      questions="".join(sq_html(q, i) for i, q in enumerate(members)), answers="".join(sqa_html(q) for q in members),
-                     setsol=f["setsol"], topics=f["topics"], members=members, year=f["year"], slot=f["slot"], mock=f["mock"], first=f))
+                     setsol=f["setsol"], topics=f["topics"], members=members, year=f["year"], slot=f["slot"], mock=f["mock"], xat=f["xat"], first=f))
 
 # ---------------- reference cards ----------------
 # VARC technique cards list every question of their type automatically.
@@ -297,6 +326,10 @@ def main():
     # questions
     for q in QS:
         tags = q_tags(q)
+        if q["xat"]:
+            due = 60_000_000 + (2100 - q["xat"]) * 1000 + q["qno"]
+            add(f"{D_PAPERS}::XAT::{q['xat']}::{SECN[q['section']]}", M_Q5, q_fields(q), tags, q["qid"], due, f"questions_XAT")
+            index.append({"t": tags}); continue
         if q["mock"]:
             due = 50_000_000 + (2100 - q["mock"] // 100) * 10_000 + q["mock"] % 100 * 100 + SEC_ORDER[q["section"]] * 30 + q["qno"]
             dname = f"{mock_deck(q['mock'])}::{SECN[q['section']]}"
@@ -307,14 +340,17 @@ def main():
         index.append({"t": tags})
     # sets
     for i, s in enumerate(SETS):
-        if s["mock"]:
+        if s["xat"]:
+            tags = ["Card::Set", f"Section::{s['section']}", "Source::XAT", q_ptag(s["first"]), f"Set::{s['sid']}"]
+        elif s["mock"]:
             tags = ["Card::Set", f"Section::{s['section']}", f"Source::{MOCK_TAG}", q_ptag(s["first"]), f"Set::{s['sid']}"]
         else:
             tags = ["Card::Set", f"Section::{s['section']}", f"Year::{s['year']}", q_ptag(s["first"]), f"Slot::{s['slot']}", f"Set::{s['sid']}"]
         tags += [f"Topic::{s['section']}::{x}" for x in s["topics"]]
         tags = [tagify(x) for x in tags]
         topic = "  ·  ".join(label(x, s["section"]) for x in s["topics"])
-        sdeck = f"{mock_deck(s['mock'])}::Whole passages and sets" if s["mock"] else f"{D_SEC[s['section']]}::{SET_DECK[s['section']]}"
+        sdeck = (f"{D_PAPERS}::XAT::{s['xat']}::Whole passages and sets" if s["xat"] else
+                 f"{mock_deck(s['mock'])}::Whole passages and sets" if s["mock"] else f"{D_SEC[s['section']]}::{SET_DECK[s['section']]}")
         add(sdeck, M_SET, [s["sid"], s["section"], SECN[s["section"]], q_paper(s["first"]), s["title"], s["directions"], s["context"],
             s["questions"], s["answers"], s["setsol"], topic], tags, "set-" + s["sid"], 20_000_000 + i, "sets")
         index.append({"t": tags})
@@ -357,6 +393,16 @@ def main():
         mdata = json.dumps({"title": ttl, "full": full, "questions": mq}, ensure_ascii=False).replace("<", "\\u003c")
         gk = f"simpmock-{mn % 100:02d}" if mn // 100 == 2023 else f"simpmock-{mn // 100}-{mn % 100:02d}"
         add(mock_deck(mn), M_MOCK, [mock_qid(mn), name, mdata], ["Card::Mock", f"Source::{MOCK_TAG}", q_ptag({"mock": mn})], gk, 45_000_000 + (2100 - mn // 100) * 100 + mn % 100, "mock")
+    for xy in sorted({q["xat"] for q in XQS}, reverse=True):
+        xq = [mock_q(q) for q in XQS if q["xat"] == xy]
+        secs = [s for s in XAT_ORDER if any(q["section"] == s for q in xq)]
+        # keep the paper's own section order
+        secs.sort(key=lambda s: min(q["qno"] for q in xq if q["section"] == s))
+        full = {s: sum(1 for q in xq if q["section"] == s) for s in secs}
+        xdata = json.dumps({"title": f"{xat_name(xy)} · {len(xq)} questions", "full": full, "questions": xq, "order": secs,
+                            "secn": {s: SECN[s] for s in secs}, "scheme": XAT_SCHEME}, ensure_ascii=False).replace("<", "\\u003c")
+        add(f"{D_PAPERS}::XAT::{xy}", M_MOCK, [f"XAT{xy}", xat_name(xy), xdata], ["Card::Mock", "Source::XAT", f"Paper::XAT_{xy}"],
+            f"xat-{xy}", 47_000_000 + (2100 - xy), "mock")
     for pi, (py, pn) in enumerate(sorted({(q["year"], q["slot"]) for q in PYQ}, reverse=True)):
         pq = [q for q in PYQ if (q["year"], q["slot"]) == (py, pn)]
         mq = [{"id": q["qid"], "section": q["section"], "qno": q["qno"], "qtype": q["qtype"], "options": q["options"], "answer": q["answer"],
@@ -386,7 +432,7 @@ def main():
             fh.write("#columns:" + ",".join(["GUID", "Notetype", "Deck", "Tags"] + [f["name"] for f in mdl.fields]) + "\n")
             w = csv.writer(fh, quoting=csv.QUOTE_ALL, lineterminator="\n")
             for r in rr: w.writerow(r)
-    print("papers", sorted({(q["year"], q["slot"]) for q in PYQ}), "mocks", sorted({q["mock"] for q in QS if q["mock"]}), "questions", len(QS), "sets", len(SETS), "refs", len(REF), "->", apkg)
+    print("xat", sorted({q["xat"] for q in XQS}), len(XQS), "papers", sorted({(q["year"], q["slot"]) for q in PYQ}), "mocks", sorted({q["mock"] for q in QS if q["mock"]}), "questions", len(QS), "sets", len(SETS), "refs", len(REF), "->", apkg)
 
 if __name__ == "__main__":
     main()
