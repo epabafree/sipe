@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.36.0
+
+Added XAT 2024 and XAT 2023: 201 questions (52 VALR, 43 DM, 56 QA & DI, 50 GK) and 35 set cards. XAT now has its own top-level branch, `07 XAT ▸ Papers`, and the four papers already added move there from `06 Papers & Mocks`.
+
+- XAT 2024, QA Q14: the two equal circles in the right triangle are drawn.
+- XAT 2024, QA Q18–19 and Q23–25: the expertise counts and the run-rate table are given as phone-width tables.
+- XAT 2023, QA Q71–73: all three well-being graphs are redrawn: GDP against life satisfaction with its log-shaped trend, the four island panels (satisfaction, affect balance, momentary affect, monetization box plots) and the thirteen-activity radar for each island.
+- XAT 2023, QA Q74–76: the Covid age–gender table, with unknown-gender counts and shares worked out in the set solution.
+- XAT 2023, DM Q33–35: the nine-activity network is drawn and the optimistic, pessimistic and most-likely times are tabulated.
+- Formulas in both papers are typeset as maths; long expressions are split across lines to fit a phone.
+- Every Decision Making set now ends with a short method note on reading the case and eliminating options.
+
 ## v0.35.1
 
 - XAT 2025, QA Q23–25 and DM Q32–34: town, character and firm names are as set in the paper, and the road-network figure is labelled to match.

@@ -1,0 +1,1401 @@
+{
+ "year": 2023,
+ "q": {
+  "1": {
+   "sec": "VALR",
+   "q": "Read the following statements. The leave policy is bound to be unpopular either with the management or among workers. If the leave policy is unpopular with the management, it should be modified. We should adopt a new policy if it is unpopular with workers. If the above statements are true, which one of the following MUST also be true?",
+   "opts": [
+    "We should attempt to popularize the leave policy among either the management or workers.",
+    "We should modify the leave policy only if this will not reduce its popularity among workers",
+    "If the leave policy is popular with the management, then we should adopt a new policy",
+    "We should modify the leave policy if modification will not reduce its popularity with the management.",
+    "If the leave policy is popular among workers, then we should adopt a new policy"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "2": {
+   "sec": "VALR",
+   "q": "Arrange the following into a meaningful sequence: 1. I’m not sure when I first became aware of the Singularity. 2. In the almost half century that I've immersed myself in computer and related technologies, I've sought to understand the meaning and purpose of the continual upheaval that I have witnessed at many levels. 3. Gradually, I've become aware of a transforming event looming in the first half of the twenty first century. 4. I'd have to say it was a progressive awakening. 5. Just as a black hole in space dramatically alters the patterns of matter and energy accelerating toward its event horizon, this impending Singularity in our future is increasingly transforming every institution and aspect of human life, from sexuality to spirituality.",
+   "opts": [
+    "3,1,2,4,5",
+    "1,3,4,5,2",
+    "4,3,1,5,2",
+    "1,2,3,4,5",
+    "4,1,2,3,5"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "3": {
+   "sec": "VALR",
+   "q": "Read the following passage and answer the question that follows. More people signed up for Harvard’s online courses in a year, for example, than have attended the university in its 377 years of existence. In the same spirit, there are more unique visits each month to the WebMD network, a collection of health websites, than to all the doctors working in the United States. In the legal world, three times as many disagreements each year amongst eBay traders are resolved using ‘online dispute resolution’ than there are lawsuits filed in the entire US court system. On its sixth birthday, the Huffington Post had more unique monthly visitors than the website of the New York Times, which is almost 164 years of age. The British tax authorities use a fraud-detection system that holds more data than the British Library (which has copies of every book ever published in the UK). In 2014, the US tax authorities received electronic tax returns from almost 48 million people who had used online tax preparation software\n\nrather than a tax professional to help them. The architectural firm Gramazio & Kohler used a group of autonomous flying robots to assemble a structure out of 1500 bricks. The consulting firm Accenture has 750 hospital nurses on its staff, while Deloitte, founded as an audit practice 170 years ago, now has over 200,000 professionals and its own full-scale corporate university set in a 700,000-square-foot campus in Texas. The author of the above paragraph is trying to conclude something by citing different pieces of evidence. What could the author be trying to prove?",
+   "opts": [
+    "How new organizational forms are emerging",
+    "How automation is taking away jobs traditionally done by humans.",
+    "How professionals are getting replaced by technology",
+    "How old firms are dying.",
+    "What old firms can do to survive.\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "4": {
+   "sec": "VALR",
+   "q": "When facing various challenges, people in today’s digital world heavily rely on private, online information- seeking behaviour. Individuals who experience depression will often attempt to understand their predicament and seek remedy by searching the Internet for depression-related information and treatment. A recent report says that there exists evidence of many searches comprising the word depression, during and just after the elections, in country Y. So, it can be concluded that the election is experienced by many people in country Y as a truly psychologically traumatizing event—and as such as being potentially depressionogenic. Which of the following statements MOST seriously weakens the conclusion drawn in the passage?",
+   "opts": [
+    "Election is a festival in some countries, people happily choose their leader by casting votes.",
+    "A survey in country Y shows that an election can cause a significant increase in the average level of depression.",
+    "Depression-related advertisements are on the rise during and just after the election in country Y.",
+    "Many people do not use the Internet in country X.",
+    "Per day sale of anti-depression drugs is constant across the years in country Y."
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "5": {
+   "sec": "VALR",
+   "q": "Read the following sentences carefully. 1. The boss accused her employee for stealing information. 2. The boss had better discuss the issue with the employee concerned. 3. The India of 2022 is very different from the India of 1947. 4. The government is committed to providing people with food. 5. He is good in playing the piano. From the following, identify the option with INCORRECT sentences.",
+   "opts": [
+    "1, 2",
+    "4, 5",
+    "1, 5",
+    "2, 3",
+    "3, 4"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "6": {
+   "sec": "VALR",
+   "q": "Read the following passage and answer the question that follows. As a generation, we are rethinking what we are to others. Our technological prowess has become a wireless lifeline for others. Some of us apply ourselves to innovation: hackathons and other forms of technological creativity. Our families look to us to know how to use technology both to waste time and to make meaning. Some of us set up Facetime for those denied face-to-face time. We show them it will be OK, that digital relationships are real relationships - though in fact we are not always sure. Which of the following will be the most MEANINGFUL conclusion of the passage?",
+   "opts": [
+    "Technological advancement helps society derive meaning from work",
+    "The Pandemic has increased societal dependence on technology",
+    "Technology is destroying families and communities",
+    "Technology usage has changed social relations for this generation",
+    "Change is the only constant in life, so people must embrace technology"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "7": {
+   "sec": "VALR",
+   "q": "Read the following sentences carefully. 1. The exam will begin from 2:00 p.m. on January 8th. 2. While entering into the college building, he saw the statue of Mahatma Gandhi. 3. The government has entered into a discussion with the local bodies for keeping the streets clean. 4. I will start my world tour from Sri Lanka. 5. Amitabh Bacchan is married with Jaya Bacchan 6. I have been working on this project for three weeks.\n\nFrom the following, choose the option having all the CORRECT sentences.",
+   "opts": [
+    "4, 5, 6",
+    "3, 4, 6",
+    "1, 2, 5",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "8": {
+   "sec": "VALR",
+   "q": "Arrange the following into a meaningful sequence: 1. Our knowledge about life developed over the centuries thanks to the many philosophers, physicists, chemists and biologists, who examined such complex matters according to their different points of view. 2. Out of this long history, I wish to quote here only one date, the year 1953. 3. In that year, Miller and Urey carried out their famous experiment about the primordial universal soup, whose foundations had already been expounded by the Russian chemist Alexandre Oparin in 1924. 4. From a mixture of five gases, methane, ammonia, carbon dioxide, hydrogen and water vapor, and an electric discharge as the source of energy, complex molecules were produced, including amino acids.",
+   "opts": [
+    "1,4,2,3",
+    "1,3,4,2",
+    "2,3,1,4",
+    "3,1,2,4",
+    "1,2,3,4"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "9": {
+   "sec": "VALR",
+   "q": "Fill up the blanks with appropriate words. Oil painting did to appearance what capital did to social____________. It reduced everything to the __________of objects. Everything became __________because everything became a commodity. All reality was mechanically__________ by its materiality",
+   "opts": [
+    "Construction, minuteness, commercial, evaluated",
+    "Relations, equality, exchangeable, measured",
+    "Setup, understanding, useless, identified",
+    "Reality, randomness, saleable, located",
+    "Justice, level, expensive, understood"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "10": {
+   "sec": "VALR",
+   "q": "Read the following excerpt carefully. In the future, hydrogen may form a significant part of our energy systems. Today it is mostly used in oil refineries and fertiliser but in the future hydrogen could power our cars, heat our homes, and fuel industry. A recent McKinsey study suggested that in less than 25 years, hydrogen could account for 18% of global energy consumption and reduce carbon dioxide emissions from current levels by some 6 gigatons…. Which of the following sentences will MOST logically complete the above excerpt?",
+   "opts": [
+    "The impact of such a change in the energy system would be huge, potentially generating $2,500 billion in revenue globally and creating more than 30 million jobs.",
+    "Germany unsuccessfully experimented with trains fuelled by hydrogen.\n\nHydrogen can be made through reformation, electrolysis, or pyrolysis, comes labelled in different colours from simple green to more complicated turquoise, can be stored as a gas, cryogenic liquid, converted to ammonia or even borane and then finally made useful through a fuel cell, engine, or burner.",
+    "",
+    "Despite the potential, 90% of the general population knew nothing about hydrogen technology.",
+    "Earlier, experts thought that hydrogen fuel would be too expensive"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "11": {
+   "sec": "VALR",
+   "q": "Which of the following sentences have the CORRECT usage of punctuation?",
+   "opts": [
+    "Italy is famous for its composers and musicians. France, for its chefs and philosophers. Poland for its mathematicians and logicians.",
+    "Italy is famous for its composers and musicians, France, for its chefs and philosophers, Poland for its mathematicians and logicians.",
+    "Italy is famous for their composers and musicians; France, for their chefs and philosophers; Poland for their mathematicians and logicians",
+    "Italy is famous for their composers and musicians; France, for their chefs and philosophers; Poland for their mathematicians and logicians.",
+    "Italy is famous for its composers and musicians, France, for its chefs and philosophers, and Poland, for its mathematicians and logicians."
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "12": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows. The fundamental laws that govern the smallest constituents of matter and energy, when applied to the Universe over long enough cosmic timescales, can explain everything that will ever emerge. This means that the formation of literally everything in our Universe, from atomic nuclei to atoms to simple molecules to complex molecules to life to intelligence to consciousness and beyond, can all be understood as something that emerges directly from the fundamental laws underpinning reality, with no additional laws and forces. Which of the following can be BEST inferred from the paragraph above?",
+   "opts": [
+    "Everything in the Universe fundamentally occurs randomly.",
+    "Fundamental laws undergo a change from atom to the Universe.",
+    "Fundamental laws operating in the Universe and in an atom are the same.",
+    "All phenomena in the Universe are fundamentally dependent on long cosmic timescales.",
+    "All phenomena in the Universe fundamentally occur spontaneously"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "13": {
+   "sec": "VALR",
+   "q": "What does the author mean by “Thus, interpretation is notfia gesture of mind situated in some timeless realm of capabilities?”",
+   "opts": [
+    "Interpretation is being evaluative of the meaning created by an authority.",
+    "Interpretation is an act of mind which is situated in a changeless domain.",
+    "Interpretation is about erecting another meaning on top of the literal one.",
+    "Interpretation is act of understanding, developed by timeless experts.",
+    "Interpretation is about revisiting and reinventing meanings."
+   ],
+   "group": "13-15",
+   "ans": "E"
+  },
+  "14": {
+   "sec": "VALR",
+   "q": "According to the passage, which of the following is NOT an act of interpretation?",
+   "opts": [
+    "Searching for underlying themes in a historical document",
+    "Finding underlying causes of a social evil described in a book",
+    "Labelling a text as blasphemous",
+    "Critical appreciation of a literary text",
+    "Investigating class-conflict in Charles Dicken’s novels"
+   ],
+   "group": "13-15",
+   "ans": "C"
+  },
+  "15": {
+   "sec": "VALR",
+   "q": "Which of the following BEST differentiates manifest content from the latent content?",
+   "opts": [
+    "Manifest content is apparent whereas latent content is hidden",
+    "Manifest content is loaded whereas latent content is elusive",
+    "Manifest content is natural whereas latent content is cultural",
+    "Manifest content is obscure whereas latent content is lucid",
+    "Manifest content is a superset whereas latent content is a subset"
+   ],
+   "group": "13-15",
+   "ans": "A"
+  },
+  "16": {
+   "sec": "VALR",
+   "q": "According to the passage, in regard to time, which of the following statements gives the BEST reason for procrastination?",
+   "opts": [
+    "Time is estimated according to the new task",
+    "Time is taken as linear in the task",
+    "Time is not planned according to the task",
+    "Time is underestimated for a particular task",
+    "Time is not taken into account"
+   ],
+   "group": "16-18",
+   "ans": "D"
+  },
+  "17": {
+   "sec": "VALR",
+   "q": "Which of the following statements can be BEST inferred from the passage about procrastination?",
+   "opts": [
+    "It is a success of self-regulation and planning.",
+    "It is a mistake that happens due to myopic vision and linear thinking.",
+    "It is an act against our own interests because of our ignorance.",
+    "It is a tendency of postponing the present work to the future.",
+    "It is an irrational delay of task despite potentially negative consequences."
+   ],
+   "group": "16-18",
+   "ans": "C"
+  },
+  "18": {
+   "sec": "VALR",
+   "q": "Which of the following is the meaning that comes CLOSEST to “our memory for the intensity of visceral rewards is deficient” as suggested by Loewenstein?",
+   "opts": [
+    "Our brain does not differentiate memories of different rewards we get by procrastinating.",
+    "Our brain does not support us with memories which can stop us from procrastinating further.",
+    "Our brain partially captures the memory of rewards we get by procrastination.",
+    "Our brain does not support us in recalling intense memories while procrastinating further.",
+    "Our brain does not capture the intensity of pleasure we get by procrastination."
+   ],
+   "group": "16-18",
+   "ans": "B"
+  },
+  "19": {
+   "sec": "VALR",
+   "q": "Which of the following BEST captures the theme of the poem?",
+   "opts": [
+    "The poem is exploring the lives of the rich and the poor",
+    "The poem is examining a loss of trust between old friends",
+    "The poem is meaninglessly brooding over the past",
+    "The poem is analysing a person’s past and present",
+    "The poem is celebrating success and moaning losses"
+   ],
+   "group": "19-20",
+   "ans": "D"
+  },
+  "20": {
+   "sec": "VALR",
+   "q": "Which of the following statements BEST interprets the lines “He doesn’t see you as a story, though/He feels you as his atmosphere”?",
+   "opts": [
+    "You are haunted by your past",
+    "You are larger than life",
+    "You are not a narrative of the past",
+    "Your present subsumes your past",
+    "You are an extension of the past"
+   ],
+   "group": "19-20",
+   "ans": "D"
+  },
+  "21": {
+   "sec": "VALR",
+   "q": "According to the passage, which of the following will be closest to the idea of hyper-object?",
+   "opts": [
+    "How temperature fluctuates because of seasons.",
+    "How regular exercise makes our body healthy.",
+    "How hard work leads to better grades for students.",
+    "How the Earth, over centuries, takes less time to revolve around the Sun.",
+    "How a technology company contributed to the development of a mobile phone technology."
+   ],
+   "group": "21-23",
+   "ans": "D"
+  },
+  "22": {
+   "sec": "VALR",
+   "q": "Based on the passage, which of the following is NOT an example of human-centric statement?",
+   "opts": [
+    "We should respect nature for its inherent intelligence.",
+    "We should use natural resources for economic growth.",
+    "We should plant trees as they provide us with Oxygen.",
+    "We should preserve nature for our future generations.",
+    "We should not cut trees as it causes excessive floods, destroying crops and human habitats."
+   ],
+   "group": "21-23",
+   "ans": "A"
+  },
+  "23": {
+   "sec": "VALR",
+   "q": "Which of the following statement(s) is NOT in consonance with the author’s views, as expressed in the passage? 1. Patents should be respected. 2. Trading of shares on the free stock markets should be promoted. 3. Building a beautiful resort on a hilltop.",
+   "opts": [
+    "1 & 3 only",
+    "3 only",
+    "1, 2 & 3",
+    "1 & 2 only",
+    "2 & 3 only"
+   ],
+   "group": "21-23",
+   "ans": "C"
+  },
+  "24": {
+   "sec": "VALR",
+   "q": "According to the passage, which of the following is NOT associated with bad storytelling in a society?",
+   "opts": [
+    "It’s inability to create a future image that is positive and flourishing.",
+    "They were written before 21st Century.",
+    "It cannot stop bickering.",
+    "It is inclusive.",
+    "Its ability to create a compelling goal for some sections."
+   ],
+   "group": "24-26",
+   "ans": "D"
+  },
+  "25": {
+   "sec": "VALR",
+   "q": "Which of the following options BEST captures the essence of a GOOD STORY?",
+   "opts": [
+    "Everyone and I are a part of the universe.",
+    "Compared to other nations, our nation has played a special role in progress of humanity.",
+    "Laying of railways led to economic and industrial development of India.",
+    "Life is full of sorrows and only death can provide a solution.",
+    "India has a glorious past, it had 25% share of global economy before arrival of the British"
+   ],
+   "group": "24-26",
+   "ans": "A"
+  },
+  "26": {
+   "sec": "VALR",
+   "q": "Read the following statements: 1. A story without connections and coherence. 2. A story that talks about recreating the past glory. 3. A story may not be factually true. 4. A story that is meaningful and compelling for humanity Which of the above statements can be ASSOCIATED with the meaning of “unreasonable story”, as used in the passage?",
+   "opts": [
+    "1&2",
+    "2&3",
+    "2&4",
+    "1&3",
+    "3&4"
+   ],
+   "group": "24-26",
+   "ans": "E"
+  },
+  "27": {
+   "sec": "DM",
+   "q": "Given the above context, which of the following options will be the BEST recruitment decision for BBS?",
+   "opts": [
+    "Hire B type candidates so that all types of courses can be offered to students",
+    "Don’t recruit and request the existing faculty to develop complementary courses",
+    "Hire C type candidates, as they can teach any course",
+    "Hire A type candidates unconditionally and allow them to teach courses taught by the existing faculty",
+    "Hire A type candidates on a condition that they will have to develop complementary courses."
+   ],
+   "group": "27-29",
+   "ans": "E"
+  },
+  "28": {
+   "sec": "DM",
+   "q": "Suppose the Dean - Academics wanted to reduce future conflicts and political maneuvering to ensure harmony among faculty. Which of the following options will BEST reduce conflicts and politicking amongst the faculty?",
+   "opts": [
+    "Hire B type candidates to teach complementary courses",
+    "Hire C type candidates and allow them to teach all types of courses",
+    "Hire A type candidates to teach existing courses and ask existing faculty to teach new courses",
+    "Hire A type candidates, and let the new as well as existing faculty offer same courses",
+    "Hire B type candidates and allow them to teach all kinds of courses"
+   ],
+   "group": "27-29",
+   "ans": "A"
+  },
+  "29": {
+   "sec": "DM",
+   "q": "Suppose the Dean-Academics wanted to ensure the most efficient utilization of faculty resources. Which of the following hiring decisions will ensure the MOST efficient utilization of faculty resources?",
+   "opts": [
+    "Hire A type candidates and let the new as well as existing faculty teach same courses",
+    "Hire B type candidates to teach complementary courses",
+    "Ask existing faculty to develop complementary courses",
+    "Hire C type candidates and assign them teaching-assistant responsibilities",
+    "Hire A type candidates, capable of developing complementary courses"
+   ],
+   "group": "27-29",
+   "ans": "E"
+  },
+  "30": {
+   "sec": "DM",
+   "q": "From the following, choose the MOST important challenge that Niyabuddin has to overcome to sustain WBLCF.",
+   "opts": [
+    "Getting enough finances and donations",
+    "Paying salaries to employees",
+    "Attracting enough diners",
+    "Having enough cooks and employees",
+    "Preparing only local dishes for diners"
+   ],
+   "group": "30-32",
+   "ans": "A"
+  },
+  "31": {
+   "sec": "DM",
+   "q": "Niyabuddin realised that on some days the food was wasted while on other days diners went back hungry. He sought advice from a consultant friend on how to reduce wastage. The consultant suggested the following: 1. Launch a mobile app so that diners can pre-inform their arrival to WBLCF. 2. Ask diners who enjoy free meal to distribute excess food to hungry on streets 3. Ask diners to eat less as it is good for health 4. Preach people to eat less 5. Ration amount of food to be served to the diners\n\nWhich of the above ideas will not be consistent with the core ethos of WBLCF?",
+   "opts": [
+    "2, 3 & 5",
+    "3, 4 & 5",
+    "1, 3 & 4",
+    "2, 3 & 4",
+    "1, 2 & 3"
+   ],
+   "group": "30-32",
+   "ans": "B"
+  },
+  "32": {
+   "sec": "DM",
+   "q": "Niyabuddin wanted to conserve local recipes that can be used to prepare mouth-smacking dishes for the diners. Which of the following could be the BEST way to conserve local recipes?",
+   "opts": [
+    "Hold a weekly competition for the best local dish and get it judged and documented by local volunteers",
+    "Request a lady once a week in Palakkad to cook food at WBLCF on voluntary basis and document the recipes",
+    "Tie up with one of food delivery partners to help them document the recipes",
+    "Tie-up with the chef of the best restaurant in Palakkad to document recipes",
+    "Ask free diners to contribute towards one recipe for a dish and give them the responsibility to document it"
+   ],
+   "group": "30-32",
+   "ans": "A"
+  },
+  "33": {
+   "sec": "DM",
+   "q": "The expected time to prepare the dish is the weighted average of optimistic, pessimistic and most likely time. Which of the following is the expected wait time for the chef to communicate to the customers?",
+   "opts": [
+    "Approx. 22.0",
+    "Approx. 51.0",
+    "Approx. 47.3",
+    "Approx. 32.3",
+    "Approx. 40.0"
+   ],
+   "group": "33-35",
+   "ans": "D"
+  },
+  "34": {
+   "sec": "DM",
+   "q": "Customer dissatisfaction is the difference of actual waiting time (AWT) and expected waiting time (EWT). AWT is the actual time spent by customer before being served the dish. EWT of the customer is the time communicated by the chef. What is the minimum waiting time (EWT) that the chef should communicate to minimise customer dissatisfaction?",
+   "opts": [
+    "38",
+    "33",
+    "40",
+    "42",
+    "35"
+   ],
+   "group": "33-35",
+   "ans": "A"
+  },
+  "35": {
+   "sec": "DM",
+   "q": "Which of the following is the MOST volatile activity for the chef?",
+   "opts": [
+    "G",
+    "B",
+    "C",
+    "H",
+    "E"
+   ],
+   "group": "33-35",
+   "ans": "A"
+  },
+  "36": {
+   "sec": "DM",
+   "q": "The following arguments were presented to Arti about the candidates with vision impairment: 1.Visually impaired can do some activities better than the normal people and hence complement other employees. 2.Visually impaired can motivate other employees to work harder. 3. Visually impaired can act as a role model for other disadvantaged people in the society 4. Visually impaired can work harder to prove themselves 5. Hiring visually impaired people may enhance organizational reputation which may consequently lead to better sales. 6. Visually impaired have to be paid 20 percent extra salary. From the above arguments, which of the following options indicate that CEO’s apprehensions are misplaced?",
+   "opts": [
+    "1,2,3,4,5 Only",
+    "1,2,3,4,5&6",
+    "1,2,3,4 Only",
+    "1,2,4,6 Only",
+    "1,2,4,5 Only"
+   ],
+   "group": "36-38",
+   "ans": "A"
+  },
+  "37": {
+   "sec": "DM",
+   "q": "Arti wanted to follow the suggestion given by the Board of Governors; however, she was not sure if the company was ready to accommodate candidates with 100 percent visual impairment. Also, the concern of involving such employees in meaningful activities was constantly bothering her. Hence, she constituted a committee to come up with recommendations that would help the company in hiring 100 percent visually impaired employees After two months of deliberations, the committee came up with the following recommendations: 1. Hire visually impaired employees unconditionally as it is any company’s social responsibility 2. Hire visually impaired employees in the activities they can contribute 3. Ensure visually impaired friendly office space, food courts, restrooms, parking etc. 4. Allow guide dogs to assist employees with 100 percent vision impairment in the office premises Which of the following options will BEST allay concerns as well as be fair to all stakeholders?",
+   "opts": [
+    "3 & 4 Only",
+    "2, 3 & 4 Only",
+    "1, 3 & 4 Only",
+    "1 & 3 Only",
+    "1, 2 & 3 Only"
+   ],
+   "group": "36-38",
+   "ans": "B"
+  },
+  "38": {
+   "sec": "DM",
+   "q": "Suresh refuses to be served coffee by visually impaired baristas, but he does believe in donating to the visually impaired. The following statements could explain why Suresh does not want to be served by visually impaired baristas. 1. He thinks that visually impaired are inefficient at serving coffee. 2. His parents have taught him to donate, instead of accepting services from challenged individuals. 3. He believes that his refusal to be served will have adverse consequences. 4. He feels joyous amongst visually impaired; sharing his life and caring for them. From the following, choose the option that BEST explains Suresh’s biased behaviour",
+   "opts": [
+    "1,3,4 Only",
+    "1,2,4 Only",
+    "1,2,3,4",
+    "1,2 Only",
+    "2,3,4 Only"
+   ],
+   "group": "36-38",
+   "ans": "D"
+  },
+  "39": {
+   "sec": "DM",
+   "q": "Which of the following options will have the LEAST negative consequenceon Moonlighting employees?",
+   "opts": [
+    "Employer reducing daily working hours from eight hours to six hours",
+    "Increased family problems because employees will not spend quality time at home",
+    "Poor physical health of employees because of excess work",
+    "Employees's performance may be adversely affected because of over working",
+    "Employer reducing salaries of employees because of Moonlighting"
+   ],
+   "group": "39-40",
+   "ans": "A"
+  },
+  "40": {
+   "sec": "DM",
+   "q": "Mr. Q is an IT professional who works for a small company in Bangalore. His office hours are from 2:00 p.m. to 10:00 p.m.; thus, he wants to utilize his morning time. He thought of taking up extra work; however, he is not sure about the righteousness of his decision. His company does not have any clear policy on Moonlighting. As he is confused, he seeks opinions of the people who work in his industry to understand ethical dimension of Moonlighting. The following opinions are shared with Mr. Q: Opinion 1: Moonlighting is unacceptable since the employer has a complete right over the employee. Opinion 2: Moonlighting is a choice of the employee, and that the employer has no authority over the employee's conduct after office hours. Opinion 3: Moonlighting leads to employee missing out on important organizational work. Opinion 4: While Moonlighting, the employee might unknowingly leak critical information gained from one organization to the other. Opinion 5: It is OK to Moonlight as employers are exploitative and underpay employees. Given the abovementioned opinions, which of the following combinations will BEST help Mr. Q to realize that Moonlighting is unethical?",
+   "opts": [
+    "Opinions 2 & 4",
+    "Opinions 3 & 4",
+    "Opinions 1 & 5",
+    "Opinions 2 & 3",
+    "Opinions 2 & 5"
+   ],
+   "group": "39-40",
+   "ans": "B"
+  },
+  "41": {
+   "sec": "DM",
+   "q": "The CEO was thinking of changing the policy regarding leave, training & promotion. Which of the following will be the MOST efficient course of action for JTF and yet be fair to the employees?",
+   "opts": [
+    "Let supervisors decide on the leave of an employee.",
+    "Let the CEO office decide on promotion but each supervisor will decide on the leave.",
+    "Let the CEO office decide on the leave as well as promotions.",
+    "Let status quo continue",
+    "Let the CEO office decide on leave but supervisors will recommend promotions"
+   ],
+   "group": "41-42",
+   "ans": "E"
+  },
+  "42": {
+   "sec": "DM",
+   "q": "Which of the following policies will be MOST prone to error while selecting deserving and sincere employees?",
+   "opts": [
+    "Outsource all leave decisions to a doctor whose judgment will be final",
+    "Let the CEO office decide on promotions but supervisors will decide on the leave.",
+    "Outsource all leave decisions to a lawyer whose judgement will be final",
+    "Let the CEO office decide on leave but supervisors will recommend the promotion.",
+    "Let the CEO office decide on the leave as well as promotions."
+   ],
+   "group": "41-42",
+   "ans": "B"
+  },
+  "43": {
+   "sec": "DM",
+   "q": "From the following, choose the BEST option that will increase Dhan’s chances of realising her dream of starting a venture?",
+   "opts": [
+    "Hire someone at Rs.10 per day to fetch water for the household",
+    "Request mother to fetch water for the household",
+    "Request mother to pack her own breakfast and lunch",
+    "Request mother to stop working and be a partner in the new venture",
+    "Stop going to the bridge school"
+   ],
+   "group": "43-45",
+   "ans": "D"
+  },
+  "44": {
+   "sec": "DM",
+   "q": "Within two years of establishment, Dhan’s TCS is not only outcompeting its nearest rivals in the slum but has also earned a goodwill for the quality and taste of its products. Hence, it has become famous within the slum as “Dhan Dhana Dhan” brand. Dhan now aspires to expand the reach of her savouries into the metropolitan region. Dhan wishes to scale up her savoury production from 100 kg to 1000 kg per day while maintaining quality. Dhan realizes that her establishment does not have the space for expansion on its own. Which of the following options will BEST help Dhan to scale up production with least investment, tightly control quality, and also protect her business interests?",
+   "opts": [
+    "Buy additional space within the slum and establish own manufacturing unit",
+    "Outsource the production, along with secret recipes, to a mass savoury production unit outside the slum",
+    "Lease space in the metropolitan region and establish a manufacturing unit of TCS",
+    "Stop catering to the slum dwellers and start serving the metropolitan region exclusively",
+    "Provide the savoury dough and preparation instructions to 100 willing women in the slum and co-opt them as business partners"
+   ],
+   "group": "43-45",
+   "ans": "E"
+  },
+  "45": {
+   "sec": "DM",
+   "q": "Dhan with her ingenuity finds a way to scale up her production capacity on her own terms. Though Dhan’s TCS has become the famous “Dhan Dhana Dhan” brand within the slum, it is still unknown to the outside world. Thus, Dhan embarks on the next challenge of creating a market for savouries amongst the masses in the metropolitan region. From the following, choose the BEST option that will help Dhan to sell her products, at the lowest price, to a maximum number of metropolitan customers?",
+   "opts": [
+    "Hire a celebrity who currently endorses a diamond jewellery brand to endorse the “Dhan Dhana Dhand” brand",
+    "Overwhelm the metropolitan residents with digital advertisements on Instagram.",
+    "Engage slum dwellers commuting daily to metropolitan region for work, to sell the products on commission basis",
+    "Hire a few sales executives to sell products of Dhan Dhana Dhan brand",
+    "Reach out to the malls and high-end retail stores in the metropolitan region through a few marketing executives to sell the products"
+   ],
+   "group": "43-45",
+   "ans": "C"
+  },
+  "46": {
+   "sec": "DM",
+   "q": "Fair Consulting was mulling over three interventions to reduce sexual harassment cases in the workplace. They are: 1. Educate employees about the company’s anti-sexual harassment policy 2. Profile employees with a propensity to engage in acts of sexual harassment 3. Discipline sexual offenders Which of the following options will the employees find LEAST ostracizing?",
+   "opts": [
+    "2 & 3",
+    "2 Only",
+    "1 Only",
+    "3 Only",
+    "1 & 2"
+   ],
+   "group": "46-48",
+   "ans": "C"
+  },
+  "47": {
+   "sec": "DM",
+   "q": "The CEO of Fair Consulting wanted the adjudicating committee to reduce the number of errors while deciding on sexual harassment complaints. The employees suggested that the committee could do the following to reduce errors in judgment. 1. Listen to the arguments of both the complainant and the accused together 2. Listen to the arguments of both the complainant and the accused separately 3. Involve a member of women’s commission 4. Take the help of a retired judge 5. Hire a forensic expert to verify evidences\n\nFrom the following, choose the MOST effective sequence that would help the committee to arrive at the right decision.",
+   "opts": [
+    "2, 4, 1",
+    "1, 2, 4",
+    "2, 1 ,5",
+    "2, 3, 4",
+    "1, 2, 3"
+   ],
+   "group": "46-48",
+   "ans": "C"
+  },
+  "48": {
+   "sec": "DM",
+   "q": "Of late, the adjudicating committee received a complaint from a junior female consultant. Her immediate boss cracked a bawdy joke about her in the office tuck shop. When the committee probed the alleged misconduct, they identified an independent witness. She agreed to give her testimony to the committee: however, she was unsure if she would like to be identified either by the complainant or the accused. The convenor of the committee was confused about the stance to be taken on the witness’s concern. Which of the following will be the BEST stance to be taken by the convenor?",
+   "opts": [
+    "The convenor should ensure that the witness identifies herself because both the accused and the complainant must identify themselves.",
+    "The convenor should ensure that witness identify herself as it will ensure that she will not present frivolous proof related to the inquiry",
+    "The convenor should not let witness’s identity be revealed as it might expose her to a threat either from the respondent or the accused.",
+    "The convenor should not allow witness’s identity to be revealed as either the accused or the complainant can use the witness’s arguments to their advantage",
+    "The convenor should not allow witness’s identity to be revealed because complainant can sabotage the inquiry process."
+   ],
+   "group": "46-48",
+   "ans": "C"
+  },
+  "49": {
+   "sec": "XQA",
+   "q": "Amit has forgotten his 4-digit locker key. He remembers that all the digits are positive integers and are different from each other. Moreover, the fourth digit is the smallest and the maximum value of the first digit is 3. Also, he recalls that if he divides the second digit by the third digit, he gets the first digit. How many different combinations does Amit have to try for unlocking the locker?",
+   "opts": [
+    "2",
+    "1",
+    "4",
+    "5",
+    "3\n\n VIDEO SOLUTION\n\n△"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "50": {
+   "sec": "XQA",
+   "q": "Suppose Haruka has a special key in her caculator called delta key: △\n\nRule 1: If the display shows a one-digit number, pressing delta key replace the displayed number with twice its value. Rule 2: If the display shows a two-digits number, pressing delta key replace the displayed number with △\n\nthe number sum of two digits. Suppose Haruka enters the value 1 and then presses delta key repeated. After pressing the key for 68 times, what will be the displayed number?\n\n△",
+   "opts": [
+    "7",
+    "4",
+    "10",
+    "2",
+    "8\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "51": {
+   "sec": "XQA",
+   "q": "Five students appeared for an examination. The average mark obtained by these five students is 40. The maximum mark of the examination is 100, and each of the five students scored more than 10 marks. However, none of them scored exactly 40 marks. Based on the information given, which of the following MUST BE true?",
+   "opts": [
+    "At least, three of them scored a maximum of 40 marks",
+    "At least, three of them scored more than 40 marks",
+    "At least, one of them scored exactly 41 marks",
+    "At most, two of them scored more than 40 marks",
+    "At least, one of them scored less than 40 marks\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "52": {
+   "sec": "XQA",
+   "q": "A painter draws 64 equal squares of 1 square inch on a square canvas measuring 64 square inches. She chooses two squares (1 square inch each) randomly and then paints them. What is the probability that two painted squares have a common side?",
+   "opts": [
+    "​ 2016 112",
+    "​3 1",
+    "​ 100034 512",
+    "​ 97 3",
+    "​ 108 7\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "53": {
+   "sec": "XQA",
+   "q": "The addition of 7 distinct positive integers is 1740. What is the largest possible “greatest common divisor” of these 7 distinct positive integers?",
+   "opts": [
+    "42",
+    "60",
+    "74",
+    "140",
+    "None of the above.\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "54": {
+   "sec": "XQA",
+   "q": "The problem below consists of a question and two statements numbered 1 & 2. You have to decide whether the data provided in the statements are sufficient to answer the question. In a cricket match, three slip fielders are positioned on a straight line. The distance between 1st slip and 2nd slip is the same as the distance between 2nd slip and the 3rd slip. The player X, who is not on the same line of slip fielders, throws a ball to the 3rd slip and the ball takes 5 seconds to reach the player at the 3rd slip. If he had thrown the ball at the same speed to the 1st slip or to the 2nd slip, it would have taken 3 seconds or 4 seconds, respectively. What is the distance between the 2nd slip and the player X? 1. The ball travels at a speed of 3.6 km/hour. 2. The distance between the 1st slip and the 3rd slip is 2 meters.",
+   "opts": [
+    "Statement 1 alone is sufficient to answer the question, but statement 2 alone is not sufficient.",
+    "Statement 2 alone is sufficient to answer the question, but statement 1 alone is not sufficien",
+    "Each statement alone is sufficient",
+    "Both statements together are sufficient, but neither of them alone is sufficient",
+    "Statements 1 & 2 together are not sufficient"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "55": {
+   "sec": "XQA",
+   "q": "Find the value of ​ sin 15 +sin 75 +5 sin 15 sin 75 4 ∘ 4 ∘ 2 ∘ 2 ∘ sin 15 +sin 75 +6 sin 15 sin 75 6 ∘ 6 ∘ 2 ∘ 2 ∘",
+   "opts": [
+    "sin 15 + ∘ sin 75∘",
+    "​5 6",
+    "1",
+    "sin 15 cos 15 ∘ ∘",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "56": {
+   "sec": "XQA",
+   "q": "The problem below consists of a question and two statements numbered 1 & 2. You have to decide whether the data provided in the statements are sufficient to answer the question. Rahim is riding upstream on a boat, from point A to B, at a constant speed. The distance from A to B is 30 km. One minute after Rahim leaves from point A, a speedboat starts from point A to go to point B. It crosses Rahim’s boat after 4 minutes. If the speed of the speedboat is constant from A to B, what is Rahim’s speed in still water? 1. The speed of the speedboat in still water is 30 km/hour. 2. Rahim takes three hours to reach point B from point A.",
+   "opts": [
+    "Statement 1 alone is sufficient to answer the question, but statement 2 alone is not sufficient",
+    "Statement 2 alone is sufficient to answer the question, but statement 1 alone is not sufficient",
+    "Each statement alone is sufficient",
+    "Both statements together are sufficient, but neither of them alone is sufficient",
+    "Statements 1 & 2 together are not sufficient\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "57": {
+   "sec": "XQA",
+   "q": "The Guava club has won 40% of their football matches in the Apple Cup that they have played so far. If they play another n matches and win all of them, their winning percentage will improve to 50. Further, if they play 15 more matches and win all of them, their winning percentage will improve from 50 to 60. How many matches has the Guava club played in the Apple Cup so far? In the Apple Cup matches, there are only two possible outcomes, win or loss; draw is not possible.",
+   "opts": [
+    "50",
+    "40",
+    "30",
+    "Cannot be determined, as the value of n is not given",
+    "60\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "58": {
+   "sec": "XQA",
+   "q": "ABC is a triangle with BC=5. D is the foot of the perpendicular from A on BC. E is a point on CD such that BE=3. The value of is: AB − 2 AE + 2 6CD",
+   "opts": [
+    "5",
+    "10",
+    "14",
+    "18",
+    "21\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "59": {
+   "sec": "XQA",
+   "q": "Jose borrowed some money from his friend at simple interest rate of 10% and invested the entire amount in stocks. At the end of the first year, he repaid 1/5th of the principal amount. At the end of the second year, he repaid half of the remaining principal amount. At the end of third year, he repaid the entire remaining principal amount. At the end of the fourth year, he paid the last three years’ interest amount. As there was no principal amount left, his friend did not charge any interest in the fourth year. At the end of fourth year, he sold out all his stocks. Later, he calculated that he gained Rs. 97500 after paying principal and interest amounts to his friend. If his invested amount in the stocks became double at the end of the fourth year, how much money did he borrow from his friend?",
+   "opts": [
+    "250000",
+    "200000",
+    "150000",
+    "125000",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "60": {
+   "sec": "XQA",
+   "q": "Separately, Jack and Sristi invested the same amount of money in a stock market. Jack’s invested amount kept getting reduced by 50% every month. Sristi’s investment also reduced every month, but in an arithmetic progression with a common difference of Rs. 15000. They both withdrew their respective amounts at the\n\nend of the sixth month. They observed that if they had withdrawn their respective amounts at the end of the fourth month, the ratio of their amounts would have been the same as the ratio after the sixth month. What amount of money was invested by Jack in the stock market?",
+   "opts": [
+    "Rs. 100000",
+    "Rs. 120000",
+    "Rs. 150000",
+    "Rs. 180000",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "61": {
+   "sec": "XQA",
+   "q": "Rajnish bought an item at 25% discount on the printed price. He sold it at 10% discount on the printed price. What is his profit in percentage?",
+   "opts": [
+    "10",
+    "15",
+    "17.5",
+    "20",
+    "None of the above\n\n VIDEO SOLUTION\n\nA = ∣x + 3∣+ ∣x −2∣−∣2x −8∣ ∣A∣"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "62": {
+   "sec": "XQA",
+   "q": "Given . The maximum value of is:",
+   "opts": [
+    "111",
+    "9",
+    "6",
+    "3",
+    "∞\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "63": {
+   "sec": "XQA",
+   "q": "ABC is a triangle and the coordinates of A, B and C are (a, b-2c), (a, b+4c) and (-2a,3c) respectively where a, b and c are positive numbers. The area of the triangle ABC is:",
+   "opts": [
+    "6abc",
+    "9abc",
+    "6bc",
+    "9ac",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "64": {
+   "sec": "XQA",
+   "q": "Let x and y be two positive integers and p be a prime number. If x (x - p) - y (y + p) = 7p, what will be the minimum value of x - y?",
+   "opts": [
+    "1",
+    "3",
+    "5",
+    "7",
+    "None of the above\n\n VIDEO SOLUTION\n\n​ 1+ ​ a ​n 1 1 n = 1, 2, ....., 2008, 2009 a ​ = 1 1 a ​a ​ + 1 2 a ​a ​ + 2 3 a ​ = n+1"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "65": {
+   "sec": "XQA",
+   "q": "Consider for where . Find the value of a ​a ​ + 3 4 ... + a ​a ​ 2008 2009\n\n.",
+   "opts": [
+    "​ 1000 2009",
+    "​ 2008 2009",
+    "​ 2009 2008",
+    "​ 2009 6000",
+    "​ 6000 2008\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "66": {
+   "sec": "XQA",
+   "q": "A non-flying ant wants to travel from the bottom corner to the diagonally opposite top corner of a cubical room. The side of the room is 2 meters. What will be the minimum distance that the ant needs to travel?",
+   "opts": [
+    "6 meters",
+    "(2√2 + 2)\n\nmeters",
+    "2√3\n\nmeters",
+    "2√6\n\nmeters",
+    "2√5\n\nmeters\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "67": {
+   "sec": "XQA",
+   "q": "Raju and Sarita play a number game. First, each one of them chooses a positive integer independently. Separately, they both multiply their chosen integers by 2, and then subtract 20 from their resultant numbers. Now, each of them has a new number. Then, they divide their respective new numbers by 5. Finally, they added their results and found that the sum is 16. What can be the maximum possible difference between the positive integers chosen by Raju and Sarita?",
+   "opts": [
+    "67",
+    "58",
+    "49",
+    "40",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "68": {
+   "sec": "XQA",
+   "q": "ABCD is a trapezoid where BC is parallel to AD and perpendicular to AB. Kindly note that BC< AD. P is a point on AD such that CPD is an equilateral triangle. Q is a point on BC such that AQ is parallel to PC. If the area of the triangle CPD is , find the area of the triangle ABQ. 4 ​ 3",
+   "opts": [
+    "2 ​3",
+    "4 ​3",
+    "4",
+    "8 ​3",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "69": {
+   "sec": "XQA",
+   "q": "A small jar contained water, lime and sugar in the ratio of 90:7:3. A glass contained only water and sugar in it. Contents of both (small jar and glass) were mixed in a bigger jar and the ratio of contents in the bigger jar was 85:5:10 (water, lime and sugar respectively). Find the percentage of water in the bigger jar?",
+   "opts": [
+    "70",
+    "75",
+    "80",
+    "72.5",
+    "85\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "70": {
+   "sec": "XQA",
+   "q": "There are three sections in a question paper and each section has 10 questions. First section only has multiple-choice questions, and 2 marks will be awarded for each correct answer. For each wrong answer, 0.5 marks will be deducted. Any unattempted question in this section will be treated as a wrong answer. Each question in the second section carries 3 marks, whereas each question in the third section carries 5 marks. For any wrong answer or un-attempted question in the second and third sections, no marks will be deducted. A student’s score is the addition of marks obtained in all the three sections. What is the sixth highest possible score?",
+   "opts": [
+    "92.5",
+    "94",
+    "95.5",
+    "95",
+    "None of the above\n\n VIDEO SOLUTION"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "71": {
+   "sec": "XQA",
+   "q": "Which of the following will BEST capture the relationship between GDP (x-axis) and Life Satisfaction (y- axis) of countries?",
+   "opts": [
+    "y = x",
+    "y = x2",
+    "y = log(x)",
+    "y = ​ x21",
+    "y = ex"
+   ],
+   "group": "71-73",
+   "ans": "C"
+  },
+  "72": {
+   "sec": "XQA",
+   "q": "Which of the following, about the four islands, can be BEST inferred from the graphs?",
+   "opts": [
+    "Whenever affect balance increases, satisfaction with life decreases",
+    "Whenever Pleasant activities increase, satisfaction with life decreases",
+    "Whenever Religion increases, satisfaction with life decreases",
+    "Whenever satisfaction with life increases, family also increases",
+    "Index of monetization varies maximum in Niijhum Dwip"
+   ],
+   "group": "71-73",
+   "ans": "E"
+  },
+  "73": {
+   "sec": "XQA",
+   "q": "Which of the following site has the highest fishing to economic ratio?",
+   "opts": [
+    "Gizo",
+    "Chittagong",
+    "Roviana",
+    "Niijhum Dwip",
+    "All four islands have equal dependence"
+   ],
+   "group": "71-73",
+   "ans": "C"
+  },
+  "74": {
+   "sec": "XQA",
+   "q": "In unknown age category, the ratio of males (unknown age category) and females (unknown age category) to total unknown cases (unknown age category) is same as the ratio of males (All) and females (All) to the total (total confirmed covid positive cases). How many females were in the unknown age category (rounded to nearest integer)?",
+   "opts": [
+    "120",
+    "140",
+    "110",
+    "125",
+    "130"
+   ],
+   "group": "74-76",
+   "ans": "D"
+  },
+  "75": {
+   "sec": "XQA",
+   "q": "In which age category, the percentage of female covid patients is the HIGHEST?",
+   "opts": [
+    "61-70",
+    "31-40",
+    "41-50",
+    "51-60",
+    "81+"
+   ],
+   "group": "74-76",
+   "ans": "E"
+  },
+  "76": {
+   "sec": "XQA",
+   "q": "Which of the following is true for “unknown gender Category”? 1. Unknown age group patients are less likely (percentage term) to provide information about gender than any other age category 2. Between 31 and 80, when age increases patients, in percentage terms, are less likely to provide information about gender 3. Elderly (81+) category patients are more likely to give information about gender than 0-18 age group",
+   "opts": [
+    "3 only",
+    "2 only",
+    "1 and 2",
+    "1 and 3",
+    "2 and 3"
+   ],
+   "group": "74-76",
+   "ans": "D"
+  },
+  "77": {
+   "sec": "GK",
+   "q": "Who has been appointed as the Chief Justice of India in November 2022?",
+   "opts": [
+    "Justice U. U. Lalit",
+    "Justice Dhananjay (D.Y) Chandrachud",
+    "Justice S.J. Mukhopadhaya",
+    "Justice Yashwant (Y.V.) Chandrachud",
+    "Justice N. V. Ramana"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "78": {
+   "sec": "GK",
+   "q": "Which institution was renamed as “Niti Aayog”?",
+   "opts": [
+    "Policy Aayog of India",
+    "Planning Commission of India",
+    "Infrastructural and Development Commission",
+    "Government Policy Commission",
+    "Economic Planning Council"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "79": {
+   "sec": "GK",
+   "q": "Which institution published the cartoon book titled Raju & The Forty Thieves - A Booklet on Modus Operandi of Financial Fraudsters?",
+   "opts": [
+    "The Punjab National Bank",
+    "The Ministry of Corporate Affairs, Government of India",
+    "The Ministry of Finance, Government of India",
+    "The Reserve Bank of India",
+    "The State Bank of India"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "80": {
+   "sec": "GK",
+   "q": "Identify the sectors into which the Indian economy is divided, for the calculation of GDP?",
+   "opts": [
+    "Agriculture, Manufacturing and Services",
+    "Government, Private and Social",
+    "Agriculture, Manufacturing and E-commerce",
+    "Agriculture, Defence, Information Technology and Manufacturing",
+    "Primary and non-primary"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "81": {
+   "sec": "GK",
+   "q": "Which of the following was NOT a reason associated with Sri Lankan economic crisis of 2022?",
+   "opts": [
+    "Decline in FOREX reserves",
+    "Shift towards organic agriculture",
+    "COVID-19",
+    "Decline of fisheries",
+    "Decline of tourist inflow"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "82": {
+   "sec": "GK",
+   "q": "From the following, choose the Article in the Constitution of India that proclaims: “It shall be the obligation of every citizen of India to safeguard and develop the natural environment, including forests, lakes, rivers, and animals, and to have compassion for living beings.”",
+   "opts": [
+    "Article 14A",
+    "Article (13b)",
+    "Article 51A (g)",
+    "Article 15",
+    "Article 21"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "83": {
+   "sec": "GK",
+   "q": "Match the United Nation's Secretary Generals with their citizenships, at the time of appointment.\n\n[[IMG:p039_5]]",
+   "opts": [
+    "A2, B3, C4, D1",
+    "A4, B3, C1, D2",
+    "A1, B4, C2, D3",
+    "A2, B4, C1, D3",
+    "A1, B4, C3, D2"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "84": {
+   "sec": "GK",
+   "q": "BTS (Bangtan Boys), the pop-music band, belongs to which country?",
+   "opts": [
+    "South Korea",
+    "USA",
+    "India",
+    "UK",
+    "Australia"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "85": {
+   "sec": "GK",
+   "q": "Which company developed Vikram-S, India’s first private space rocket, that was launched from Satish Dhawan Space Centre in Sriharikota on November 18, 2022?",
+   "opts": [
+    "Brahmos Aerospace Private Limited",
+    "Lockheed Martin India Private Limited",
+    "Mahindra Aerospace",
+    "Skyroot Aerospace",
+    "Indian Rotorcraft"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "86": {
+   "sec": "GK",
+   "q": "Which of the following animals are on the State Emblem of India?",
+   "opts": [
+    "Lion, Tiger, and Bull",
+    "Lion, Bull, and Elephant",
+    "Lion, Bull, and Horse",
+    "Lion, Elephant, and Horse",
+    "Lion, Tiger, and Cow"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "87": {
+   "sec": "GK",
+   "q": "Which of the following is the world’s largest River delta?",
+   "opts": [
+    "The Mississippi River delta",
+    "The Mekong River delta",
+    "The Nile River delta",
+    "The Amazon River delta",
+    "The Ganges River delta"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "88": {
+   "sec": "GK",
+   "q": "Which of the following breakthrough decisions was taken at the COP 27 (8-20 Nov 2022, Sharm el-Sheikh, Egypt)?",
+   "opts": [
+    "Establish and operationalize a “loss and damage” fund",
+    "Establish and operationalize a “global ecosystem services payments mechanism”",
+    "Establish and operationalize a “global early warning system” for weather events",
+    "Accept and operationalize a “global carbon tax and trading mechanism”",
+    "Accept and operationalize a “Net zero” target for every country"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "89": {
+   "sec": "GK",
+   "q": "Match the famous CEOs with the title of their biographies.\n\n[[IMG:p041_4]]",
+   "opts": [
+    "A1, B2, C3, D4",
+    "A3, B2, C1, D4",
+    "A4, B3, C1, D2",
+    "A1, B3, C4, D2",
+    "A2, B1, C4, D3"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "90": {
+   "sec": "GK",
+   "q": "The first ever Wildlife conservation bond (a financial instrument) in the world, was floated to conserve which of the following critically endangered species?",
+   "opts": [
+    "Black Rhino in South Africa",
+    "Opossum in Australia",
+    "Cheetah in India",
+    "Giant Panda in China",
+    "Water Buffalo in Africa"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "91": {
+   "sec": "GK",
+   "q": "Which of the following is the right description of INS-Arihant?",
+   "opts": [
+    "Destroyer",
+    "Corvette",
+    "Frigate",
+    "Aircraft Carrier",
+    "Nuclear powered Submarine"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "92": {
+   "sec": "GK",
+   "q": "Which price index is being used to measure inflation by the Reserve Bank of India?",
+   "opts": [
+    "Industrial Cost and Price Indices",
+    "GDP Deflator",
+    "Consumer Price Index",
+    "Purchasing Power Parity based Index",
+    "Wholesale Price Index"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "93": {
+   "sec": "GK",
+   "q": "Who scored the maximum number of goals in the recently concluded FIFA world cup, 2022?",
+   "opts": [
+    "Marcus Rashford",
+    "Kylien Mbappe",
+    "Neymar da Silva Santos Junior",
+    "Lionel Messi",
+    "Olivier Giroud"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "94": {
+   "sec": "GK",
+   "q": "Match the new names of the given companies with their respective old names.\n\n[[IMG:p042_5]]",
+   "opts": [
+    "A1 B3, C4, D2",
+    "A2, B3, C1, D4",
+    "A3, B2, C1, D4",
+    "A2, B1, C4, D3",
+    "A1, B2, C3, D4"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "95": {
+   "sec": "GK",
+   "q": "Which of the following is NOT attributed as a reason for Russian invasion of Ukraine?",
+   "opts": [
+    "Ukraine’s refusal to export wheat to Russia",
+    "NATO’s expansion into East Europe and Ukraine",
+    "Ukraine has citizens of different ethnicities",
+    "Saving people of Russian origin in the eastern region of Ukraine",
+    "Russia fears that Ukraine, with the support of NATO, will claim back Crimea"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "96": {
+   "sec": "GK",
+   "q": "Which organization, in October 2022, imposed a penalty on Alphabet for violating anti-trust laws in India?",
+   "opts": [
+    "Monopolies and Restrictive Trade Practices",
+    "Supreme Court of India",
+    "Niti Aayog",
+    "Government of India",
+    "Competition Commission of India"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "97": {
+   "sec": "GK",
+   "q": "Which of the following is not a site associated with the Indus Valley Civilization?",
+   "opts": [
+    "Mohenjo-Daro",
+    "Lothal",
+    "Harappa",
+    "Ropar",
+    "Bhimbetka"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "98": {
+   "sec": "GK",
+   "q": "Which former Prime Minister of India wrote “Kaidi Kavirai Ki Kundalian,” a poetic compilation, while being lodged in jail?",
+   "opts": [
+    "Jawaharlal Nehru",
+    "Chandra Shekhar",
+    "I.K. Gujral",
+    "Lal Bahadur Shastri",
+    "Atal Bihari Vajpayee"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "99": {
+   "sec": "GK",
+   "q": "Match the following animals/birds with the Wildlife Sanctuary, National Park or a region that they naturally occur.\n\n[[IMG:p044_4]]",
+   "opts": [
+    "A3, B4, C2, D1",
+    "A2, B3, C4, D1",
+    "A4, B3, C1, D2",
+    "A1, B4, C3, D2",
+    "A2, B4, C1, D3"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "100": {
+   "sec": "GK",
+   "q": "Who of the following is not a Gig worker?",
+   "opts": [
+    "Zomato delivery Boy",
+    "Plumber on call",
+    "Freelance worker",
+    "Person running a salon",
+    "Uber driver"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "101": {
+   "sec": "GK",
+   "q": "Which of the following countries did not qualify for FIFA World Cup Qatar 2022?",
+   "opts": [
+    "Senegal",
+    "Morrocco",
+    "Italy",
+    "Switzerland",
+    "Australia"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "102": {
+   "sec": "GK",
+   "q": "Choose ONE of the three arguments given below and develop a coherent essay that critically evaluates it. Support your analysis with relevant claims, reasons and/or examples. The essay should not exceed 250 words. Argument I. Risk is the essential need of soul. The absence of risk produces a kind of boredom which paralyses in a different way from fear, but almost as much. Argument II. Rapid decarbonization to fulfill India’s Net Zero commitment will have business consequences. Argument III. Someone with half your IQ is making 10X as you because they aren’t smart enough to doubt themselves. Answer Question no. 1 if you choose Argument I. Answer Question no. 2 if you choose Argument II. Answer Question no. 3 if you choose Argument III.\n\nIn today's world, when people talk of risk, they are mostly discussing a financial investment or a business decision. However, there are several types of risk - many of which are never considered or factored in while making decisions. For example, most people understand credit risk or financial risk, but rarely do we consider the moral risk or social risk of a decision. However, when it comes to the mind and soul of a person, these are exactly the types of risks that are relevant. And as people are risk-taking or risk-averse in a financial sense, they are similarly risk-taking or riskaverse when it comes to the other risks. Often, risk averse behaviour, in moral or social spheres, leads to an atrophy of the mind and a decay of the soul. When one thinks of social risk, the first example that comes to mind is the oftrepeated refrain - 'what will people say'. This one refrain prevents people from seeking out happiness and doing things that would truly make them happy. When people choose not take any social risk, they end up being inauthentic versions of themselves- an imposter of their true self. Similarly, when some one cannot risk failure in life choices, be it by leaving a job to start a business or choosing a field that they are well-suited for which isn't mainstream, they risk ossifying in life choices that prevent them from reaching their true potential. At a society level, when people refuse to testify to the truth or refuse to rise up to a tyrant because they cannot take the risk of failure, the society and the individual both suffer. Thus, risk is essential to reach one's true potential and to become one's authentic self. Without risk, there is no growth, and without growth, and individual will be a stunted version of themselves. The risk-reward framework that is often quoted for investment returns is also true for other forms of risk - the higher the risk, the greater the reward; for a person's mind and soul.",
+   "opts": [],
+   "group": null,
+   "ans": null
+  },
+  "103": {
+   "sec": "GK",
+   "q": "Argument II. Rapid decarbonization to fulfill India’s Net Zero commitment will have business consequences.",
+   "opts": [],
+   "group": null,
+   "ans": null
+  },
+  "104": {
+   "sec": "GK",
+   "q": "Argument III. Someone with half your IQ is making 10X as you because they aren’t smart enough to doubt themselves.",
+   "opts": [],
+   "group": null,
+   "ans": null
+  }
+ },
+ "groups": {
+  "13-15": {
+   "sec": "VALR",
+   "text": "Read the following passage and answer the THREE questions that follow.\n\nInterpretation in our own time, however, is even more complex. For the contemporary zeal for the project of interpretation is often prompted not by piety toward the troublesome text (which may conceal an aggression), but by an open aggressiveness, an overt contempt for appearances. The old style of interpretation was insistent, but respectful; it erected another meaning on top of the literal one. The modern style of interpretation excavates, and as it excavates, destroys; it digs “behind” the text, to find a sub-text which is the true one. The most celebrated and influential modern doctrines, those of Marx and Freud, actually amount to elaborate systems of hermeneutics, aggressive and impious theories of interpretation. All observable phenomena are bracketed, in Freud’s phrase, as manifest content. This manifest content must be probed and pushed aside to find the true meaning—the latent content beneath. For Marx, social events like revolutions and wars; for Freud, the events of individual lives (like neurotic symptoms and slips of the tongue) as well as texts (like a dream or a work of art)—all are treated as occasions for interpretation. According to Marx and Freud, these events only seem to be intelligible. Actually, they have no meaning without interpretation. To understand is to interpret. And to interpret is to restate the phenomenon, in effect to find an equivalent for it.\n\nThus, interpretation is not (as most people assume) an absolute value, a gesture of mind situated in some timeless realm of capabilities. Interpretation must itself be evaluated, within a historical view of human consciousness. In some cultural contexts, interpretation is a liberating act. It is a means of revising, of transvaluing, of escaping the dead past. In other cultural contexts, it is reactionary, impertinent, cowardly and stifling."
+  },
+  "16-18": {
+   "sec": "VALR",
+   "text": "Socrates believed that akrasia (meaning procrastination) was, strictly speaking, impossible, since we could not want what is bad for us; if we act against our own interests, it must be because we don’t know what’s right. Loewenstein, similarly, is inclined to see the procrastinator as led astray by the “visceral” rewards of the present. As the nineteenthcentury Scottish economist John Rae put it, “The prospects of future good, which future years may hold on us, seem at such a moment dull and dubious, and are apt to be slighted, for objects on which the daylight is falling strongly, and showing us in all their freshness just within our grasp.” Loewenstein also suggests that our memory for the intensity of visceral rewards is deficient: when we put off preparing for that meeting by telling ourselves that we’ll do it tomorrow, we fail to take into account that tomorrow the temptation to put off work will be just as strong.\n\nIgnorance might also affect procrastination through what the social scientist Jon Elster calls “the planning fallacy.” Elster thinks that people underestimate the time “it will take them to complete a given task, partly because they fail to take account of how long it has taken them to complete similar projects in the past and partly because they rely on smooth scenarios in which accidents or unforeseen problems never occur.”"
+  },
+  "19-20": {
+   "sec": "VALR",
+   "text": "Read the poem and answer the TWO questions that follow.\n\nThe slow person you left behind when, finally, you mastered the world, and scaled the heights you now command, where is he while you walked around the shaved lawn in your plus fours, organizing with an electric clipboard your big push to tomorrow? Oh, I have come across him, yes, I have, more than once, coaxing his battered grocery cart down the freeway meridian,\n\nOthers see in you sundry mythic types distinguished not just in themselves but by the stories we put in with beginnings, ends, surprises: the baby Oedipus on the hillside with his broken feet or the dog whose barking saves the grandmother flailing in the millpond beyond the weir, dragged down by her woolen skirt. He doesn’t see you as a story, though. He feels you as his atmosphere. When your sun shines, he chorteles. When your barometric pressure drops and the thunder heads gather, he huddles under the overpass and writes me long letters with the study little pencil he steals from the public library. He asks me to look out for you."
+  },
+  "21-23": {
+   "sec": "VALR",
+   "text": "Read the following passage and answer the THREE questions that follow.\n\nCorporations continue to ignore the threat of global warming, probably because global warming is a hyper- object, very difficult to touch and feel. Because hyper-objects have much wider time-space boundaries than human beings, we tend to consider hyper-objects as given and non-existent. Therefore, it is very difficult to deal with hyper-objects as their common understanding is lacking. Some of us continue to believe that global warming is blown out of proportion-it is not a serious threat. Even those who understood hyper-objects have yet to figure out right response to them. The lack of understanding and response from corporations to “climate change” is evident from the fact that most of businesses have remained largely human-centric. Some businesses have adopted green practices- voluntarily, or involuntary. These efforts attempt to reduce emissions through better energy efficiency. Though\n\nlaudable, the efforts have failed to make any significant dent at the global level; the planet continues to get warmer. Moreover, most of the efforts are still in the sphere of “business as usual” and “what is good for us”. Business as usual, the current model of economic production and distribution is deeply flawed as it is based mainly on the capitalistic ethos of free-market legitimized through private property, competition, and unlimited consumption. The word “free” has come to mean that there are no constraints on individuals, and the word market has come to mean that buying and selling are the primary mechanisms, and everything is a transaction. Private property gives individuals/nations a chance to create legal rights to own more and more, subject to very little constraints. It is evident in income inequalities witnessed across the world. The very notion of ownership is control-oriented and human-centric that promotes unlimited extraction from environment, hyper-nationalism, and hyper-individualism. The extraction and exploitation of the environment has served our economic interests, and led to the growth and survival of businesses. However, it has also led to the destruction of environment. Global warming is the response of nature to human actions driven by businesses operating on the principles of surplus, predictability, control, hyper-rationality, linearity, and quantification. In other words, “business as usual” has yet to dance to the rhythm of nature."
+  },
+  "24-26": {
+   "sec": "VALR",
+   "text": "Read the following passage and answer the THREE questions that follow.\n\nIt is harder and harder to make sense of life. Everything is changing, all the time, at a faster and faster pace. Our civilization is struggling to keep up with exponential technology and disruptive change. Our age-old institutions, politics, economics, ethics, religion and laws, even our environment, are so fundamentally challenged, that we risk collapse. Our stories have gotten so divorced from reality, so divisive, so inflexible and so inept to adapt to and explain our present, let alone guide us towards a better future, that we often feel like helpless passengers on a Titanic spaceship Earth. No wonder Aristotle observed that “When the storytelling goes bad in a society, the result is decadence.” But why is this the case? And, perhaps more importantly, how is it that bad storytelling can keep, if not bring, a whole society down? Is that not simply overstating the power of story? Literary theorist Kenneth Burke famously noted: “Stories are equipment for human living. We need storytelling in order to make certain sense out of life.” If that is true then our equipment for living has gone obsolete. And unless we upgrade it we are going to go obsolete too. It was this process that Fred Polak had in mind in 1961 while observing: Any student of the rise and fall of cultures cannot fail to be impressed by the role played in this historical succession by the image of the future. The rise and fall of images precede or accompany the rise and fall of cultures. As long as a society’s image is positive and flourishing, the flower of culture is in full bloom. Once the image begins to decay and lose its vitality, however, the culture does not long survive. That is why we desperately need a new story. A story that will not only help us make sense of the world today but also unite us as a species of human beings. A story that will motivate us to stop bickering and resolve our common problems. A story that will inspire us to achieve our common goals and guide us towards a better future for all sentient beings on our planet. We have to rewrite the human story. Because the old stories that brought us thus far are no longer useful. They’ve lost their vision and grandeur. They’ve become petty and short-sighted. They’re stuck in a past that never was at the expense of a future that can be. They divide us and keep us bickering while our civilization is facing unprecedented diversity and depth of existential challenges. Those stories are not simply our history. They are now our chains. And unless we break them, they will be our death sentence. So, it is worth exploring if or how new stories, good stories can bring us up. The human story that brought us into the 21st century was written and rewritten several times. The latest major update was perhaps during the industrial revolution. It is time to rewrite it again. We need a new story. A brave story. An unreasonable story. A story that can inspire, unite and motivate us to break free from the past and create the best possible future."
+  },
+  "27-29": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the THREE questions that follow.\n\nBharat Business School (BBS), a premier business school, was renowned for the quality education it provided. Its faculty, known for their domain area expertise and excellence in teaching, competed with each other for a better student feedback. Of late, the institute was finding it difficult to upgrade its course content with rapidly changing global business scenario. The difficulties multiplied when the school realized that some of senior faculty would retire on regular basis, starting in the near future. To overcome these difficulties, BBS decided to recruit young faculty in all the departments (e.g., Economics, Finance, Marketing, HRM, Production etc). When the Dean - Academics scanned the applications, she found three distinct types of aspirants viz. (i) A type candidates who were very good teachers, competent at teaching the courses taught by existing faculty members; (ii) B type candidates who were average teachers, competent at creating and teaching new courses that would complement existing courses, taught by the current faculty; (iii) C type candidates were not-so-good teachers, willing to teach any course BBS required. Note1: A course is termed complementary when it covers latest content and complements existing courses offered by a department. Note2: Each department decides the suite of courses to be offered."
+  },
+  "30-32": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the THREE questions that follow.\n\nDuring the floods of 2018-2019, a group of philanthropists led by Niyabuddin, wished to open free food centre for the needy. Their motto was that “no human should be hungry.” Nothing gives more satisfaction to the philanthropists than to see the hungry eat to the fullest. Post Covid-19, the group started a food centre by the name Win Borne Life Care Food (WBLCF) in a small town called Palakkad. The centre started gaining popularity as the number of people enjoying free meals increased over time. Initially, WBLCF offered a standardized menu consisting of idli, upma, puttu for breakfast, curd rice for lunch, and idli or upma for supper. Six women were employed by WBLCF to prepare all the meals. As the number of diners increased, they started expecting a variety in the menu. At WBLCF, not all the diners eat \"free\": while two-thirds of diners get free food, one-third would donate some amount to a transparent charity box kept at the entrance. For example, a man donated Rs. 500 after consuming two idlis, and a woman approached Niyabuddin and inquired about donating 10 kilogrammes of rice. Those who could not afford to donate, were often seen prostrating worshipfully in front of the charity box. Some caring individuals made monetary donation while others donated rice, fruits and vegetables to WBLCF. Further, the centre received enquiries from many locals on how they could contribute to the cause.\n\nAs the centre was lauded for its philanthropic work by people of the town, Niyabuddin intended to replicate the initiative in the nearby districts. However, he is concerned about the cost that goes into running the centre. Almost 75 percent of the donated amount goes into buying the cooking ingredients, while the rest goes into paying salaries, operations and maintenance costs."
+  },
+  "33-35": {
+   "sec": "DM",
+   "text": "Go through the following scenario and answer the THREE questions that follow.\n\nTo prepare a dish (e.g., Dosa- Sambhar, Idli-chutney, Rajma-Chawal, Mawa-Bati), the chef has to finish nine activities, some of which could be done simultaneously, while others could not be done simultaneously (see diagram). One of the challenges faced by the chef was to precisely calculate the preparation time of a dish and communicate the waiting time to the customers. However, based on the past data, the chef had an idea about approximate time taken to complete each activity. He had noted down the best (optimistic), worst (pessimistic) and most likely (most commonly observed) time to finish each of the nine activities. Further, the chef realised that frequency of occurrence of most likely time was 66.666%, and the frequency of occurrence of pessimistic and optimistic times were 16.666% each. The diagram below shows the activities involved and the table shows the optimistic, pessimistic, and most likely times for each activity. Time is indicated in minutes in the table below.\n\n[[IMG:p015_4]]"
+  },
+  "36-38": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the THREE questions that follow.\n\nArti, CEO of an FMCG company, was under pressure from the Board of Governors (BoG) to increase diversity in the workforce. The board wanted the company to hire candidates with vision impairment*, as it believed that they contributed to organizations in many unique ways. The CEO was apprehensive of hiring visually impaired candidates; she was not sure about the feasibility of accommodating them in the current setting. Moreover, Arti was unsure as to how the visually impaired could contribute meaningfully to the organization. (* A person, with a vision impairment in a range of 60-100 percent, is referred to as a visually impaired person. A person with 100 percent vision impairment cannot see at all.)"
+  },
+  "39-40": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the TWO questions that follow.\n\nMoonlighting is the practice of working for one organisation while also accepting additional responsibilities and jobs, typically without the employer's knowledge in another organization. It is named as such because it is typically performed at night or on the weekends. “Doing two remote jobs at once was already happening; it was the biggest open secret out there in tech,\" said a US techie. Due to weaker margins, major Indian IT companies such as Infosys, TCS, and Wipro announced that they would delay, postpone, or reduce variable pay-outs to employees for the first quarter of fiscal year 2023. This drew attention to Moonlighting. The Indian IT industry was divided on the issue of Moonlighting. Some considered it unethical, while others viewed it as an urgent necessity. Infozeta Chairman Patrick's stance on this matter was crystal clear. \"There is a great deal of talk about people working part-time in the tech industry. This is cheating, pure and simple,\" he had tweeted. However, McMillan, CEO of Betauniverse, does not consider Moonlighting as \"cheating.\". \"Employment is a contract between an employer who pays me for working 'n' number of hours per day,\" he explained. “Now, what I do after that time is entirely up to me; I can do whatever I please.\""
+  },
+  "41-42": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the TWO questions that follow.\n\nThe CEO of the Jamshedpur Tea Factory (JTF) was in a quandary over employees skipping work. It was becoming increasingly difficult for him to identify employees who faked illness to skip work. The work of the employees was complex and intricate, and they had to report to eight supervisors. “Faking illness” made it difficult for JTF to judiciously decide on “Promotion” and “Training” of employees. An employee could only be promoted on the completion of a multi-skilling training program. Further, to be nominated for the training program, an employee must be recommended by a minimum of six supervisors. JTF wanted to promote only sincere and deserving employees."
+  },
+  "43-45": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the THREE questions that follow.\n\nDhan, a poor but enterprising 15-year-old, resided in the world’s largest slum in a metropolitan city, along with her widowed mother. The densely packed slum housed about a million people, mostly in rickety one room tenements, connected by labyrinthine lanes and by-lanes. Dhan’s mother worked intermittently as a daily wager in a small savoury factory. For a 15-year-old, Dhan’s life was hectic. She spends two hours every day in fetching water for the household, packing breakfast and lunch for her mother. In addition, she had to prepare supper. On her mother’s insistence, Dhan also attended an evening bridge school run by an NGO. Dhan’s dream was to provide a comfortable life to her mother and take her family out of poverty. Of late, Dhan observed that the customers to a nearby tea-cum-savoury stall (TCS), were mostly the slum dwellers, who thronged the stall for its low prices and lack of alternatives. Further, Dhan gathered that the TCS could not cater to all of its customers, and the owner still made a neat Rs.800 profit per day. Dhan saw that a probable first step towards her family’s economic independence could be to own her own TCS."
+  },
+  "46-48": {
+   "sec": "DM",
+   "text": "Read the following scenario and answer the THREE questions that follow.\n\nIn recent years, complaints of sexual harassment at “Fair Consulting” had increased exponentially. Fair Consulting had a gender-neutral, anti-sexual harassment policy and a committee to adjudicate on complaints. During the hearing of complaints, allegations and counter-allegations would fly thick and fast. This made it difficult for the adjudicating committee to conclusively decide on the complaints."
+  },
+  "71-73": {
+   "sec": "XQA",
+   "text": "Go through the information given below, and answer the THREE questions that follow.Comprehension:The three graphs below capture relationship between economic (and social) activities and subjective well-being. The first graph (Graph-1) captures relationship between GDP (percapita) and Satisfaction with life, across different countries and four islands: Gizo, Roviana, Niijhum Dwip, and Chittagong. The Graph-2 captures three different measures of subjective well-being (Satisfaction with life, Affect Balance and Momentary Affect) across the four islands, which have different levels monetization (Index). The Graph-3 captures levels of thirteen different socio-economic activities across four islands.\n\n[[IMG:p035_5]]\n\n[[IMG:p036_4]]"
+  },
+  "74-76": {
+   "sec": "XQA",
+   "text": "Go through the information given below, and answer the THREE questions that follow.\n\nComprehension:\n\nThe table captures Age and Gender distribution of Covid Positive Cases in a country. However, a part of data is missing, represented through unknown categories.\n\n[[IMG:p037_5]]\n\n*Includes <5 cases in age group 19-30 and 51 -60 who reported gender as Other/Transgender. * In unknown age category, the ratio of males (unknown age category) and females (unknown age catego1y) to total unknown cases (unknown age category) is same as the ratio of males (All) and females (All) to the total (Total Confirmed Covid Positive Cases)."
+  }
+ }
+}

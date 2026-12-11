@@ -3,6 +3,7 @@
 import re
 from fmt import steps, final, p, ev
 from x2025 import X
+from xatlib import lst
 
 RC = p("Answer from what the passage says, not from what sounds wise. Eliminate options that overstate (‘all’, ‘only’, ‘always’), that bring in ideas the passage never raises, or that swap its cause and effect.")
 GRAM = p("Check each sentence for the usual traps: verbs that take no preposition (discuss, emphasise), fixed prepositions (good at, since + a point in time), fewer vs less, ‘who’ for people, and collective nouns such as ‘media’ that take plural verbs.")
@@ -10,15 +11,6 @@ PJ = p("Find the sentence that opens the topic, then chain by links: pronouns (�
 CR = p("Pin down the exact claim, then pick the option that follows from it without new assumptions or overstatement.")
 DIR3 = "Read the following passage and answer the THREE questions that follow."
 def fin(a): return final(f"Option {'ABCDE'.index(a) + 1}")
-
-
-def lst(t):
-    """Re-flow a question made of lettered statements: intro, one statement per paragraph, then the question."""
-    t = t.replace("F .", "F.").replace("\n\n—", "—")
-    t = re.sub(r"\s*\n\n\s*", " ", t)
-    t = re.sub(r"\s(?=[A-F]\. )", "\n\n", t)
-    t = re.sub(r"\s(?=(?:Which of the following|From the options))", "\n\n", t)
-    return t
 
 
 X.q(50, "E", ["VA::Grammar"], "Easy", "Look for an extra or wrong preposition.",

@@ -90,6 +90,7 @@ D_SEC = {"VARC": f"{ROOT}::01 Verbal Ability & Reading Comprehension", "DILR": f
 D_TOPIC = f"{ROOT}::04 Practice by Topic"
 D_REF = f"{ROOT}::05 Formulas & Concepts"
 D_PAPERS = f"{ROOT}::06 Papers & Mocks"
+D_XAT = f"{ROOT}::07 XAT::Papers"
 SET_DECK = {"VARC": "Whole passages", "DILR": "Whole sets"}
 
 def tagify(x): return re.sub(r"\s+", "_", x)
@@ -328,7 +329,7 @@ def main():
         tags = q_tags(q)
         if q["xat"]:
             due = 60_000_000 + (2100 - q["xat"]) * 1000 + q["qno"]
-            add(f"{D_PAPERS}::XAT::{q['xat']}::{SECN[q['section']]}", M_Q5, q_fields(q), tags, q["qid"], due, f"questions_XAT")
+            add(f"{D_XAT}::{q['xat']}::{SECN[q['section']]}", M_Q5, q_fields(q), tags, q["qid"], due, f"questions_XAT")
             index.append({"t": tags}); continue
         if q["mock"]:
             due = 50_000_000 + (2100 - q["mock"] // 100) * 10_000 + q["mock"] % 100 * 100 + SEC_ORDER[q["section"]] * 30 + q["qno"]
@@ -349,7 +350,7 @@ def main():
         tags += [f"Topic::{s['section']}::{x}" for x in s["topics"]]
         tags = [tagify(x) for x in tags]
         topic = "  ·  ".join(label(x, s["section"]) for x in s["topics"])
-        sdeck = (f"{D_PAPERS}::XAT::{s['xat']}::Whole passages and sets" if s["xat"] else
+        sdeck = (f"{D_XAT}::{s['xat']}::Whole passages and sets" if s["xat"] else
                  f"{mock_deck(s['mock'])}::Whole passages and sets" if s["mock"] else f"{D_SEC[s['section']]}::{SET_DECK[s['section']]}")
         add(sdeck, M_SET, [s["sid"], s["section"], SECN[s["section"]], q_paper(s["first"]), s["title"], s["directions"], s["context"],
             s["questions"], s["answers"], s["setsol"], topic], tags, "set-" + s["sid"], 20_000_000 + i, "sets")
@@ -401,7 +402,7 @@ def main():
         full = {s: sum(1 for q in xq if q["section"] == s) for s in secs}
         xdata = json.dumps({"title": f"{xat_name(xy)} · {len(xq)} questions", "full": full, "questions": xq, "order": secs,
                             "secn": {s: SECN[s] for s in secs}, "scheme": XAT_SCHEME}, ensure_ascii=False).replace("<", "\\u003c")
-        add(f"{D_PAPERS}::XAT::{xy}", M_MOCK, [f"XAT{xy}", xat_name(xy), xdata], ["Card::Mock", "Source::XAT", f"Paper::XAT_{xy}"],
+        add(f"{D_XAT}::{xy}", M_MOCK, [f"XAT{xy}", xat_name(xy), xdata], ["Card::Mock", "Source::XAT", f"Paper::XAT_{xy}"],
             f"xat-{xy}", 47_000_000 + (2100 - xy), "mock")
     for pi, (py, pn) in enumerate(sorted({(q["year"], q["slot"]) for q in PYQ}, reverse=True)):
         pq = [q for q in PYQ if (q["year"], q["slot"]) == (py, pn)]
