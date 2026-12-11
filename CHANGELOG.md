@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.39.0
+
+Added the QA & DI section of XAT 2018 (27 questions) and XAT 2017 (97 questions), with 16 set cards, under `07 XAT ▸ Papers`. The 2018 paper card is titled as a QA & DI section.
+
+- XAT 2018, QA: the hockey points table is a phone-width table, and the set solution works out every match result.
+- XAT 2018, QA: the professors’ teaching, research, feedback and publication data are given as tables, one per professor.
+- XAT 2017, QA Q54: the three students’ True/False answers are given as a table.
+- XAT 2017, QA Q65–68: the eight factories’ data are given as two tables, and the set solution derives raw-material cost and sales margin for each factory.
+- XAT 2017, QA Q69–72: the seven-variable scatterplot matrix is redrawn schematically, with the printed correlations, the histogram shapes and the inverted-U curves.
+- XAT 2017, DM Q33–35: the points distribution is given as a table.
+- Every numbered or lettered list is set out one item per line, and formulas are typeset as maths.
+
 ## v0.38.0
 
 Added XAT 2020 (100 questions) and XAT 2019 (99 questions), with 29 set cards, under `07 XAT ▸ Papers`.
