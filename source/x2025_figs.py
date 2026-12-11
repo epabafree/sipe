@@ -50,7 +50,7 @@ DUMBBELL = _dumbbell()
 
 
 # ---- QA 23–25: road network (M–O–G straight, M–L–W west to east, L–O and W–G south to north) ----
-TOWN = {"M": "Marigold", "L": "Lotus", "W": "Willow", "O": "Orchid", "G": "Gulmohar"}
+TOWN = {"M": "Meereen", "L": "Lannisport", "W": "Winterfell", "O": "Oldtown", "G": "Gulltown"}
 POS = {"M": (0, 0), "L": (80, 0), "W": (120, 0), "O": (80, 60), "G": (120, 90)}   # km, used only to draw to scale
 
 
@@ -74,9 +74,9 @@ def _roads():
           + _t(cx, cy - 24, "N", 11, col=MUT, bold=True) + _t(cx, cy + 33, "S", 11, col=MUT, bold=True)
           + _t(cx - 27, cy + 4, "W", 11, col=MUT, bold=True) + _t(cx + 27, cy + 4, "E", 11, col=MUT, bold=True))
     return charts.raw("sipe_XAT2025_XQA_23", 360, 256, b,
-                      "Road network. A straight west–east road runs from Marigold through Lotus to Willow, both stretches 120 km/h. "
-                      "A straight road runs from Marigold north-east through Orchid (100 km/h) to Gulmohar (25 km/h). "
-                      "A south–north road joins Lotus to Orchid at 20 km/h, and another joins Willow to Gulmohar at 120 km/h.")
+                      "Road network. A straight west–east road runs from Meereen through Lannisport to Winterfell, both stretches 120 km/h. "
+                      "A straight road runs from Meereen north-east through Oldtown (100 km/h) to Gulltown (25 km/h). "
+                      "A south–north road joins Lannisport to Oldtown at 20 km/h, and another joins Winterfell to Gulltown at 120 km/h.")
 
 
 ROADS = _roads()

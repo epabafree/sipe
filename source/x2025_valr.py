@@ -61,7 +61,7 @@ X.q(58, "A", ["VA::Visual_Interpretation"], "Medium", "Compare the two thought b
  steps(("The cartoon", p("The boy thinks the dog is simply joyful; the dog thinks it is shouldering the boy’s sadness.")),
        ("Message", p("Each reads the other through his own assumptions, and both may be wrong."))) + fin("A"),
  [("2", "Duty is not the point."), ("3", "Romanticises the dog’s burden."), ("4", "‘Mostly arbitrary’ overstates it."), ("5", "About reading others, not identity.")],
- q="A cartoon shows a boy throwing a ball for his dog. The boy’s thought bubble reads: “I love how he finds joy in the simple things.” The dog, bounding after the ball, thinks: “The emotional burden of alleviating his depression is crushing me.”\n\nWhich of the following options BEST explains the underlying message depicted in the cartoon?",
+ q="A cartoon shows a boy throwing a ball for his dog. The boy’s thought bubble reads: “I love how he finds joy in the simple things.” The dog, bounding after the ball, thinks: “The emotional burden of alleviating his depression is crushing me.” (Cartoon by Tom Toro, originally published in The New Yorker on November 18, 2024.)\n\nWhich of the following options BEST explains the underlying message depicted in the cartoon?",
  concept=CR)
 
 X.group("59-61", "Why we laugh", directions=DIR3, concept=RC)

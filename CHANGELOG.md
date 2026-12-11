@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.35.1
+
+- XAT 2025, QA Q23–25 and DM Q32–34: town, character and firm names are as set in the paper, and the road-network figure is labelled to match.
+- XAT 2025, VALR Q58: the cartoon's credit line is included with its description.
+
 ## v0.35.0
 
 Added XAT 2026 and XAT 2025: 190 questions (52 VALR, 42 DM, 56 QA & DI, 40 GK) and 33 set cards, in a new branch, `06 Papers & Mocks ▸ XAT`.

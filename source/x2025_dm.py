@@ -13,9 +13,7 @@ PRIN = {
  "strategy": p("Pick the option that meets the stated goal at the lowest cost and risk, using only facts given in the case. A plan that needs time should not be abandoned on its first setback."),
 }
 
-# Names in 32–34 replaced with neutral ones.
-FIRM = [("Ned Flanders and Homer Simpson Partners Limited", "Fernandes & Sinha Partners Limited"), ("Ned Flanders", "Nikhil Fernandes"),
-        ("Homer Simpson", "Harish Sinha"), ("Ms. Lisa Simpleton", "Ms. Leela Simhan"), ("Ned", "Nikhil"), ("Homer", "Harish"), ("Lisa", "Leela")]
+FIRM = []
 def nm(s):
     for a, b in FIRM: s = s.replace(a, b)
     return s
@@ -39,13 +37,13 @@ dm(31, "E", "Ethics", "Easy", "Trust is restored by how an institution handles i
 
 X.group("32-34", "A law firm’s welcome ritual", context=nm(X.G["32-34"]["text"]), concept=PRIN["people"])
 dm(32, "D", "People_Management", "Medium", "She wants change without standing out while on probation.",
- [("Constraint", p("Leela must not be singled out as questioning the culture.")),
+ [("Constraint", p("Lisa must not be singled out as questioning the culture.")),
   ("Best option", p("Joining a group of lawyers petitioning the founders raises the issue openly but collectively, so she is one voice among many."))],
  [("1", "A solo meeting singles her out."), ("2", "Secretly tipping off a newcomer is covert and risky."),
   ("3", "A generic workshop does not end the ritual."), ("5", "Staying silent does not spare this batch.")],
  q=nm(X.text(32)), opts=[nm(o) for o in X.opts(32)])
 dm(33, "D", "People_Management", "Medium", "Clear the air with the people who matter, honestly and privately.",
- [("Situation", p("Rumours link Leela to an email she did not send; the founders are angry about anonymity, not about opinions.")),
+ [("Situation", p("Rumours link Lisa to an email she did not send; the founders are angry about anonymity, not about opinions.")),
   ("Best option", p("Meeting the founders and saying openly that she has reservations but did not send the email is honest, direct and fits their stated wish for open opinions."))],
  [("1", "Apologises for something she did not do."), ("2", "Rumours may harden."), ("3", "A public email escalates and spreads the issue."),
   ("5", "Disowns her genuine view.")], q=nm(X.text(33)), opts=[nm(o) for o in X.opts(33)])

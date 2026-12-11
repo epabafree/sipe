@@ -183,33 +183,32 @@ X.q(22, "E", ["DI::Graphs_and_Charts"], "Hard", "Unscaled = scaled × 0.25 (2005
  [("1", "True."), ("2", "True: 15."), ("3", "True: +140%."), ("4", "True: +120%.")])
 
 # ---- 23–25: road network ----
-TOWNS = [("Meereen", "Marigold"), ("Meeren", "Marigold"), ("Lannisport", "Lotus"), ("Winterfell", "Willow"), ("Oldtown", "Orchid"),
-         ("Gulltown", "Gulmohar"), ("King’s Landing", "Kesarpur"), ("Tyrion Lannister", "Tarun"), ("Missandei", "Meera"), ("Varys", "Varun")]
+TOWNS = []
 def town(s):
     for a, b in TOWNS: s = s.replace(a, b)
     return s
 X.group("23-25", "A road network of five towns",
  context=town(X.G["23-25"]["text"]).replace("[[IMG:p016_4]]", F.ROADS),
- setsol=steps(("Distances", p("Marigold–Orchid 1 h at 100 = 100 km; Orchid–Gulmohar 2 h at 25 = 50 km; Gulmohar–Willow 45 min at 120 = 90 km.")),
-              ("Triangle", p("Marigold–Gulmohar = 150 km is the hypotenuse with Gulmohar–Willow 90, so Marigold–Willow = 120 km (a 3 : 4 : 5 triangle).")),
-              ("Inner road", p("Orchid is 100/150 of the way up: Orchid–Lotus = 60 km, Marigold–Lotus = 80 km, Lotus–Willow = 40 km."))),
+ setsol=steps(("Distances", p("Meereen–Oldtown 1 h at 100 = 100 km; Oldtown–Gulltown 2 h at 25 = 50 km; Gulltown–Winterfell 45 min at 120 = 90 km.")),
+              ("Triangle", p("Meereen–Gulltown = 150 km is the hypotenuse with Gulltown–Winterfell 90, so Meereen–Winterfell = 120 km (a 3 : 4 : 5 triangle).")),
+              ("Inner road", p("Oldtown is 100/150 of the way up: Oldtown–Lannisport = 60 km, Meereen–Lannisport = 80 km, Lannisport–Winterfell = 40 km."))),
  concept=p("Speed × time gives three lengths; similar right triangles give the rest."))
 X.q(23, "C", ["Arithmetic::Time_Speed_and_Distance"], "Medium", "Each stretch at 10 km/h under its limit.",
- steps(("Marigold → Orchid", p("100 km at 90 km/h = 1 h 6.7 min.")),
-       ("Orchid → Lotus", p("60 km at 10 km/h = 6 h.")),
-       ("Lotus → Willow", p("40 km at 110 km/h = 21.8 min.")),
+ steps(("Meereen → Oldtown", p("100 km at 90 km/h = 1 h 6.7 min.")),
+       ("Oldtown → Lannisport", p("60 km at 10 km/h = 6 h.")),
+       ("Lannisport → Winterfell", p("40 km at 110 km/h = 21.8 min.")),
        ("Total", p("≈ 7.475 h ≈ 7 h 28 min."))) + final("Option 3: 7 hrs 28 mins"),
- [("1", "Uses the speed limits without the 10 km/h cut on Orchid–Lotus."), ("2", "Slip."), ("4", "Slip."), ("5", "Slip.")],
+ [("1", "Uses the speed limits without the 10 km/h cut on Oldtown–Lannisport."), ("2", "Slip."), ("4", "Slip."), ("5", "Slip.")],
  q=town(X.text(23)).replace("speed\n\n10 km/hr", "speed 10 km/hr"))
-X.q(24, "D", ["Arithmetic::Time_Speed_and_Distance"], "Medium", "Where is Varun when Meera reaches Orchid?",
- steps(("Meera", p("Gulmohar → Orchid: 50 km at 25 = 2 h.")),
-       ("Varun", p("Lotus → Orchid at 20 km/h: after 2 h he is 40 km north of Lotus, 20 km short of Orchid.")),
-       ("Meeting", p("They close 20 km at 10 + 20 = 30 km/h: 40 min. Meera has gone 10 × 2/3 = 6.67 km south of Orchid."))) + final("Option 4: 6.67 km south of Orchid"),
- [("1", "Uses Varun’s share."), ("2", "Slip."), ("3", "Slip."), ("5", "Fixed by the data.")],
+X.q(24, "D", ["Arithmetic::Time_Speed_and_Distance"], "Medium", "Where is Varys when Missandei reaches Oldtown?",
+ steps(("Missandei", p("Gulltown → Oldtown: 50 km at 25 = 2 h.")),
+       ("Varys", p("Lannisport → Oldtown at 20 km/h: after 2 h he is 40 km north of Lannisport, 20 km short of Oldtown.")),
+       ("Meeting", p("They close 20 km at 10 + 20 = 30 km/h: 40 min. Missandei has gone 10 × 2/3 = 6.67 km south of Oldtown."))) + final("Option 4: 6.67 km south of Oldtown"),
+ [("1", "Uses Varys’s share."), ("2", "Slip."), ("3", "Slip."), ("5", "Fixed by the data.")],
  q=town(X.text(24)), opts=[town(o) for o in X.opts(24)])
-X.q(25, "D", ["Arithmetic::Time_Speed_and_Distance"], "Hard", "Find Kesarpur’s position and today’s fastest time.",
- steps(("Kesarpur", p("40 km south of Gulmohar on Gulmohar–Willow: 50 km north of Willow.")),
-       ("Today", p("Marigold → Willow 120 km at 120 = 60 min, then 50 km at 120 = 25 min: 85 min. (Via Orchid and Gulmohar takes over 3 h.)")),
+X.q(25, "D", ["Arithmetic::Time_Speed_and_Distance"], "Hard", "Find King’s Landing’s position and today’s fastest time.",
+ steps(("King’s Landing", p("40 km south of Gulltown on Gulltown–Winterfell: 50 km north of Winterfell.")),
+       ("Today", p("Meereen → Winterfell 120 km at 120 = 60 min, then 50 km at 120 = 25 min: 85 min. (Via Oldtown and Gulltown takes over 3 h.)")),
        ("Expressway", p(r"Straight line: \(\sqrt{120^2 + 50^2} = 130\) km, to be driven in 85 − 20 = 65 min.")),
        ("Speed", p("130 ÷ (65/60) = 120 km/h."))) + final("Option 4: 120 km/hr"),
  [("1", "Too slow."), ("2", "That is the length in km."), ("3", "Slip."), ("5", "Slip.")],
