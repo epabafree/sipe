@@ -1,0 +1,1367 @@
+{
+ "year": 2020,
+ "q": {
+  "1": {
+   "sec": "VALR",
+   "q": "Carefully read the paragraph below: A map is a useful metaphor for our brain when talking about _______ because at its most basic level our brain __________to be our atlas of sorts, a system of routes _______to navigate us toward just one destination: staying alive! From the options below, choose the set that MOST appropriately fills up the blanks.",
+   "opts": [
+    "Perception, evolved, designed",
+    "Understanding, progressed, shaped",
+    "Connections, changed, molded",
+    "Design, developed, shaped",
+    "Comprehension, metamorphosed, designed"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "2": {
+   "sec": "VALR",
+   "q": "Carefully read the paragraph below: __________, medicine has been operated by trial and error, in other words, __________. We know by now that there can be entirely_________ connections between symptoms and treatment, and some medications succeed in medical trials for mere random reasons. From the options below, choose the one that MOST appropriately fills up the blanks.",
+   "opts": [
+    "Formerly, randomly, accidental",
+    "Traditionally, analytically, casual",
+    "Initially, statistically, unexpected",
+    "Periodically, logically, arbitrary",
+    "Historically, arbitrarily, fortuitous"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "3": {
+   "sec": "VALR",
+   "q": "Read the following sentences and answer the question that follows: 1. I have good knowledge of German. 2. Except for Rajiv, everybody was there. 3. Whole Delhi was celebrating Independence Day. 4. Neither the dog, nor is the cat responsible for this mess. 5. He knows to swim. 6. I look forward to seeing you. Which of the above are grammatically INCORRECT?",
+   "opts": [
+    "2,4,6",
+    "4,5,6",
+    "1,3,5",
+    "3,5,6",
+    "1,2,5"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "4": {
+   "sec": "VALR",
+   "q": "Which of the following is a grammatically CORRECT sentence?",
+   "opts": [
+    "You had better told her everything, or else you will lose a friend.",
+    "You had better told her everything, or else you would lose a friend.",
+    "You had better tell her everything, or else you will lose a friend.",
+    "You better had tell her everything, or else you will lose a friend.",
+    "You better had tell her everything, or else you would lose a friend."
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "5": {
+   "sec": "VALR",
+   "q": "Which of the following options BEST reflects the author’s understanding of human perception of pleasure?",
+   "opts": [
+    "Pleasure comes from whatever we are exposed to for the first time",
+    "Pleasure comes from what we are deprived of",
+    "Pleasure comes from what appears to be a valuable discovery or invention",
+    "Pleasure comes from what is perceived to be extraordinary",
+    "Pleasure comes from what we are accustomed to"
+   ],
+   "group": "5-7",
+   "ans": "D"
+  },
+  "6": {
+   "sec": "VALR",
+   "q": "Going by the author, which of the following options BEST answers the question “how can one sustain the pleasure derived from any experience?\"",
+   "opts": [
+    "Training to appreciate sweet whispers and fleeting moments of joy to sustain pleasure",
+    "Periodic displeasure with synthetic experiences leads to sustaining pleasure",
+    "The harder to replicate, the more sustainable the pleasure from that experience",
+    "The closer the experience is to nature, the more sustainable it is",
+    "Awareness of a habituation moment helps sustain pleasure"
+   ],
+   "group": "5-7",
+   "ans": "C"
+  },
+  "7": {
+   "sec": "VALR",
+   "q": "Which of the following options BEST describes “emptiness” as described in the passage?",
+   "opts": [
+    "A feeling, evoked by the carefully designed commercial foods, alluring us to them",
+    "A feeling of absence of sources of pleasure when extant sources are in abundance",
+    "Yearning for newer sources of pleasure when extant sources are in abundance",
+    "A feeling of weariness around extant sources of pleasure that are in abundance",
+    "The inevitability of habituation that one gets from repeated consumption of man-made foods or drugs"
+   ],
+   "group": "5-7",
+   "ans": "B"
+  },
+  "8": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows: “People who work in law, hotel and food services, and technology were found the most likely to skip breakfast daily, according to a recent study. As for people who do eat breakfast and prefer a savoury type (like an egg), the study found they tend to make more money, be night owls and prefer cats over dogs. If you prefer a sweet breakfast like a donut you tend to be a morning person, like romcoms and are a dog person”. Which of the following can be BEST inferred based on the above paragraph?",
+   "opts": [
+    "IT professionals, who eat eggs for breakfast, are more likely to make more money than their counterparts who eat donuts for breakfast.",
+    "Lawyers, who eat savory breakfast daily, make more money than those lawyers who have early breakfast daily.",
+    "Hoteliers who eat regular breakfast are more likely to make more money than those who watch romcoms regularly.",
+    "Among regular breakfast eaters, early risers have more sugar in their breakfast than late risers.",
+    "A preference for cats as pets over dogs, usually, is a result of eating eggs for breakfast daily."
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "9": {
+   "sec": "VALR",
+   "q": "Which of the following statements will the poet agree with the MOST?",
+   "opts": [
+    "Greed can destroy one’s world.",
+    "Both desire and hate can create self-doubt.",
+    "Hatred destroys what desire cannot.",
+    "Desire overpowers hatred to control humans.",
+    "Ambition is more powerful than envy."
+   ],
+   "group": "9-10",
+   "ans": "A"
+  },
+  "10": {
+   "sec": "VALR",
+   "q": "Which is the MOST UNSUITABLE title of the poem?",
+   "opts": [
+    "The Annihilation Hypothesis",
+    "Love and Detest- A Tale of Destruction",
+    "How the World Ends",
+    "Destruction by Fire and Ice",
+    "Emotional Destruction of the World"
+   ],
+   "group": "9-10",
+   "ans": "E"
+  },
+  "11": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows: In a 2017 survey of 3,915 American workers, my colleagues and I found that workers report experiencing a sizable “voice gap” at work — that is, a gap between how much say or influence they feel they ought to have and how much they actually have — on topics such as wages, working conditions, fair treatment, and input into how they do their work. And now a second study, I have just completed with a new team, finds that today’s workers want forms of voice and representation that go well beyond traditional unions. Based on the above paragraph, which of the following options would you agree with the MOST?",
+   "opts": [
+    "The first study defines the concept and the second study uses the concept in a specific context.",
+    "The first study shows the intensity of the problem and the second study shows limitations of the existing solutions.",
+    "The first study shows the frustration of the American workers and the second study shows the inability of unions in addressing them.",
+    "The first study focuses on the need for fair representation and the second study discusses forms of representation.",
+    "The first study highlights the existence of the problem and the second study highlights the need for new ways of solving it."
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "12": {
+   "sec": "VALR",
+   "q": "Which of the following options is CLOSEST to the meaning of the phrase “labile sense of self”?",
+   "opts": [
+    "History does not confine the self.",
+    "Humans are not meant to be shunted around.",
+    "The self adapts to a new geography.",
+    "Geography does not imprison the self.",
+    "The self does not belong to a particular geography."
+   ],
+   "group": "12-14",
+   "ans": "C"
+  },
+  "13": {
+   "sec": "VALR",
+   "q": "Based on the passage, which of the following will the author DISAGREE the MOST with?",
+   "opts": [
+    "One does not have to cross frontiers to become a refugee.",
+    "Intellectuals find the notion of exile irrelevant.",
+    "Refugees symbolize exploitation and abuse of our times.",
+    "Being a refugee is a state of mind.",
+    "A feeling of alienation in modernizing societies is a common phenomenon."
+   ],
+   "group": "12-14",
+   "ans": "C"
+  },
+  "14": {
+   "sec": "VALR",
+   "q": "Project Affected Families (PAF) are those that are physically displaced due to construction of a large project (dam, factory etc.) in an area where the PAF traditionally resided. With insights from the passage, what would a project proponent, dealing with PAF, reading the following options agree the MOST with?",
+   "opts": [
+    "PAF as a concept is irrelevant since human displacement is a historical phenomenon.",
+    "Industry and government should care equally about profits and people.",
+    "Don’t worry about PAF, they will eventually resettle and rehabilitate.",
+    "Emotional estrangement of PAF is not an area of concern.",
+    "PAF do not have a labile sense of self."
+   ],
+   "group": "12-14",
+   "ans": "D"
+  },
+  "15": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows: In Australia, jellyfish are most common between November and May. In Hawaii, jellyfish often show up on south-facing beaches eight days after a full moon. In the Mediterranean, blooms usually appear in the summer. Unfortunately for travellers, there is no worldwide database for recent jellyfish sightings, and tourism officials are sometimes reluctant to publicize jellyfish swarms out of fear that such news will scare off visitors. Which of the following can be BEST concluded from the above paragraph?",
+   "opts": [
+    "Celestial bodies have an influence on jellyfish sightings.",
+    "Economic interests influence security advisories.",
+    "Tourism officials hide the truth about jellyfish sightings.",
+    "Seasonal variations in the marine temperature impact jellyfish sightings.",
+    "Tourists visiting north-facing beaches in Hawaii do not spot jellyfish."
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "16": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows: Global surface temperatures in 2019 are on track to be either the second or third warmest since records began in the mid-1800s, behind only 2016 and possibly 2017. On top of the long-term warming trend, temperatures in 2019 have been buoyed by a moderate El Niño event that is likely to persist through the rest of the year. Which of the following statements can be BEST inferred based on the above paragraph?",
+   "opts": [
+    "El Niño event causes global surface temperatures to rise in the long-term.",
+    "A moderate El Niño event increases temperature more than a weak El Niño event.",
+    "El Niño event did not affect temperatures in 2016 and 2017.",
+    "The long-term trend of global surface temperatures is unrelated to El Niño.",
+    "Global surface temperatures are increasing at a constant rate for three years."
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "17": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows: If we can send a human to the Moon, why can’t we build sustainable cities? Defeat cancer? Tackle climate change? So, go the rallying cries inspired by one of humanity’s greatest achievements, the US effort that put Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969. Which of the following statements, if true, BEST communicates the intent of the paragraph?",
+   "opts": [
+    "America’s moonshot was more about race to the moon and less about solving problems.",
+    "America’s moonshot initiative was mainly a response to USSR’s competing initiative.",
+    "The reason we celebrate 1969 moonshot is precisely because nothing significant has been done in that domain since then.",
+    "Moonshot has a definitive ownership, whereas creating sustainable cities and curing cancer are public- good problems.",
+    "The complexity of developing sustainable cities and curing cancer is far more than sending a human to the moon."
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "18": {
+   "sec": "VALR",
+   "q": "Read the following paragraph and answer the question that follows: When asked what the politician will do for the nation’s economy, he attacked the opponent by saying, “Look at that face! Would anyone vote for that? I mean, she’s a woman, and I’m not supposed to say bad things, but really, folks, come on. Are we serious? Nevertheless, we’re going to defeat ISIS. ISIS happened a number of years ago in a vacuum that was left because of bad judgment. And I will tell you, I will take care of ISIS.” Which of the following statements BEST describes the politician’s intent?",
+   "opts": [
+    "To make an emotional appeal to the voters",
+    "To appeal to the macho voters and use fear as a tool to lure voters",
+    "To divert attention towards ISIS as compared to the economy",
+    "To make a sexist remark and share his concern about an important issue",
+    "To digress and argue that security is more important than economy"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "19": {
+   "sec": "VALR",
+   "q": "Which of the following statements BEST captures the essence of the passage?",
+   "opts": [
+    "Knowledge shall no longer be evaluated by its truth but its commercial value.",
+    "Translation of knowledge into machine language exteriorises it.",
+    "Suppliers and users of knowledge have become its producers and consumers.",
+    "Knowledge shall be exclusively produced to be sold.",
+    "Market forces have taken over the process of knowledge production."
+   ],
+   "group": "19-21",
+   "ans": "A"
+  },
+  "20": {
+   "sec": "VALR",
+   "q": "Based on the passage, which of the following statements can be BEST inferred?",
+   "opts": [
+    "For knowledge to acquire an exchange-value, it should cease to have a use-value.",
+    "Acquisition of knowledge need no longer transform its recipient.",
+    "The locus of creation and accumulation of knowledge has shifted.",
+    "Knowledge as a transactional commodity is indispensable to productive power.",
+    "Mental discipline is not necessary for learning anymore."
+   ],
+   "group": "19-21",
+   "ans": "B"
+  },
+  "21": {
+   "sec": "VALR",
+   "q": "Which of the following options will the author agree the MOST with?",
+   "opts": [
+    "A daughter of a lawyer must become a lawyer.",
+    "A person with no passion for singing, if trained, will sing perfectly.",
+    "To get promoted, an unempathetic manager can learn to display empathy.",
+    "To teach poetry, one must not be a poet.",
+    "MBA program has a high exchange-value but zero use-value."
+   ],
+   "group": "19-21",
+   "ans": "C"
+  },
+  "22": {
+   "sec": "VALR",
+   "q": "Which of the following options, if true, BEST makes the author’s assertion on pointless jobs erroneous?",
+   "opts": [
+    "Workers who carry out pointless jobs are more loyal to the organization than others.",
+    "Pointless jobs add less value to the organization than the jobs of those who are making or fixing things.",
+    "Pointless jobs decrease the efficiency of the organization since they replace those who are making, fixing and moving things.",
+    "Organizations with a higher number of pointless jobs are more profitable than those with less.",
+    "Even though the rate of increase in pointless jobs is higher, their absolute number on an average is lower than that of meaningful jobs."
+   ],
+   "group": "22-24",
+   "ans": "D"
+  },
+  "23": {
+   "sec": "VALR",
+   "q": "Which of the following can be BEST inferred from the passage?",
+   "opts": [
+    "The ruling class abhors leisure so much that they encourage organizations to create unwanted jobs.",
+    "Keeping people employed for longer hours serves the plans of the ruling class.",
+    "Work as a moral right is the design of the ruling class to cut down on leisure.",
+    "For political reasons, profit-making firms sometimes indulge in non-profitable decisions.",
+    "Pointless jobs are here to stay, regardless of whether they are necessary or not."
+   ],
+   "group": "22-24",
+   "ans": "B"
+  },
+  "24": {
+   "sec": "VALR",
+   "q": "Which of the following statements will BEST explain the principle underlying the theme of the passage?",
+   "opts": [
+    "Organizations that create more jobs are rewarded by the government for protecting political values.",
+    "Work is a moral value in itself.",
+    "People unwilling to submit to an intense work discipline deserve nothing.",
+    "Keynes predicted that a happy and productive workforce is a force for the good.",
+    "Peace and order in society require humans to be engaged in some activity most of the time, regardless of its meaninglessness."
+   ],
+   "group": "22-24",
+   "ans": "E"
+  },
+  "25": {
+   "sec": "VALR",
+   "q": "Go through the statements below and answer the question that follows: P. Fast food intake for more than three times a week is associated with greater odds of atopic disorders such as asthma, eczema or rhinitis. Thus, it should be definitely and strictly controlled in children as it does no good. Q. Regular junk food intake can lead to physical and psychological issues among children. R. Lack of Vitamins such as A and C, and minerals such as magnesium and calcium, encourage the development of deficiency diseases and osteoporosis, as well as dental caries due to higher intake. S. Junk food, which are rich in energy with lots of fat and sugar, are relatively low in other important\n\nnutrients such as protein, fiber, vitamins and minerals. T. Emotional and self-esteem problems, along with chronic illnesses in later life due to obesity, are the issues associated with the junk food. Which of the following combinations is the MOST logically ordered?",
+   "opts": [
+    "QSRTP",
+    "QRSPT",
+    "TQSRP",
+    "TSQRP",
+    "RSQPT"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "26": {
+   "sec": "VALR",
+   "q": "Go through the statements below and answer the question that follows: P. Surabhi’s Instagram profile has 1.4 million followers. It is filled with pictures of her posing in different settings. Q. In India, reports suggest that WhatsApp (Much more than Facebook or Twitter) is the primary tool for the dissemination of political communication. R. Political campaigns pay social media companies to promote their content. S. Political advertising on social media comes in many forms and remains underexamined in India. T. Social media influencers are used for the dissemination of content. Which of the following combinations is the MOST logically ordered?",
+   "opts": [
+    "SQRTP",
+    "QRTPS",
+    "QRSTP",
+    "SRQTP",
+    "PRSTQ"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "27": {
+   "sec": "DM",
+   "q": "In the second week of her eight-week internship, Amala realizes that the project requires inputs from subjects she studied in her third trimester. However, during the third trimester, Amala was significantly distracted by an inter-college sports meet, affecting her grasp of the subjects. Which of the following is the MOST appropriate way forward for Amala?",
+   "opts": [
+    "Amala should request her mentor to allocate a different project because of her limited familiarity with the inputs required.",
+    "Amala should disclose to the mentor her limited understanding of the required inputs and seek his suggestions.",
+    "Amala should seek Shabnam’s help who performed well in the third trimester.",
+    "Amala should realize that she may not get a PPO and so focus on networking with the experienced talent in the organization.",
+    "Amala, after studying the organization for a week, should design her own project and pitch it to her mentor."
+   ],
+   "group": "27-29",
+   "ans": "B"
+  },
+  "28": {
+   "sec": "DM",
+   "q": "Vindhya’s project is about understanding employee perception regarding the organization’s HR policies. Against her own instinct, she is suggested by her mentor to interview only the good performers identified by his office because poor performers, he believes, usually crib against the policies. Which of the following courses of action will BEST enable Vindhya to provide the organization with a complete picture?",
+   "opts": [
+    "Vindhya should completely comply with her mentor’s suggestion.",
+    "Vindhya should ignore her mentor’s directive, collect data from all, but compile reports separately for the good performers and the poor performers.",
+    "Vindhya should report this restraint to the HR head requesting her immediate intervention in the project.",
+    "Vindhya should request the HR Head to allot her another mentor without divulging the reason.",
+    "Vindhya should meet only those identified by her mentor, but also collect information from them as why their other colleagues are disgruntled."
+   ],
+   "group": "27-29",
+   "ans": "E"
+  },
+  "29": {
+   "sec": "DM",
+   "q": "Shabnam, who is working on sales executives’ work-life balance, has collected the following details about their frequent travels: 1. Frequent meetings help strengthen relationships with key customers. 2. Travelling has no effect on the personal lives of the sales executives as most of them are single. 3. Travel enhances the financial health of the sales executives since their fixed salaries are low. 4. Frequent travel has no significant impact on market budget, given the current high margins from sales. 5. The sales executives have the autonomy to decide the frequency of their travel. Shabnam thinks that the frequency of travel is higher than required. Which of the following combinations of the above reasons can enable Shabnam BEST substantiate her thinking?",
+   "opts": [
+    "1, 2 and 4",
+    "2, 3 and 4",
+    "3, 4 and 5",
+    "2, 3 and 5",
+    "1, 3 and 5"
+   ],
+   "group": "27-29",
+   "ans": "C"
+  },
+  "30": {
+   "sec": "DM",
+   "q": "Chanchala owns a small parcel of farming land in Bori. She grows cannabis in some part of her land and earns a significant amount of money from it. Soon after the bottling plant was commissioned, Chanchala, instigated by a landlord with a vested interest, starts accusing the MNC of robbing her of water and impacting her livelihood. She threatens to take the MNC to court. Which of the following options will BEST solve the MNC’s problem?",
+   "opts": [
+    "Promise to employ Chanchala’s 17-year-old son as he turns 18",
+    "Request the panchayat to excommunicate Chanchala for cultivating cannabis",
+    "Buy Chanchala’s produce at a premium of 30% to the market price",
+    "Get the villagers employed by the MNC to persuade Chanchala not to sue",
+    "Compensate the monetary loss as perceived by Chanchala"
+   ],
+   "group": "30-32",
+   "ans": "D"
+  },
+  "31": {
+   "sec": "DM",
+   "q": "The MNC has spotted traces of chemicals in their fortnightly water quality analysis. The MNC realizes that this is due to the contaminated agricultural runoff, flowing into the spring from the nearby fields where farmers use pesticides and fertilizers. This requires an immediate solution. Which of the following options will BEST resolve the situation for the MNC?",
+   "opts": [
+    "Continue bottling the natural spring water without processing since the villagers drink it as it is",
+    "Since the customers trust the MNC to do what is good for them, remove the contaminants and continue to brand as “Natural Spring Water”",
+    "Rebrand “Natural Spring Water” as “Purified Spring Water” after removing the contaminants through charcoal filtering",
+    "Close down the bottling plant until the problem is resolved and inform the media that customer interests override profit concerns",
+    "Source water from an uncontaminated natural spring 150 kms away at an addition of 50% to the total cost"
+   ],
+   "group": "30-32",
+   "ans": "E"
+  },
+  "32": {
+   "sec": "DM",
+   "q": "The MNC is concerned about chemical contamination of the natural spring water due to the agricultural runoff with pesticides and fertilizers. The MNC is looking for a sustainable solution to this contamination. Which of the following courses of action will BEST solve the issue?",
+   "opts": [
+    "Negotiate with the Panchayat to gain control of the entire spring and provide alternate sources of irrigation for farming",
+    "Change branding from “Natural Spring Water” to “Processed Drinking Water”",
+    "Move to another state with unexploited natural springs",
+    "Coax the farmers in the natural spring’s catchment to move to organic farming",
+    "Acquire all agricultural land in the natural spring’s catchment and af forest them"
+   ],
+   "group": "30-32",
+   "ans": "D"
+  },
+  "33": {
+   "sec": "DM",
+   "q": "The Small Shop which earlier recorded an annual increase of approximately 12% in revenues has been stagnating at 4% for the last three years, during which e-commerce sidelined brick and mortar outlets. The shop is struggling to increase profitability. In general, The Small Shop has been offering a discount on MRP to compete with e-commerce prices. Which of the following is the BEST reason for The Small Shop NOT to reduce the current discount offered to the customers?",
+   "opts": [
+    "A large fading sign prominently placed behind the shop’s cash counter reads “in business and in life, always be fair”.",
+    "Recently customers from a nearby village have started shopping at The Small Shop for low-end peripherals, accounting for around 3% of the shop’s total revenues.",
+    "To cover insurance costs, e-commerce has begun charging a delivery fee from last year.",
+    "A new resident who earlier worked in the computer hardware industry is contemplating starting a business in Turturunk.",
+    "Even though e-commerce offers a greater range of choices, villagers prefer buying readily available products from The Small Shop."
+   ],
+   "group": "33-35",
+   "ans": "E"
+  },
+  "34": {
+   "sec": "DM",
+   "q": "The Small Shop wants to increase the variety of products sold, including expensive ones. However, it is averse to accumulating unsold products, specifically of the expensive kind. Which of the following is the BEST option if The Small Shop wants to increase the variety of the products it sells?",
+   "opts": [
+    "The Small Shop should make an arrangement with a retailer of the nearest city. The shop can spare one of its employees once a week to procure the weekly requirements.",
+    "The Small Shop should focus only on low-end peripherals that currently contribute to 60% of its revenues.",
+    "The Small Shop should get suppliers to courier its requirements to the shop whenever needed. The suppliers require that The Small Shop orders a minimum quantity every month.",
+    "The Small Shop should acquire extra space at lower rentals available at a distance of three kilometres from its current location.",
+    "The Small Shop should focus exclusively on high-end peripherals which contribute to 10% of its revenues but 25% of its profits."
+   ],
+   "group": "33-35",
+   "ans": "A"
+  },
+  "35": {
+   "sec": "DM",
+   "q": "An emerging brand offers a franchise to The Small Shop for repairing its products, on a condition that other brands are not to be repaired. Repairs currently account for 15% of its revenues. Which of the following, if true, will BEST help The Small Shop to decide on the franchise?",
+   "opts": [
+    "The Small Shop will have to send two of its employees for a three-month training if it wishes to be a franchisee. The emerging brand will bear the training cost.",
+    "The upcoming brand is very new and needs franchisees desperately.",
+    "Revenues from repairs are expected to increase by about 3-5 percent annually.",
+    "No big and reputed brand has shown any interest in franchising The Small Shop.",
+    "For the first three years, the emerging brand has offered to pay a fixed amount equal to the revenues earned from repairs the previous year."
+   ],
+   "group": "33-35",
+   "ans": "C"
+  },
+  "36": {
+   "sec": "DM",
+   "q": "A few days later, Deepti received an email from the e-commerce website, requesting her to share feedback about the seller. Deeply frustrated with the overall online purchasing experience, she deliberately ignored it. Later that evening, over supper, her father opined that the balcony curtains needed to be changed. He suggested that they be bought from a local shop. “If something went wrong, we could at least yell at the seller,” he added. Deepti stared at her laptop and began writing her feedback. What would Deepti DEFINITELY achieve by giving feedback?",
+   "opts": [
+    "Prove a point to her father",
+    "Release her frustration",
+    "Coerce the e-commerce website to punish the seller",
+    "Instigate people against the seller",
+    "An act of social service"
+   ],
+   "group": "36-38",
+   "ans": "B"
+  },
+  "37": {
+   "sec": "DM",
+   "q": "In the feedback column, Deepti awarded 1-star out of the maximum 5 stars to the seller and described her negative experience. Later that evening, the sales head called and pleaded with her to retract her feedback and upgrade them to 5-star, as they had already fired the employee concerned. He appealed that they were a young organization and that their sales were getting badly affected. Given the circumstances, what should be the IDEAL response?",
+   "opts": [
+    "She should retain the feedback but award 3-star as a consolation measure.",
+    "She should stick to her feedback and the stars awarded since she reported only what had taken place.",
+    "She should retract the feedback and award 5-star as the seller has already punished the concerned employee.",
+    "She should order again with the same seller and share her renewed experience.",
+    "She should retract the feedback and award 5-star since sales are getting affected."
+   ],
+   "group": "36-38",
+   "ans": "B"
+  },
+  "38": {
+   "sec": "DM",
+   "q": "After a few months, the sales head enquired, “In case you are using the cotton pillow covers and like them, kindly rate them on the e-commerce website. It will help us serve our customers better.” Later that evening, her father remarked, “You know, I really love these pillow covers though I am not sure why you bought so many of them”. Which of the following reasons gives Deepti the BEST rationale to ignore the sales head’s request?",
+   "opts": [
+    "Acceding to the request will imply that she was wrong in ordering satin pillow covers in the first place.",
+    "If the seller truly cared about customers, they should have shipped the satin pillow covers by now.",
+    "Her review will lack credibility since there is no proof that she purchased the product.",
+    "Acceding to the request benefits just the seller while her sore experience remains.",
+    "Cotton pillow covers were delivered erroneously. Hence the seller does not deserve appreciation."
+   ],
+   "group": "36-38",
+   "ans": "B"
+  },
+  "39": {
+   "sec": "DM",
+   "q": "While considering G&P’s offer, Rakesh pondered over the following facts: 1. A recent government policy made poor performance punishable by salary reduction or dismissal. 2. The first assignment at G&P is a bridge construction project in a village near Dhanbad. 3. With his current savings, Rakesh need not depend on regular income for at least six months. 4. Though an exemplary performer, Rakesh has hardly been recognized at SPCIL. 5. Based on the annual performance review at G&P, Rakesh will either earn double the salary or get fired. Which of the following combinations of the above facts will BEST help Rakesh decide on joining G&P?",
+   "opts": [
+    "5, 4, 2",
+    "1, 3, 4",
+    "1, 4, 5",
+    "2, 4, 3",
+    "4, 3, 5"
+   ],
+   "group": "39-41",
+   "ans": "A"
+  },
+  "40": {
+   "sec": "DM",
+   "q": "While mulling over the offer, Rakesh consulted Manikandan, his trusted senior at SPCIL. Manikandan, who had friends in G&P, disclosed that it preferred government employees for its projects in Jharkhand, Bihar and Chhattisgarh. “Once the project is completed, G&P may not need your skills,” observed Manikandan. Which of the following, if true, will BEST enable Rakesh to decide on the offer?",
+   "opts": [
+    "During the interview, G&P quizzed if Rakesh would sustain his relationship with his former colleagues at SPCIL.",
+    "Through social media, Rakesh discovered that Manikandan’s contact, who had left SPCIL to join G&P, is no longer with G&P.",
+    "Senior-level employees at G&P, who began their career in similar projects, are now confined to their desk at the head office for almost a decade.",
+    "As G&P also planned to enter two Southern states, it has decided to recruit people from those states.",
+    "Manikandan stopped both of his sons from taking up private-sector jobs, given his loyalty to the government."
+   ],
+   "group": "39-41",
+   "ans": "C"
+  },
+  "41": {
+   "sec": "DM",
+   "q": "Rakesh, in his current job, came across incidences of bribing by private sector officials. He wondered if he might have to bribe government officials while at G&P. He reflected on his interview with G&P: 1. The interviewers were puzzled how Rakesh could manage his EMIs with his current income. 2. One interviewer was constantly probing how Rakesh managed to meet his project deadlines with little cooperation from his subordinates. 3. “What would you do if your project has a fortnight’s deadline and it takes a month to obtain a permit?,” asked another interviewer. 4. A question that intrigued Rakesh was, “Should a pack of dacoits share their loot with one of their gang, who had killed a bystander against their motto ‘Thou shalt not kill’?” Which of the following sequences of the above statements is in the MOST appropriate DESCENDING order of bribing undertones?",
+   "opts": [
+    "3, 4, 1 ,2",
+    "4, 3, 2, 1",
+    "4, 1, 2, 3",
+    "1, 3, 2, 4",
+    "3, 1, 2, 4"
+   ],
+   "group": "39-41",
+   "ans": "E"
+  },
+  "42": {
+   "sec": "DM",
+   "q": "Jagdeep has decided to open a branch in Ramnagar. Which of the following facts about Ramnagar will BEST support his decision?",
+   "opts": [
+    "3% of Le Baguette’s current revenue comes from Ramnagar.",
+    "Jagdeep has managed to acquire a big space in Ramnagar at a nominal rent.",
+    "Before starting his own bakery, Jagdeep was supplying bread to most bakeries in Ramnagar.",
+    "Ramnagar is served by 4 bakeries, with the two largest bakeries having market shares of 55% and 25% respectively.",
+    "Le Croissant’s Ramnagar branch struggles with a market share of 10%."
+   ],
+   "group": "42-44",
+   "ans": "A"
+  },
+  "43": {
+   "sec": "DM",
+   "q": "Jagdeep wishes to open a 100% eggless branch in Ramnagar. To explore feasibility, he collected the following facts: 1. Eggless products account for 30% of Le Baguette’s sales. 2. At least 20% of all bakery sales in Ramnagar is from eggless products. 3. The eggless varieties of Le Baguette contain minute traces of egg. 4. Le Baguette currently makes 3% of its revenue from Ramnagar customers and all of it comes from eggless products. 5. Le Croissant’s Ramnagar branch struggles with a market share of 10%. From the combinations below, in the DESCENDING order of effectiveness, choose the one that BEST supports Jagdeep’s decision.",
+   "opts": [
+    "5, 2, 1",
+    "2, 1, 3",
+    "2, 4, 1",
+    "4, 3, 2",
+    "5, 4, 1"
+   ],
+   "group": "42-44",
+   "ans": "C"
+  },
+  "44": {
+   "sec": "DM",
+   "q": "From a newspaper, Jagdeep has learnt that Americans use their own ovens to bake ready-to-bake products, sold by some bakeries. This idea is apparently catching up in Indian metros as well. Jagdeep wants to try this out in his bakery. He has gathered the following facts: 1. US bakeries that also sell ready-to-bake products earned higher revenues compared to those that do not. 2. Around 7% of Jagdeep’s regular customers own baking ovens in their homes. 3. The sale of baking ovens in India is forecast to increase by 12% every year, for the next three years. 4. 50% of Jagdeep’s regular customers are fulltime working couples. 5. In Indian metros, ready-to-bake products give higher profit margins compared to finished products.\n\nSelect the BEST of the following sequences of the above facts, in DESCENDING order of effectiveness, to support Jagdeep.",
+   "opts": [
+    "2, 5, 1, 3, 4",
+    "3, 4, 5, 1, 2",
+    "1, 5, 3, 2, 4",
+    "2, 3, 5, 1, 4",
+    "3, 2, 1, 4, 5"
+   ],
+   "group": "42-44",
+   "ans": "D"
+  },
+  "45": {
+   "sec": "DM",
+   "q": "The increasing prosperity of the plains people tempted those in the mountains to divert forest land for agriculture. Vanamali was afraid that expansion of agriculture would result in deforestation of the mountains. Which of the following is the BEST course of action for Vanamali to conserve the mountain forest?",
+   "opts": [
+    "Institute a mechanism that ensures plains people pay royalty, to be transferred to mountain people for maintaining forest cover",
+    "Declare a “Mountain Day” when plains people meet and thank mountain people for sustaining their agriculture",
+    "Constitute a committee to protect the forest with powers to punish those who fell trees",
+    "Urge the elders of the mountains to come up with agricultural practices that ensure no erosion of forest cover",
+    "Levy a tax on traded agricultural produce from the plains to cross-subsidize supplies to mountain people"
+   ],
+   "group": "45-47",
+   "ans": "A"
+  },
+  "46": {
+   "sec": "DM",
+   "q": "Vanamali, afraid of further deforestation, issued a diktat against felling of trees in the mountains. In due course, thanks to the booming agriculture, the king along with plains people began to prosper. However, mountain people became relatively poor, thanks to Vanamali’s diktat. Which of the following options should mountain people choose to BEST protect their long-term interests?",
+   "opts": [
+    "Sell forest produce exclusively to the neighbouring kingdoms",
+    "Seek employment in the plains",
+    "Ignore Vanamali’s diktat and divert forest land for agriculture",
+    "Charge a premium on forest produce and issue hunting permits",
+    "Stop the flow of rivers to the plains"
+   ],
+   "group": "45-47",
+   "ans": "D"
+  },
+  "47": {
+   "sec": "DM",
+   "q": "The village elders of the mountains had informed Vanamali about the presence of a precious metal in abundance under a large part of the forest. They pleaded with him to repeal his diktat and permit felling of trees for mining. Vanamali knew that the precious metal would make his kingdom prosper. However, he was worried that mining would reduce the flow of nutrients, water and forest produce to the plains. Vanamali’s advisor Vanapandit presented the following action plans for his consideration: 1. Repeal the forest diktat and charge hefty royalty for mining in the mountains 2. Permit mining in the mountains and enforce rainwater harvesting in the plains 3. Permit mining in the mountains and begin afforestation in the plains 4. Continue with the forest diktat in the mountains 5. Permit limited mining in rotation but maintain the forest diktat in the rest of the mountains Which of the following sequences of action plans, in the DESCENDING order of their ability to contribute to Vanarajya’s sustainable prosperity, will be the MOST appropriate for Vanamali?",
+   "opts": [
+    "5, 2, 4, 3, 1",
+    "4, 5, 2, 3, 1",
+    "4, 2, 5, 1, 3",
+    "3, 5, 2, 1, 4",
+    "5, 3, 2, 4, 1"
+   ],
+   "group": "45-47",
+   "ans": "E"
+  },
+  "48": {
+   "sec": "XQA",
+   "q": "Nalini has received a total of 600 WhatsApp messages from four friends Anita, Bina, Chaitra and Divya. Bina and Divya have respectively sent 30% and 20% of these messages, while Anita has sent an equal number of messages as Chaitra. Moreover, Nalini finds that of Anita’s, Bina’s, Chaitra’s and Divya’s messages, 60%, 40%, 80% and 50% respectively are jokes. What percentage of the jokes, received by Nalini, have been sent neither by Divya nor by Bina?",
+   "opts": [
+    "65.12",
+    "38.6",
+    "61.4",
+    "57",
+    "34.88"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "49": {
+   "sec": "XQA",
+   "q": "",
+   "opts": [
+    "125",
+    "200",
+    "95",
+    "74",
+    "275"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "50": {
+   "sec": "XQA",
+   "q": "Two friends, Ram and Shyam, start at the same point, at the same time. Ram travels straight north at a speed of 10km/hr, while Shyam travels straight east at twice the speed of Ram. After 15 minutes, Shyam messages Ram that he is just passing by a large telephone tower and after another 15 minutes Ram messages Shyam that he is just passing by an old banyan tree. After some more time has elapsed, Ram and Shyam stop. They stop at the same point of time. If the straight-line distance between Ram and Shyam now is 50 km, how far is Shyam from the banyan tree (in km)? (Assume that Ram and Shyam travel on a flat surface.)",
+   "opts": [
+    "45",
+    "20 ​ − 5 5",
+    "20 ​ + 5 5",
+    "​ 3 115",
+    "5 ​ 21"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "51": {
+   "sec": "XQA",
+   "q": "Two lighthouses, located at points A and B on the earth, are 60 feet and 40 feet tall respectively. Each lighthouse is perfectly vertical and the land connecting A and B is perfectly flat. The topmost point of the lighthouse at A is A’ and of the lighthouse at B is B’. Draw line segments A’B and B’A, and let them intersect at point C’. Drop a perpendicular from C’ to touch the earth at point C. What is the length of CC’ in feet?",
+   "opts": [
+    "20",
+    "25",
+    "30",
+    "24",
+    "The distance between A and B is also needed to solve this"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "52": {
+   "sec": "XQA",
+   "q": "A man is laying stones, from start to end, along the two sides of a 200-meter walkway. The stones are to be laid 5 meters apart from each other. When he begins, all the stones are present at the start of the walkway. He places the first stone on each side at the walkway’s start. For all the other stones, the man lays the stones first along one of the walkway’s sides, then along the other side in an exactly similar fashion. However, he can carry only one stone at a time. To lay each stone, the man walks to the spot, lays the stone, and then walks back to pick another. After laying all the stones, the man walks back to the start, which marks the end of his work. What is the total distance that the man walks in executing this work? Assume that the width of the walkway is negligible.",
+   "opts": [
+    "16400 metres",
+    "4100 metres",
+    "8050 metres",
+    "16200 metres",
+    "8200 metres"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "53": {
+   "sec": "XQA",
+   "q": "A rectangular swimming pool is 50 meters long and 25 meters wide. Its depth is always the same along its width but linearly increases along its length from 1 meter at one end to 4 meters at the other end. How much water (in cubic meters) is needed to completely fill the pool?",
+   "opts": [
+    "2500",
+    "3125",
+    "3750",
+    "1875",
+    "1250"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "54": {
+   "sec": "XQA",
+   "q": "A shop sells bags in three sizes: small, medium and large. A large bag costs Rs.1000, a medium bag costs Rs.200, and a small bag costs Rs.50. Three buyers, Ashish, Banti and Chintu, independently buy some numbers of these types of bags. The respective amounts spent by Ashish, Banti and Chintu are equal. Put together, the shop sells 1 large bag, 15 small bags and some medium bags to these three buyers. What is the minimum number of medium bags that the shop sells to them?",
+   "opts": [
+    "5",
+    "9",
+    "4",
+    "10",
+    "7"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "55": {
+   "sec": "XQA",
+   "q": "In the figure given below, the circle has a chord AB of length 12 cm, which makes an angle of at the center of the circle, O. ABCD, as shown in the diagram, is a rectangle. OQ is the perpendicular bisector of AB, intersecting the chord AB at P, the arc AB at M and CD at Q. OM = MQ. The area of the region enclosed by the line segments AQ and QB,and the arc BMA, is closest to (in cm ): 2\n\n[[IMG:p024_5]]",
+   "opts": [
+    "215",
+    "137",
+    "35",
+    "63",
+    "69"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "56": {
+   "sec": "XQA",
+   "q": "Which of the given companies has seen the highest year-on-year growth (in percentage) in any single year during this five-year period?",
+   "opts": [
+    "P",
+    "There was a tie among multiple companies",
+    "R",
+    "Q",
+    "S"
+   ],
+   "group": "56-58",
+   "ans": "D"
+  },
+  "57": {
+   "sec": "XQA",
+   "q": "It was discovered later that one of the companies misreported its revenue of one of the years. If the misreported revenue is replaced by the correct revenue, the revenues of that company over the five-year period will be in an arithmetic progression. The company that misreported its revenue was",
+   "opts": [
+    "R or S",
+    "S only",
+    "P or R",
+    "P or S",
+    "P only"
+   ],
+   "group": "56-58",
+   "ans": "D"
+  },
+  "58": {
+   "sec": "XQA",
+   "q": "During the period from 2014 to 2015, the revenue increased by 25% for three of the companies and by 50% for the remaining company. The total increase in revenue, for all four companies put together, was Rs. 125 lakhs. Which of the following CANNOT be true?",
+   "opts": [
+    "From 2014 to 2015, the increases in revenues of at least two companies were the same",
+    "The revenue of Q in 2014 was the same as the revenue of R in 2014",
+    "The company that experienced the 50% increase in revenue also experienced the maximum increase in revenue in absolute terms",
+    "The 2014 revenues of P and R cannot be determined uniquely",
+    "From 2014 to 2015, the revenues of P and R increased by different amounts"
+   ],
+   "group": "56-58",
+   "ans": "A"
+  },
+  "59": {
+   "sec": "XQA",
+   "q": "A box contains 6 cricket balls, 5 tennis balls and 4 rubber balls. Of these, some balls are defective. The proportion of defective cricket balls is more than the proportion of defective tennis balls but less than the proportion of defective rubber balls. Moreover, the overall proportion of defective balls is twice the proportion of defective tennis balls. What BEST can be said about the number of defective rubber balls in the box?",
+   "opts": [
+    "It is either 2 or 3",
+    "It is exactly 2",
+    "It is exactly 3",
+    "It is either 3 or 4",
+    "It is either 0 or 1"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "60": {
+   "sec": "XQA",
+   "q": "When expressed in a decimal form, which of the following numbers will be non - terminating as well as non- repeating?",
+   "opts": [
+    "1 ) ] ​2 π\n\nπ) [( π\n\n​ ​ + 1 − ( 2",
+    "sin 1 + 2 ∘ sin 2 + 2 ∘ .... + sin 89 2 ∘\n\n​2 4 ) ​3",
+    "​ 3 ​ − ​ + 2 ( 2",
+    "3 729)\n\n​ (\n\n​ 7 22\n\n​ + 3",
+    "2\n\n3 ...\n\nπ) ​ + ( 4\n\nπ)\n\nπ)\n\n(4 −π)[1 + ​ + ( 4\n\n​ + ( 4\n\n(infinite terms)]"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "61": {
+   "sec": "XQA",
+   "q": "A rectangular field is 40 meters long and 30 meters wide. Draw diagonals on this field and then draw circles of radius 1.25 meters, with centers only on the diagonals. Each circle must fall completely within the field. Any two circles can touch each other but should not overlap. What is the maximum number of such circles that can be drawn in the field?",
+   "opts": [
+    "38",
+    "39",
+    "36",
+    "37",
+    "40"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "62": {
+   "sec": "XQA",
+   "q": "A hare and a tortoise run between points O and P located exactly 6 km from each other on a straight line. They start together at O, go straight to P and then return to O along the same line. They run at constant speeds of 12 km/hr and 1 km/hr respectively. Since the tortoise is slower than the hare, the hare shuttles between O and P until the tortoise goes once to P and returns to O. During the run, how many times are the hare and the tortoise separated by an exact distance of 1 km from each other?",
+   "opts": [
+    "24",
+    "42",
+    "22",
+    "48",
+    "40\n\nZ = 15A − 2 3B + 4 C + 0.5D"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "63": {
+   "sec": "XQA",
+   "q": "Consider the four variables A, B, C and D and a function Z of these variables, It is given that A, B, C and D must be non-negative integers and that all of the following relationships must hold: i) 2A + B ≤2 4A + 2B + C ≤12 3A + 4B + D ≤15\n\nii)\n\niii) If Z needs to be maximised, then what value must D take?",
+   "opts": [
+    "15",
+    "12",
+    "0",
+    "10",
+    "5"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "64": {
+   "sec": "XQA",
+   "q": "XYZ is an equilateral triangle, inscribed in a circle. P is a point on the arc YZ such that X and P are on opposite sides of the chord YZ. Which of the following MUST always be true?",
+   "opts": [
+    "XZ + YP = XY + PZ",
+    "XP = XY",
+    "XP + PZ = XY + YP",
+    "XP = YP + PZ",
+    "XP = XY + YZ"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "65": {
+   "sec": "XQA",
+   "q": "X, Y and Z start a web-based venture together. X invests Rs. 2.5 lakhs, Y invests Rs. 3.5 lakhs, and Z invests Rs. 4 lakhs. In the first year, the venture makes a profit of Rs. 2 lakhs. A part of the profit is shared between Y and Z in the ratio of 2:3, and the remaining profit is divided among X, Y and Z in the ratio of their initial investments. The amount that Z receives is four times the amount that X receives. How much amount does Y receive?",
+   "opts": [
+    "Rs. 102,500",
+    "Rs. 93,750",
+    "Rs. 74,250",
+    "Rs. 75,000",
+    "Rs. 80,200"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "66": {
+   "sec": "XQA",
+   "q": "Mohanlal, a prosperous farmer, has a square land of side 2 km. For the current season, he decides to have some fun. He marks two distinct points on one of the diagonals of the land. Using these points as centers, he constructs two circles. Each of these circles falls completely within the land, and touches at least two sides of the land. To his surprise, the radii of both the circles are exactly equal to km. Mohanlal plants potatoes on the overlapping portion of these circles. Calculate the area on which Mohanlal planted potatoes (in sq. km). ​3 2",
+   "opts": [
+    "​ 27 5(π+4)",
+    "​ 27 2(2π−3 ​) 3",
+    "​ 9 (π−2)",
+    "​ 9 2(π−2)",
+    "​ 27 4(π−3 ​) 3"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "67": {
+   "sec": "XQA",
+   "q": "Which of the following CANNOT be obtained from the given information?",
+   "opts": [
+    "Number of students choosing E1",
+    "Number of students choosing either E1 or E2 or both, but not E3",
+    "Number of students choosing both E1 and E2",
+    "Number of students choosing E3",
+    "Number of students choosing exactly one elective"
+   ],
+   "group": "67-68",
+   "ans": "C"
+  },
+  "68": {
+   "sec": "XQA",
+   "q": "In addition to the given information, which of the following information is NECESSARY and SUFFICIENT to compute the number of students choosing only E1, only E2 and only E3?",
+   "opts": [
+    "Number of students choosing only E2, and number of students choosing both E2 and E3",
+    "Number of students choosing both E1 and E2, number of students choosing both E2 and E3, and number of students choosing both E3 and E1",
+    "Number of students choosing only E1, and number of students choosing both E2 and E3",
+    "No extra information is necessary",
+    "Number of students choosing both E1 and E2"
+   ],
+   "group": "67-68",
+   "ans": "A"
+  },
+  "69": {
+   "sec": "XQA",
+   "q": "Ashok has a bag containing 40 cards, numbered with the integers from 1 to 40. No two cards are numbered with the same integer. Likewise, his sister Shilpa has another bag containing only five cards that are numbered with the integers from 1 to 5, with no integer repeating. Their mother, Latha, randomly draws one card each from Ashok’s and Shilpa’s bags and notes down their respective numbers. If Latha divides the number obtained from Ashok’s bag by the number obtained from Shilpa’s, what is the probability that the remainder will not be greater than 2?",
+   "opts": [
+    "0.8",
+    "0.91",
+    "0.73",
+    "0.94",
+    "0.87"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "70": {
+   "sec": "XQA",
+   "q": "X, Y, and Z are three software experts, who work on upgrading the software in a number of identical systems. X takes a day off after every 3 days of work, Y takes a day off after every 4 days of work and Z takes a day off after every 5 days of work. Starting afresh after a common day off, i) X and Y working together can complete one new upgrade job in 6 days ii) Z and X working together can complete two new upgrade jobs in 8 days iii) Y and Z working together can complete three new upgrade jobs in 12 days. If X, Y and Z together start afresh on a new upgrade job (after a common day off), exactly how many days will be required to complete this job?",
+   "opts": [
+    "3 days",
+    "4 days",
+    "2 days",
+    "3.5 days",
+    "2.5 days"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "71": {
+   "sec": "XQA",
+   "q": "What is the remainder if is divided by 7?",
+   "opts": [
+    "5",
+    "0",
+    "3",
+    "1",
+    "6"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "72": {
+   "sec": "XQA",
+   "q": "Six drums are used to store water. Five drums are of equal capacity, while the sixth drum has double the capacity of each of these five drums. On one morning, three drums are found half full, two are found two- thirds full and one is found completely full. It is attempted to transfer all the water to the smaller drums. How many smaller drums are adequate to store the water?",
+   "opts": [
+    "Three but not two",
+    "Four but not three",
+    "Three or four, depending on which drum had how much water initially",
+    "Five but not four",
+    "Five may be inadequate, depending on which drum had how much water initially"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "73": {
+   "sec": "XQA",
+   "q": "Based on the given information, how many nations can be uniquely identified?",
+   "opts": [
+    "6",
+    "9",
+    "3",
+    "2",
+    "7"
+   ],
+   "group": "73-75",
+   "ans": "A"
+  },
+  "74": {
+   "sec": "XQA",
+   "q": "Based on the given information, which of the following CANNOT be ruled out?",
+   "opts": [
+    "US is Nation I",
+    "Russia is Nation G",
+    "China is Nation C",
+    "Japan is Nation E",
+    "India is Nation B"
+   ],
+   "group": "73-75",
+   "ans": "D"
+  },
+  "75": {
+   "sec": "XQA",
+   "q": "Which of the following information, when considered in addition to the given information, does not allow us to completely identify the nine nations in the graph?",
+   "opts": [
+    "Germany’s industry GDP is US $1.2 trillion",
+    "The nation ranked fourth in terms of agriculture GDP has its agriculture GDP valued at US $150 billion",
+    "In terms of percentage contribution to the respective nations’ GDP, France and Japan’s agriculture sectors contribute the same",
+    "Japan’s industry GDP is US $1.25 trillion",
+    "Both Japan’s and Germany’s industry GDPs are more than US $1 trillion"
+   ],
+   "group": "73-75",
+   "ans": "A"
+  },
+  "76": {
+   "sec": "GK",
+   "q": "Margaret Atwood and Bernardine Evaristo have been recently awarded with:",
+   "opts": [
+    "The Hugo Award",
+    "The Man Booker Prize",
+    "The Costa Book Awards",
+    "The Pulitzer Prize",
+    "The Nobel Prize"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "77": {
+   "sec": "GK",
+   "q": "In which Indian state did president Ram Nath Kovind serve as Governor?",
+   "opts": [
+    "Jharkhand",
+    "Bihar",
+    "Uttar Pradesh",
+    "West Bengal",
+    "Chhattisgarh"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "78": {
+   "sec": "GK",
+   "q": "Malfunction of which of the following organs is the MOST common cause of vertigo?",
+   "opts": [
+    "Stomach",
+    "Kidney",
+    "Ear",
+    "Heart",
+    "Lung"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "79": {
+   "sec": "GK",
+   "q": "Which Indian startup was acquired by Walmart?",
+   "opts": [
+    "Big Basket",
+    "Makemytrip",
+    "Ola",
+    "Flipkart",
+    "Big Bazaar"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "80": {
+   "sec": "GK",
+   "q": "Which Indian bank was the FIRST to issue “Green Bonds” for financing renewable and clean energy projects?",
+   "opts": [
+    "State Bank of India",
+    "ICICI Bank",
+    "Bandhan Bank",
+    "Yes Bank",
+    "Axis Bank"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "81": {
+   "sec": "GK",
+   "q": "Which organization’s mascot was R.K. Lakshman’s “the common man”?",
+   "opts": [
+    "Air Deccan",
+    "HMT",
+    "Nerolac Paints",
+    "Khadi Gramodyog Limited",
+    "Asian Paints"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "82": {
+   "sec": "GK",
+   "q": "Which deer is also known as “the dancing deer” of Manipur?",
+   "opts": [
+    "Sangai",
+    "Hog deer",
+    "Sambar",
+    "Chital",
+    "White tailed deer"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "83": {
+   "sec": "GK",
+   "q": "Which is the largest landlocked salt water lake in India?",
+   "opts": [
+    "Vembanad Lake",
+    "Chilika Lake",
+    "Sambhar Lake",
+    "Chital Lake",
+    "Pulicat Lake"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "84": {
+   "sec": "GK",
+   "q": "What did India commit to achieve under the Paris Climate Agreement (2015) as outlined in its Intended Nationally Determined Contributions report submitted to the UNFCCC?",
+   "opts": [
+    "Reduce the energy intensity of its GDP by 33 to 35 percent by 2030 from 2005 levels",
+    "Reduce the pesticide intensity of its GDP by 33 to 35 percent by 2030 from 2005 levels",
+    "Reduce the emissions intensity of its GDP by 33 to 35 percent by 2030 from 2005 levels",
+    "Reduce the water intensity of its GDP by 33 to 35 percent by 2030 from 2005 levels",
+    "Reduce the material intensity of its GDP by 33 to 35 percent by 2030 from 2005 levels"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "85": {
+   "sec": "GK",
+   "q": "What does the “Earth Overshoot Day” indicate?",
+   "opts": [
+    "It marks the date when humanity’s demand for ecological resources and services in a given year exceeds what the Earth can regenerate in that year",
+    "It marks the date when the Earth’s axis changes during its annual orbit around the Sun",
+    "It marks the date when humanity’s demand for natural resources and services in a given year exceeds what the Earth can regenerate in that year",
+    "It marks the date when humanity’s demand for material resources in a given year exceeds what the Earth can regenerate in that year",
+    "It marks the date when humanity’s demand for non-material resources in a given year exceeds what the Earth can regenerate in that year"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "86": {
+   "sec": "GK",
+   "q": "In which state was the first ever environmental referendum held?",
+   "opts": [
+    "Chhattisgarh",
+    "Maharashtra",
+    "Jharkhand",
+    "Madhya Pradesh",
+    "Odisha"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "87": {
+   "sec": "GK",
+   "q": "Match the following folk theater forms with their associated states:\n\n[[IMG:p036_4]]",
+   "opts": [
+    "ABCDE- RSTPQ",
+    "ABCDE-PQRST",
+    "ABCDE- QSTRP",
+    "ABCDE-SRTQP",
+    "ABCDE-RSTQP"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "88": {
+   "sec": "GK",
+   "q": "Omuamua is:",
+   "opts": [
+    "An interstellar object",
+    "A small primate",
+    "A Buddhist chant",
+    "NASA’s spaceship to Pluto",
+    "A character in the TV series “Star Trek”"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "89": {
+   "sec": "GK",
+   "q": "In which Indian state is Sriharikota located?",
+   "opts": [
+    "Andhra Pradesh",
+    "Odisha",
+    "Telangana",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "90": {
+   "sec": "GK",
+   "q": "What does the book \"Silent Spring\" (1962) by Rachel Carson highlight?",
+   "opts": [
+    "The adverse health effects caused by the ozone layer depletion",
+    "The adverse health effects caused by the indiscriminate use of lead in fuels",
+    "The adverse environmental effects caused by the indiscriminate use of pesticides",
+    "The adverse environmental effects caused by the indiscriminate use of plastics",
+    "The adverse environmental effects caused by the indiscriminate destruction of forests"
+   ],
+   "group": null,
+   "ans": "C"
+  },
+  "91": {
+   "sec": "GK",
+   "q": "“Rakhigarhi” is associated with:",
+   "opts": [
+    "Mayan civilization",
+    "Indus valley civilization",
+    "Irrawaddy civilization",
+    "Raksha Bandhan",
+    "Kalasha people"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "92": {
+   "sec": "GK",
+   "q": "When Coca Cola exited India, which cola brand was created and marketed by the Government of India to provide jobs to those who earlier were employed by Coca Cola?",
+   "opts": [
+    "Double Cola",
+    "Bovonto",
+    "Campa Cola",
+    "Double Seven",
+    "Thums Up"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "93": {
+   "sec": "GK",
+   "q": "Which of the following rivers does not cross international borders?",
+   "opts": [
+    "Ganga",
+    "Brahmaputra",
+    "Ravi",
+    "Tapi",
+    "Teesta"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "94": {
+   "sec": "GK",
+   "q": "The phrase “How dare you?” is BEST associated with:",
+   "opts": [
+    "Malala Yousafzai",
+    "Greta Thunberg",
+    "Michelle Obama",
+    "Boris Johnson",
+    "Emmanuel Macron"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "95": {
+   "sec": "GK",
+   "q": "Which Indian state enjoys special provisions under Article 371(D)?",
+   "opts": [
+    "Jharkhand",
+    "Arunachal Pradesh",
+    "Tripura",
+    "Andhra Pradesh",
+    "Meghalaya"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "96": {
+   "sec": "GK",
+   "q": "Who among the following was awarded the Ramon Magsaysay award in 2019?",
+   "opts": [
+    "T.M. Krishna",
+    "Fayed Souza",
+    "Shekhar Gupta",
+    "Arnab Goswami",
+    "Ravish Kumar"
+   ],
+   "group": null,
+   "ans": "E"
+  },
+  "97": {
+   "sec": "GK",
+   "q": "Which organization funded the Indian Cricket League?",
+   "opts": [
+    "Zee Entertainment Enterprises",
+    "Board of Control for Cricket in India",
+    "International Cricket Council",
+    "Star Sports Enterprises",
+    "Star Sports Global LLC"
+   ],
+   "group": null,
+   "ans": "A"
+  },
+  "98": {
+   "sec": "GK",
+   "q": "Match the following foreign travelers with the rulers of that period\n\n[[IMG:p038_6]]",
+   "opts": [
+    "ABCDE-RQSPT",
+    "ABCDE-PRTQS",
+    "ABCDE-RPQTS",
+    "ABCDE-QRTSP",
+    "ABCDE-PQRST"
+   ],
+   "group": null,
+   "ans": "D"
+  },
+  "99": {
+   "sec": "GK",
+   "q": "Match the following authors with their works:\n\n[[IMG:p039_4]]",
+   "opts": [
+    "ABCDE-SRPTQ",
+    "ABCDE-RSPTQ",
+    "ABCDE-PQRST",
+    "ABCDE-TSPRQ",
+    "ABCDE-TRQSP"
+   ],
+   "group": null,
+   "ans": "B"
+  },
+  "100": {
+   "sec": "GK",
+   "q": "Which Indian state has different capitals in summer and winter?",
+   "opts": [
+    "Sikkim",
+    "Mizoram",
+    "Maharashtra",
+    "Telangana",
+    "Gujarat"
+   ],
+   "group": null,
+   "ans": "C"
+  }
+ },
+ "groups": {
+  "5-7": {
+   "sec": "VALR",
+   "text": "Read the passage below and answer the 3 associated questions:\n\nOnce, during a concert of cathedral organ music, as I sat getting gooseflesh amid that tsunami of sound, I was struck with a thought: for a medieval peasant, this must have been the loudest human-made sound they ever experienced, awe-inspiring in now-unimaginable ways. No wonder they signed up for the religion being proffered. And now we are constantly pummeled with sounds that dwarf quaint organs. Once, hunter-gatherers might chance upon honey from a beehive and thus briefly satisfy a hardwired food craving. And now we have hundreds of carefully designed commercial foods that supply a burst of sensation unmatched by some lowly natural food. Once, we had lives that, amid considerable privation, also offered numerous subtle, hard-won pleasures. And now we have drugs that cause spasms of pleasure and dopamine release a thousandfold higher than anything stimulated in our old drug-free world. An emptiness comes from this combination of over-the-top nonnatural sources of reward and the inevitability of habituation; this is because unnaturally strong explosions of synthetic experience and sensation and pleasure evoke unnaturally strong degrees of habituation. This has two consequences. First, soon we barely notice the fleeting whispers of pleasure caused by leaves in autumn, or by the lingering glance of the right person, or by the promise of reward following a difficult, worthy task. And the other consequence is that we eventually habituate to even those artificial deluges of intensity. If we were designed by engineers, as we consumed more, we’d desire less. But our frequent human tragedy is that the more we consume, the hungrier we get. More and faster and stronger. What was an unexpected pleasure yesterday is what we feel entitled to today, and what won’t be enough tomorrow."
+  },
+  "9-10": {
+   "sec": "VALR",
+   "text": "Read the poem below and answer the 2 associated questions:\n\nSome say the world will end in fire, Some say in ice. From what I’ve tasted of desire I hold with those who favor fire. But, if it had to perish twice, I think I know enough of hate\n\nTo know that for destruction ice Is also great And would suffice."
+  },
+  "12-14": {
+   "sec": "VALR",
+   "text": "Read the passage below and answer the 3 associated questions:\n\nThere is nothing spectacularly new in the situation. Most old-societies-turned-young-nation-states learn to live in a world dominated by the psychology and culture of exile. For some, the twentieth century has been a century of refugees. Others like Hannah Arendt have identified refugees as virtually a new species of human being who have come to symbolize the distinctive violence of our time. Refugees as contemporary symbols, however, proclaim something more than a pathology of a global nation-state system. They also represent a state of mind, a form of psychological displacement that has become endemic to modernizing societies. One does not even have to cross national frontiers to become a refugee; one can choose to be seduced by the ‘pull’ of self- induced displacement rather than be ‘pushed’ by an oppressive or violent system at home. It is this changed status of territoriality in human life that explains why, in immigrant societies like the United States, the metaphor of exile is now jaded. Some have already begun to argue that human beings need not have a ‘home’ as it has been traditionally understood in large parts of the world, that the idea itself is a red herring. While the idea of exile begins to appear trite in intellectual circles, an increasingly large proportion of the world is getting reconciled to living with the labile sense of self. Exile no longer seems a pathology or an affliction. Displacement and the psychology of exile are in; cultural continuities and settled communities are out; there is a touch of ennui about them."
+  },
+  "19-21": {
+   "sec": "VALR",
+   "text": "Read the passage below and answer the 3 associated questions:\n\nThe nature of knowledge cannot survive unchanged within this context of general transformation. It can fit into the new channels, and become operational, only if learning is translated into quantities of information. We can predict that anything in the constituted body of knowledge that is not translatable in this way will be abandoned and that the direction of new research will be dictated by the possibility of its eventual results being translatable into computer language. The “producers” and users of knowledge must know, and will have to, possess the means of translating into these languages whatever they want to invent or learn. Research on translating machines is already well advanced. Along with the hegemony of computers comes a certain logic, and therefore a certain set of prescriptions determining which statements are accepted as “knowledge” statements. We may thus expect a thorough exteriorisation of knowledge with respect to the “knower,” at whatever point he or she may occupy in the knowledge process. The old principle that the acquisition of knowledge is indissociable from the training (Bildung) of minds, or even of individuals, is becoming obsolete and will become ever more so. The relationships of the suppliers and users of knowledge to the knowledge they supply and use is now tending, and will increasingly tend, to assume the form already taken by the relationship of commodity producers and consumers to the commodities they produce and consume - that is, the form of value. Knowledge is and will be produced in order to be sold, it is and will be consumed in order to be valorised in a new production: in both cases, the goal is exchange. Knowledge ceases to be an end in itself, it loses its “use-value.”"
+  },
+  "22-24": {
+   "sec": "VALR",
+   "text": "Read the passage below and answer the 3 associated questions:\n\nIt’s as if someone were out there making up pointless jobs just for the sake of keeping us all working. And here, precisely, lies the mystery. In capitalism, this is precisely what is not supposed to happen. Sure, in the old inefficient socialist states like the Soviet Union, where employment was considered both a right and a sacred duty, the system made up as many jobs as it had to. (This is why in Soviet department stores it took three clerks to sell a piece of meat.) But, of course, this is the very sort of problem market competition is supposed to fix. According to economic theory, at least, the last thing a profit-seeking firm is going to do is shell out money to workers they don’t really need to employ. Still, somehow, it happens. While corporations may engage in ruthless downsizing, the layoffs and speed-ups invariably fall on that class of people who are actually making, moving, fixing, and maintaining things. Through some strange alchemy no one can quite explain, the number of salaried paper pushers ultimately seems to expand, and more and more employees find themselves—not unlike Soviet workers, actually—working forty- or even fifty-hour weeks on paper but effectively working fifteen hours just as Keynes predicted, since the rest of their time is spent organizing or attending motivational seminars, updating their Facebook profiles, or downloading TV box sets. The answer clearly isn’t economic: it’s moral and political. The ruling class has figured out that a happy and productive population with free time on their hands is a mortal\n\ndanger. (Think of what started to happen when this even began to be approximated in the sixties.) And, on the other hand, the feeling that work is a moral value in itself, and that anyone not willing to submit themselves to some kind of intense work discipline for most of their waking hours deserves nothing, is extraordinarily convenient for them."
+  },
+  "27-29": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: Vindhya, Shabnam and Amala are interning at a software organization as part of the requirement of their B- school curriculum. The organization has allotted each of them a project based on their area of specialization. In the first meeting with the HR head, they are informed of a PPO possibility (pre-placement offer, i.e., an offer to join the company after their MBA), based on their performance. All of them are eager to convert their internship into a job offer. Each of them is assigned a mentor who evaluates the intern's performance along with the HR head."
+  },
+  "30-32": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: A Multinational Company (MNC) sources pristine natural spring water from Bori, a village in Satpura mountains. The unprocessed natural spring water is directly bottled by the MNC. The company brands it as “Natural Spring Water” and sells at 50% premium vis-a-vis other brands that sell processed water. The local panchayat, under the Panchayati Raj Act, 1992 controls the spring water usage. Hence, the company signed a 30-year contract with the panchayat for exclusive access to the spring water for business purposes. This contract contributes 50% to the panchayat’s revenues besides providing 250 jobs in the panchayat. The spring also meets domestic and agricultural needs of the people of Bori and the surrounding villages."
+  },
+  "33-35": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: The Small Shop, selling computer peripherals, is the only one of its kind in the remote village of Turturunk. Because online purchases take two weeks or more to arrive, The Small Shop is a quick stop for buying items such as pen drives and USB cables. Besides selling computer peripherals, The Small Shop also undertakes repairs of out-of-warranty products."
+  },
+  "36-38": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: When Deepti opened the package, she was aghast. She received cotton pillow covers instead of satin pillow covers, she had ordered. Deepti ordered them for her father from a popular e-commerce website that hosted products of many sellers. Confused, Deepti contacted the seller’s office using the details given on the package. The seller’s representative profusely regretted and promised to send the satin pillow covers at no extra cost. He added that Deepti need not return the cotton covers she received. Deepti happily accepted the deal. A few days later, Deepti received another package from the seller. Unfortunately, this package also contained cotton pillow covers. Completely disillusioned with the seller’s professionalism, Deepti decided to put to use these cotton pillow covers also."
+  },
+  "39-41": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: Rakesh, who hailed from Dhanbad, worked in Jamshedpur with SPCIL, a government construction company. Although HR policies concerning job security & work-life balance attracted Rakesh to SPCIL, over time he found his work monotonous with no growth opportunities. However, the proximity to Dhanbad enabled him to visit his parents at his convenience. Recently Rakesh applied to Grow and Prosper (G&P), a multinational company engaged in construction related operations, making inroads into many Indian states. G&P interviewed Rakesh and offered him three times his current salary at SPCIL."
+  },
+  "42-44": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: Two industrial towns, Jayanagar and Ramnagar, about 15 kms. apart, are similar in land area, population, ethnic diversity and per capita incomes. Jagdeep Singh owns a bakery named Le Baguette in Jayanagar. He specializes in croissants, masala bread and whole wheat bread; eggless cakes are also a favorite. Among the four bakeries in Jayanagar, Jagdeep’s bakery with a market share of 30% is second only to the oldest Le Croissant bakery whose market share is 40%. Le Croissant commands a loyal customer base and does not offer eggless varieties."
+  },
+  "45-47": {
+   "sec": "DM",
+   "text": "Read the situation below and answer the 3 associated questions: A powerful, intelligent king Vanamali once ruled over an ancient kingdom, Vanarajya. The kingdom was known for its high mountains and sprawling plains, and ninety percent of its land was under forest cover. Trade in forest produce was the mainstay of its economy, supported by subsistence agriculture. With the increase of population, over time the forest in the plains was cleared for agriculture. The forest in the mountains continued to supply nutrient-enriched water and abundant forest produce to the plains. As a result, agricultural yields were bountiful. The plains prospered as compared to the mountains."
+  },
+  "56-58": {
+   "sec": "XQA",
+   "text": "Read the information given below and answer the 3 associated questions. During 2015-2019, the revenues of four companies P-S were as follows:\n\n[[IMG:p024_6]]"
+  },
+  "67-68": {
+   "sec": "XQA",
+   "text": "Read the information given below and answer the 2 associated questions.\n\n190 students have to choose at least one elective and at most two electives from a list of three electives: E1, E2 and E3. It is found that the number of students choosing E1 is half the number of students choosing E2, and one third the number of students choosing E3. Moreover, the number of students choosing two electives is 50."
+  },
+  "73-75": {
+   "sec": "XQA",
+   "text": "Read the information given below and answer the 3 associated questions. The following graph depicts sector-wise percentage contributions to the gross domestic product (GDP) of nine nations, labelled “Nation A”, “Nation B” and so on. It is known that these nations are Brazil, China, France, Germany, India, Japan, Russia, the UK and the USA, but not necessarily in the same order.\n\n[[IMG:p032_5]]\n\nThe following, however, are known: i) The GDPs of the nine nations (in US $ trillion) are:\n\n[[IMG:p032_6]]\n\nii) China has the highest agriculture sector GDP, valued at US $1 trillion, followed respectively by the USA and India iii) In terms of percentage contribution to the respective nations’ GDPs by their service sectors, the UK and France are respectively the first and the second iv) Nation A, Nation B and Nation G have the same GDP v) The GDP of India’s industry sector is lower than the GDP of Russia’s industry sector. However,it is larger than that of Brazil's industry sector"
+  }
+ }
+}

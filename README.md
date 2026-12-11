@@ -79,6 +79,8 @@ Past XAT papers, under `07 XAT ▸ Papers`, one deck per year. XAT questions hav
 | XAT 2023 | 26 | 22 | 28 | 25 | 101 |
 | XAT 2022 | 26 | 21 | 28 | 25 | 100 |
 | XAT 2021 | – | – | 28 | – | 28 |
+| XAT 2020 | 26 | 21 | 28 | 25 | 100 |
+| XAT 2019 | 26 | 21 | 27 | 25 | 99 |
 
 Alongside the question cards there are set cards (a whole RC passage or DILR set on one card), formula and technique cards, a practice card for each topic area, and a card for each paper with a practice mode and a timed mock.
 

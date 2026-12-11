@@ -75,7 +75,7 @@ class Xat:
         a, b = map(int, gid.split("-"))
         sec = self.G[gid]["sec"]
         if context is None: context = self.G[gid]["text"]
-        m = re.match(r"\s*((?:Read|Go through) the (?:following|information|poem)[^\n]*?(?:follows?|follow)\.?)\s*(?:\n|Comprehension:)", context)
+        m = re.match(r"\s*((?:Read|Go through) the (?:following|information|poem|situation|passage)[^\n]*?(?:follows?|follow|associated questions)[\.:]?)(?:\s*\n|\s*Comprehension:|\s+(?=[A-Z]))", context)
         if m:
             directions = directions or m.group(1); context = context[m.end():]
         context = re.sub(r"^\s*Comprehension:\s*", "", context)

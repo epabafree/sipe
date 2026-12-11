@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.38.0
+
+Added XAT 2020 (100 questions) and XAT 2019 (99 questions), with 29 set cards, under `07 XAT ▸ Papers`.
+
+- XAT 2020, QA Q55: the circle-and-rectangle figure is drawn.
+- XAT 2020, QA Q56–58: the four companies’ revenues are given as a table.
+- XAT 2020, QA Q73–75: the nine-nation sector-share chart is redrawn as stacked bars with every value labelled, the GDP list is a table, and the set solution identifies six nations step by step.
+- XAT 2019, QA Q60, Q61 and Q63: the trapezium, the square-and-triangles figure and the two right triangles are drawn.
+- XAT 2019, QA Q69–71: the majors pie chart and the physics-by-city bar chart are redrawn.
+- XAT 2019, QA Q72–74: the train timetable is split into down and up tables, and the set solution tabulates each leg’s travel time and time-zone offset.
+- XAT 2020 and 2019, GK: matching questions are given as two lists.
+- The poems in both papers are set out line by line, and every numbered or lettered list is set out one item per line.
+- Formulas in both papers are typeset as maths.
+
 ## v0.37.0
 
 Added XAT 2022 (100 questions) and the QA & DI section of XAT 2021 (28 questions), with 21 set cards, under `07 XAT ▸ Papers`. The 2021 paper card is titled as a QA & DI section.
