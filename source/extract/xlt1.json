@@ -1,0 +1,1212 @@
+{
+ "q": {
+  "1": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "A box contains 25 red balls and 20 blue balls. An unbiased die is rolled, if the result is an even number, then 3 red balls and 1 blue ball are taken out from the box without replacement and if the result is an odd number, then 2 blue balls and 1 red ball are taken out from the box without replacement. If the die is rolled 4 times, then what is the probability that the total number of red balls, which are taken out, is more than the number of blue balls, which are taken out?",
+   "opts": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ans": "D"
+  },
+  "2": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Two circles each of radius ‘r’ units touch each other at the point C1. With C1 as the centre, another circle of radius ‘r’ units is drawn as shown in the figure given below. Find the area (in square units) of the shaded region.",
+   "opts": [
+    "( √ )",
+    "( √ )",
+    "( )",
+    "(√ )"
+   ],
+   "ans": "D"
+  },
+  "4": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Eighty players numbered I through 80 are standing in a row, one behind the other, in the increasing order of their numbers. The physical director of the players performed eight successive inspections of the players and in each of the respective inspections he sent the first 10, 20, 30, 40, 50, 60, 70 and 80 players, from the front of the row to the end of the row. Each time the players being sent back one after another. After these eight rounds of inspections what is the position of the player numbered 5?",
+   "opts": [
+    "46th",
+    "45th",
+    "35th",
+    "None of these"
+   ],
+   "ans": "B"
+  },
+  "5": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Five friends A, B, C, D and E wear five different coloured shirts Red, White, Green, Blue, and Black (not necessarily in that order) and five different coloured Trousers Red, White, Green, Blue and Black (not necessarily in that order) such that no person wears the shirt and the trouser of same colour. It is known that neither B nor E wears the Blue trouser while A wears a Black shirt. A person has to wear only a White or Blue shirt with a White or Blue trouser. Which of the following gives a correct combination of the colour of A's trouser and the person wearing the Blue trouser given that D wears the Green shirt but not the Black trouser?",
+   "opts": [
+    "Green, D",
+    "Green, C",
+    "Red, D",
+    "cannot be determined"
+   ],
+   "ans": "B"
+  },
+  "6": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Consider the following parametric equations:\n\nx = 20 sinθ + 5 y = 10 cosθ– 4 Which of the following best describes the image made by the graph of these equations in the x-y plane?",
+   "opts": [
+    "A circle",
+    "An ellipse",
+    "A parabola",
+    "A hyperbola"
+   ],
+   "ans": "B"
+  },
+  "7": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "A bag contains two gems, either of which may be a ruby or an emerald (with equal probability). An emerald is added to the bag, the contents are well-shaken, and a random stone is drawn from the bag. If the stone drawn out is an emerald, what is the probability that the bag contains a ruby?",
+   "opts": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ans": "C"
+  },
+  "8": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "The auto fare in Ahmedabad has the following formula based upon the meter reading. The meter reading is rounded up to the next higher multiple of 4. For instance, if the meter reading is 37 paise, it is rounded up to 40 paise. The resultant is multiplied by 12. The final result is rounded up to the nearest multiple of 25 paise. If 53 paise is the meter reading, then what will be the actual fare?",
+   "opts": [
+    "6.75",
+    "6.50",
+    "6.25",
+    "7.25"
+   ],
+   "ans": "A"
+  },
+  "9": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "If f( )= , then find out the sum of series f(2) + f(3) + f(4) + …………………+ f(150).",
+   "opts": [
+    "",
+    "",
+    "",
+    "None of these"
+   ],
+   "ans": "D"
+  },
+  "10": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "Jacques, with his three children, went for a picnic to the Angel Falls. He wanted to use the given time quite usefully. So he placed on the ground three glass tumblers of capacities 3 litres, 5 litres and 8 litres with the last one having water to its fullest capacity and the other two being empty. He then asked his children a question .What is the minimum number of steps needed to make at least one glass tumbler hold exactly 4 litres by pouring water from one glass tumbler to another such that in each step you should transfer as much water as is required that will either empty the tumbler from which water is being poured out or cause to fill up the tumbler into which water is being poured into?.. The children were unable to figure out. Can you help them?",
+   "opts": [
+    "6",
+    "7",
+    "8",
+    "Impossible"
+   ],
+   "ans": "A"
+  },
+  "11": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "Umar Sherif, a loquacious talker, picks up a conversation with people whom he comes across when he regularly visits five places, viz, his office, his friend’s home, his uncle’s home, pool parlour and his multimedia class. On average he meets, on a day, 12, 8, 15, 10, 13 people at the abovementioned places respectively. He is also notorious for hurting the feelings of some persons. On average, he quarrels with two people when he plays pool, he fights with three people when he is in classroom, engages in heated arguments with three people in his office, is in good terms with people when he visits his uncle’s home and quarrels with three of his friends when he visits his friends home. If one were to pick a notorious activity of Umar, what is the probability that he has quarrelled with a person when he plays pool?",
+   "opts": [
+    "0.29",
+    "0.19",
+    "0.39",
+    "0.34"
+   ],
+   "ans": "B"
+  },
+  "12": {
+   "sec": "XQA",
+   "group": "12-14",
+   "page": 3,
+   "q": "Suppose that a cryptogram system is made by rotating the inner wheel 2 alphabets to the right and rotating the outer wheel 2 alphabets to the left. Starting with the inner wheel, what would APPLE be coded as?",
+   "opts": [
+    "BRRC7",
+    "8RNJC",
+    "8CCNR",
+    "8RNNC"
+   ],
+   "ans": "D"
+  },
+  "13": {
+   "sec": "XQA",
+   "group": "12-14",
+   "page": 3,
+   "q": "How many cryptogram system can be totally made from this device? (Starting inner wheel)",
+   "opts": [
+    "2315",
+    "1295",
+    "676",
+    "Indeterminate"
+   ],
+   "ans": "B"
+  },
+  "14": {
+   "sec": "XQA",
+   "group": "12-14",
+   "page": 4,
+   "q": "Assume that both the inner and outer wheels have been rotated one step, but you don’t know whether left or right. What would the rotations be if HOCJ9 has to decode to a proper English word? (Starting inner wheel)",
+   "opts": [
+    "Inner right, Outer right",
+    "Inner left, Outer left",
+    "Inner right, Outer left",
+    "Inner left, Outer right"
+   ],
+   "ans": "C"
+  },
+  "15": {
+   "sec": "XQA",
+   "group": null,
+   "page": 4,
+   "q": "Points P, Q, R and S divide the sides AB, BC, CD, DA of a rectangle ABCD in the ratio 1:2, as shown in the figure. What fraction of area of the rectangle ABCD is the area of the quadrilateral PQRS?",
+   "opts": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "ans": "D"
+  },
+  "17": {
+   "sec": "XQA",
+   "group": null,
+   "page": 4,
+   "q": "For what value of X would this system balance? (Assume the lever has negligible mass)",
+   "opts": [
+    "260",
+    "148",
+    "140",
+    "116"
+   ],
+   "ans": "D"
+  },
+  "18": {
+   "sec": "XQA",
+   "group": null,
+   "page": 4,
+   "q": "A test has 50 questions. A student scores 1 mark for a correct answer, –1/3 for a wrong answer, and –1/6 for not attempting a question. If the net score of a student is 32, the number of questions answered wrongly by that student cannot be less than",
+   "opts": [
+    "6",
+    "12",
+    "3",
+    "9"
+   ],
+   "ans": "C"
+  },
+  "19": {
+   "sec": "XQA",
+   "group": null,
+   "page": 4,
+   "q": "A certain perfume is available at a duty-free shop at the Bangkok international airport. It is priced in the Thai currency Baht but other currencies are also acceptable. In particular, the shop accepts Euro and US Dollar at the following rates of exchange:\n\nUS Dollar 1 = 41 Bahts Euro 1 = 46 Bahts The perfume is priced at 520 Bahts per bottle. After one bottle is purchased, subsequent bottles are available at a discount of 30%. Three friends S, R and M together purchase three bottles of the perfume, agreeing to share the cost equally. R pays 2 Euros. M pays 4 Euros and 27 Thai Bahts and S pays the remaining amount in US Dollars. How much does R owe to S in Thai Baht?",
+   "opts": [
+    "428",
+    "416",
+    "334",
+    "324"
+   ],
+   "ans": "D"
+  },
+  "20": {
+   "sec": "XQA",
+   "group": null,
+   "page": 5,
+   "q": "I was at a restaurant for dinner the other day. The bill came and I wanted to give the waiter a whole number of rupees, with the difference between what I give him and the bill being the tip. I always (that days also) tip between 10per cent and 15per cent of the bill (excluding extremes). Amount of the bill was a whole number. If the amount of bill is less than Rs. 21, then the maximum tip (as percentage of the bill amount) would be closest to",
+   "opts": [
+    "14.28%",
+    "12.78%",
+    "12.5%",
+    "14.89%"
+   ],
+   "ans": "A"
+  },
+  "21": {
+   "sec": "XQA",
+   "group": null,
+   "page": 5,
+   "q": "If [x] denotes the largest integer less than or equal to x, then [ ] + [ ] + [ ] +……..+ [ ] =",
+   "opts": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "ans": "D"
+  },
+  "22": {
+   "sec": "XQA",
+   "group": "22-24",
+   "page": 5,
+   "q": "Suppose if C had 6 points and E had 7 points while the points of the rest of the horses remain unchanged then E could’ve come second in",
+   "opts": [
+    "One race",
+    "Two races",
+    "At most one race",
+    "At most 2 races"
+   ],
+   "ans": "D"
+  },
+  "23": {
+   "sec": "XQA",
+   "group": "22-24",
+   "page": 5,
+   "q": "What is the ratio of the points scored by “G” and E in race 5?",
+   "opts": [
+    "1:3",
+    "3:1",
+    "1:5",
+    "cannot be determined"
+   ],
+   "ans": "D"
+  },
+  "24": {
+   "sec": "XQA",
+   "group": "22-24",
+   "page": 5,
+   "q": "D could have come third in which of the following races?",
+   "opts": [
+    "Race 1",
+    "Race 3",
+    "Race 4",
+    "Race 5"
+   ],
+   "ans": "C"
+  },
+  "25": {
+   "sec": "XQA",
+   "group": null,
+   "page": 5,
+   "q": "A natural number is less than the sum of the cubes of its digits. How many such numbers are there from 100 to 200?",
+   "opts": [
+    "40",
+    "50",
+    "71",
+    "72"
+   ],
+   "ans": "C"
+  },
+  "26": {
+   "sec": "XQA",
+   "group": null,
+   "page": 5,
+   "q": "In a four digit even number with distinct digits, the average of the thousands and tens digit is five less than the hundreds digit. Also, the average of the hundreds and the unit digit is two more than the tens digit. If the thousands digit of the number is odd, then what is the sum of the digits of the number?",
+   "opts": [
+    "8",
+    "16",
+    "20",
+    "24"
+   ],
+   "ans": "C"
+  },
+  "27": {
+   "sec": "XQA",
+   "group": null,
+   "page": 5,
+   "q": "A rural child specialist has to determine the weight of five children of different ages. He knows from his past experience that each of the children would weigh less than 30 Kg and each of them would have different weights. Unfortunately, the scale available in the village can measure weight only over 30 Kg. The doctor decides to weigh the children in pairs. However, his new assistant weighed the children without noting down the names. The weights were: 35, 36, 37, 39, 40, 41, 42, 45, 46 and 47 Kg. The weight of the lightest child is:",
+   "opts": [
+    "15 Kg.",
+    "16 Kg.",
+    "17 Kg.",
+    "18 Kg."
+   ],
+   "ans": "B"
+  },
+  "28": {
+   "sec": "XQA",
+   "group": null,
+   "page": 5,
+   "q": "ITC increased the selling price of their cigarette brand “Gold Leaf” by 20% because of which their profit percentage increased from 10% to 15%. What was the corresponding percentage increase in the cost price of the cigarette brand “Gold Leaf” ?",
+   "opts": [
+    "14.78%",
+    "11.11%",
+    "9.09%",
+    "7%"
+   ],
+   "ans": "A"
+  },
+  "29": {
+   "sec": "XQA",
+   "group": null,
+   "page": 6,
+   "q": "A beaker contains alcohol and water in the ratio 4:1. When 15 L of this mixture is replaced with water, the ratio of alcohol and water in the beaker becomes 1:4. How many liters of alcohol was present initially in the beaker?",
+   "opts": [
+    "24 liters",
+    "16 liters",
+    "20 liters",
+    "12 liters"
+   ],
+   "ans": "B"
+  },
+  "30": {
+   "sec": "XQA",
+   "group": "30-31",
+   "page": 6,
+   "q": "What is the smallest number of coins they could have stolen?",
+   "opts": [
+    "2,640",
+    "7,860",
+    "1,880",
+    "3,930"
+   ],
+   "ans": "D"
+  },
+  "31": {
+   "sec": "XQA",
+   "group": "30-31",
+   "page": 6,
+   "q": "What was the share of each of the thieves in the second attempt of distribution?",
+   "opts": [
+    "245",
+    "490",
+    "735",
+    "980"
+   ],
+   "ans": "A"
+  },
+  "32": {
+   "sec": "XQA",
+   "group": "32-35",
+   "page": 6,
+   "q": "Find the number of matches won by A2 and A4",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "ans": "C"
+  },
+  "33": {
+   "sec": "XQA",
+   "group": "32-35",
+   "page": 6,
+   "q": "How many points did the second runner up earn in the finals?",
+   "opts": [
+    "-4",
+    "2",
+    "4",
+    "0"
+   ],
+   "ans": "A"
+  },
+  "36": {
+   "sec": "XQA",
+   "group": null,
+   "page": 6,
+   "q": "A vertical tower stands on a declivity which is inclined at 15° to the horizontal plane. From the foot of the tower a man climbs 80 ft on the declivity from where; he finds that the tower subtends an angle of 30°. Find the height of the tower.",
+   "opts": [
+    "20(√ √ )",
+    "40(√ √ )",
+    "40(√ √ )",
+    "None of these"
+   ],
+   "ans": "B"
+  },
+  "37": {
+   "sec": "DM",
+   "group": "37-40",
+   "page": 7,
+   "q": "Who is the driver of “Spice Jet”?",
+   "opts": [
+    "Chandan",
+    "Rohit",
+    "Sunil",
+    "Mohit"
+   ],
+   "ans": "A"
+  },
+  "38": {
+   "sec": "DM",
+   "group": "37-40",
+   "page": 7,
+   "q": "Which truck is carrying Peanuts?",
+   "opts": [
+    "Chindio",
+    "Go Fare",
+    "Spicy Jet",
+    "Fare India"
+   ],
+   "ans": "B"
+  },
+  "39": {
+   "sec": "DM",
+   "group": "37-40",
+   "page": 7,
+   "q": "What is the destination of Sunil?",
+   "opts": [
+    "Trivandrum",
+    "Bangalore",
+    "Mumbai",
+    "Delhi"
+   ],
+   "ans": "C"
+  },
+  "40": {
+   "sec": "DM",
+   "group": "37-40",
+   "page": 7,
+   "q": "Cosmetics are going to",
+   "opts": [
+    "Trivandrum",
+    "Bangalore",
+    "Mumbai",
+    "Delhi"
+   ],
+   "ans": "D"
+  },
+  "41": {
+   "sec": "DM",
+   "group": "41-44",
+   "page": 7,
+   "q": "On which day rye was planted?",
+   "opts": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Monday"
+   ],
+   "ans": "A"
+  },
+  "42": {
+   "sec": "DM",
+   "group": "41-44",
+   "page": 7,
+   "q": "Which Corp is planted by Vimal?",
+   "opts": [
+    "Rye",
+    "Oats",
+    "Corn",
+    "Wheat"
+   ],
+   "ans": "B"
+  },
+  "43": {
+   "sec": "DM",
+   "group": "41-44",
+   "page": 7,
+   "q": "Who planted in south field?",
+   "opts": [
+    "Vinay",
+    "Vimal",
+    "Vinita",
+    "Vasant"
+   ],
+   "ans": "C"
+  },
+  "44": {
+   "sec": "DM",
+   "group": "41-44",
+   "page": 7,
+   "q": "Which Corp is planted in south field?",
+   "opts": [
+    "Rye",
+    "Oats",
+    "Corn",
+    "Wheat"
+   ],
+   "ans": "D"
+  },
+  "45": {
+   "sec": "DM",
+   "group": "45-46",
+   "page": 8,
+   "q": "The following are the measures the Government could have taken to solve the exclusive school contracts controversy.\n\n1. Cancel the exclusive school contracts 2. Limit the display of logos on public school premises 3. Reassure the parents that the money obtained by each school from from Coke as part of the contract was being used only for enhancing the school’s facilities 4. Get into non – exclusive contracts and allow other soft – drink manufacturers to display their logos as well. The options in decreasing order of their impact on parents and other protesting groups are:",
+   "opts": [
+    "2, 4, 3, 1",
+    "1, 3, 2, 4",
+    "1, 4, 2, 3",
+    "2, 1, 3, 4"
+   ],
+   "ans": "B"
+  },
+  "46": {
+   "sec": "DM",
+   "group": "45-46",
+   "page": 8,
+   "q": "From the passage, which of the following cannot be concluded as one of the plausible reasons for parents being concerned about the proliferation of logos?",
+   "opts": [
+    "The logos were a source of distraction for students from academic work",
+    "The logos actively encouraged teenagers to spend more on soft drinks",
+    "It seemed that the schools were actively endorsing a soft – drink consuming habit among students",
+    "The schools were not passing on the earnings from the contracts in the form of fee reduction for students"
+   ],
+   "ans": "D"
+  },
+  "47": {
+   "sec": "DM",
+   "group": "47-49",
+   "page": 9,
+   "q": "Mark Carlsberg’s decision to offshore a part of his operations to India involved which of the following decision making points:",
+   "opts": [
+    "People & alternatives",
+    "Process & people",
+    "Information & alternatives",
+    "Information and people"
+   ],
+   "ans": "C"
+  },
+  "48": {
+   "sec": "DM",
+   "group": "47-49",
+   "page": 9,
+   "q": "Mark Carlsberg deciding to close his Bangalore office after 12 months would involve which of the following decision making points:",
+   "opts": [
+    "Framing & values",
+    "Information & people",
+    "Framing, information & values",
+    "Process, information & people"
+   ],
+   "ans": "C"
+  },
+  "49": {
+   "sec": "DM",
+   "group": "47-49",
+   "page": 9,
+   "q": "As Carlsberg views the situation, he also has to decide what to do next.\n\nHe is considering the following options:\n\n1. Closing his Bangalore office and outsourcing the work to one of the Indian firms which had earlier bid for it. 2. Retaining his Bangalore office, but shifting a part of his product development team there now to do product development in India.\n\n3. Retaining his Bangalore office for handling support calls only and controlling quality of support staff by hiring an external agency to recruit and train them.\n\n4. Retaining his Bangalore office for testing only and making testing engineers stay back by asking them to sign an undertaking not to leave before three years.\n\nIn increasing order of ease of implementation and alignment with Carlsberg’s main objective in off-shoring his business to India, the options are:",
+   "opts": [
+    "1, 4, 3, 2",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "1, 3, 2, 4"
+   ],
+   "ans": "B"
+  },
+  "50": {
+   "sec": "DM",
+   "group": "50-55",
+   "page": 10,
+   "q": "The most likely premise behind Mr. Thakur‟s initiative regarding individualised meetings with the supervisors seems to be",
+   "opts": [
+    "Involvement of company‟s president in wage problems of employees will lead to a better goodwill towards the management among the workers.",
+    "Employee related policies should allow scope for bargaining by employees which leads to unsatisfied employees.",
+    "Individual agreements with supervisors would allow the management to prevent any possible collective action by the supervisors.",
+    "Management will be able to force supervisors to accept lesser wages individually in this way."
+   ],
+   "ans": "A"
+  },
+  "51": {
+   "sec": "DM",
+   "group": "50-55",
+   "page": 10,
+   "q": "Out of the following, which one seems to be the most likely cause of Ram Lal‟s grievance?",
+   "opts": [
+    "His disappointment with the management‟s philosophy of having one to one interaction as the supervisors were in a way being forced to accept the wage contracts.",
+    "His being in the night shift had worked to his disadvantage as he could not interact with the management regarding his problem.",
+    "He was not allowed to meet chairman of the board of directors of the company.",
+    "Employment in the night shift forced him to stay away from his family during the day time and therefore he could not interact with his family members much."
+   ],
+   "ans": "B"
+  },
+  "52": {
+   "sec": "DM",
+   "group": "50-55",
+   "page": 10,
+   "q": "The most important causal factor for this entire episode could be:",
+   "opts": [
+    "Trying to follow a divide-and-rule policy in his dealings with the supervisors.",
+    "Paternalistic approach towards mature individuals in the organisation.",
+    "Legalistic approach to employee problems.",
+    "Inconsistent dealings of Mr. Thakur with supervisors."
+   ],
+   "ans": "D"
+  },
+  "53": {
+   "sec": "DM",
+   "group": "50-55",
+   "page": 11,
+   "q": "The situation with Mr. Lal could have been avoided if Mr. Thakur had 1. Delegated the task of negotiation of wage contracts for night shift employees to Personnel department. 2. Created a process for supervisors working in the night shift so that they could have an opportunity to interact with him.\n\n3. Created an open door policy that would have allowed employees to see him without any appointment. 4. Postponed the decision of wage revision for supervisors in the night shift for two months, since supervisors were rotated on different shifts after every two months.\n\nThe option that best arranges the above managerial interventions in decreasing order of organisational impact is:",
+   "opts": [
+    "4, 2, 3, 1",
+    "4, 3, 2, 1",
+    "4, 1, 2, 3",
+    "2, 3, 1, 4"
+   ],
+   "ans": "D"
+  },
+  "54": {
+   "sec": "DM",
+   "group": "50-55",
+   "page": 11,
+   "q": "Apart from the supervisors working the night shift, executives of which department will have the most justified reasons to be disgruntled with Mr. Thakur‟s initiative?\n\n1. Production department – for not being consulted regarding the behaviour of the supervisors on the shop floor. 2. Finance department – for not taken into confidence regarding the financial consequences of the wage contracts. 3. Marketing department – for not being consulted on the likely impact of the wage contracts on the image of the company.\n\n4. Quality control – for not being able to give inputs to Mr. Thakur on how to improve quality of steel making process. 5. Personnel department – for it was their work to oversee wage policies for employees and they had been ignored by Mr. Thakur.",
+   "opts": [
+    "1 + 2 + 3",
+    "1 + 4 + 5",
+    "1 + 3 + 4",
+    "1 + 2 + 5"
+   ],
+   "ans": "D"
+  },
+  "55": {
+   "sec": "DM",
+   "group": "50-55",
+   "page": 11,
+   "q": "Which of the following managerial attributes does Mr. Thakur seem to lack the most?",
+   "opts": [
+    "Emotional instability under pressure",
+    "Proactive problem solving",
+    "Ethical behaviour",
+    "Emotional stability under pressure"
+   ],
+   "ans": "D"
+  },
+  "56": {
+   "sec": "DM",
+   "group": null,
+   "page": 11,
+   "q": "The average life expectancy for the United States population as a whole is 73.9 years, but children born in Hawaii will live an average of 77 years, and those born in Louisiana, 71.7 years. If a newlywed couple from Louisiana were to begin their family in Hawaii, therefore, their children would be expected to live longer than would be the case if the family remained in Louisiana.\n\nWhich of the following, if true, would most seriously weaken the conclusion drawn in the passage?",
+   "opts": [
+    "Insurance company statisticians do not believe that moving to Hawaii will significantly lengthen the average Louisianan's life.",
+    "The governor of Louisiana has falsely alleged that statistics for his state are inaccurate.",
+    "The longevity ascribed to Hawaii's current population is attributable mostly to genetically determined factors.",
+    "Thirty percent of all Louisianans can expect to live longer than 77 years"
+   ],
+   "ans": "C"
+  },
+  "57": {
+   "sec": "DM",
+   "group": "57-60",
+   "page": 12,
+   "q": "Who won Music Box?",
+   "opts": [
+    "Nagraj",
+    "Shadu",
+    "Shina",
+    "Pandey"
+   ],
+   "ans": "D"
+  },
+  "58": {
+   "sec": "DM",
+   "group": "57-60",
+   "page": 12,
+   "q": "Whose last name is “Nagraj”?",
+   "opts": [
+    "Trinad",
+    "Anita",
+    "Sunita",
+    "Mahesh"
+   ],
+   "ans": "C"
+  },
+  "59": {
+   "sec": "DM",
+   "group": "57-60",
+   "page": 12,
+   "q": "What is the amount paid for Gold Necklace?",
+   "opts": [
+    "250",
+    "500",
+    "750",
+    "1000"
+   ],
+   "ans": "B"
+  },
+  "60": {
+   "sec": "DM",
+   "group": "57-60",
+   "page": 12,
+   "q": "Who won The Victorian lamp?",
+   "opts": [
+    "Sunita",
+    "Anita",
+    "Mahesh",
+    "Trinad"
+   ],
+   "ans": "A"
+  },
+  "61": {
+   "sec": "VALR",
+   "group": "61-63",
+   "page": 12,
+   "q": "(a) excursive (b) elevated",
+   "opts": [
+    "esoteric",
+    "ecclesiastic"
+   ],
+   "ans": "C"
+  },
+  "62": {
+   "sec": "VALR",
+   "group": "61-63",
+   "page": 12,
+   "q": "(a) Axioms",
+   "opts": [
+    "mendacity",
+    "schema",
+    "canons"
+   ],
+   "ans": "D"
+  },
+  "63": {
+   "sec": "VALR",
+   "group": "61-63",
+   "page": 12,
+   "q": "(a) conflict",
+   "opts": [
+    "consequence",
+    "dilemma",
+    "adroitness"
+   ],
+   "ans": "B"
+  },
+  "64": {
+   "sec": "VALR",
+   "group": "64-67",
+   "page": 13,
+   "q": "In the light of the definition of rhetoric given in the passage, which of the following will have the least element of rhetoric?",
+   "opts": [
+    "An election speech",
+    "An advertisement jingle",
+    "Dialogues in a play",
+    "Commands given by army officers"
+   ],
+   "ans": "D"
+  },
+  "65": {
+   "sec": "VALR",
+   "group": "64-67",
+   "page": 13,
+   "q": "As used in the passage, which of the following is the closest meaning to the statement ‘The culture of the conversation makes the words arcane’?",
+   "opts": [
+    "Economists belong to a different culture.",
+    "Only mathematicians can understand economists.",
+    "Economists tend to use terms unfamiliar to the lay person, but depend on familiar linguistic forms.",
+    "Economists use similes and adjectives in their analysis."
+   ],
+   "ans": "C"
+  },
+  "66": {
+   "sec": "VALR",
+   "group": "64-67",
+   "page": 14,
+   "q": "As used in the passage, which of the following is the closest alternative to the word ‘arcane’?",
+   "opts": [
+    "Mysterious",
+    "Secret",
+    "Perfidious",
+    "Archaic"
+   ],
+   "ans": "A"
+  },
+  "67": {
+   "sec": "VALR",
+   "group": "64-67",
+   "page": 14,
+   "q": "Based on your understanding of the passage, which of the following conclusions would you agree with?",
+   "opts": [
+    "The geocentric and the heliocentric views of the solar system are equally tenable.",
+    "The heliocentric view is superior because of better rhetoric.",
+    "Both views use rhetoric to persuade.",
+    "Scientists should not use rhetoric."
+   ],
+   "ans": "C"
+  },
+  "68": {
+   "sec": "VALR",
+   "group": null,
+   "page": 14,
+   "q": "",
+   "opts": [
+    "But those Norse visits had no discernible impact on Native American societies.",
+    "The New World was initially colonized around or before 11000 BC by way of Alaska, the Bering Strait, and Siberia.",
+    "As for contacts of New World people with Europe, the sole early ones involved the Norse who occupied Greenland in very small numbers between AD 986 and about 1500.",
+    "The biggest population shift of modern times has been the colonization of the New World by Europeans, and the resulting conquest, numerical reduction, or complete disappearance of most groups of Native Americans (American Indians).",
+    "Complex agricultural societies gradually arose in the Americas far to the south of that entry route, developing in complete isolation from the emerging complex societies of the Old World.\n\nF. After that initial colonization from Asia, the sole well-attested further contacts between the New World and Asia involved only hunter-gatherers living on opposite sides of the Bering Strait, plus an inferred transpacific voyage that introduced the sweet potato from South America to Polynesia.",
+    "BCAEFD",
+    "DBEFCA",
+    "DEBFCA",
+    "BEFCAD"
+   ],
+   "ans": "B"
+  },
+  "69": {
+   "sec": "VALR",
+   "group": null,
+   "page": 14,
+   "q": "",
+   "opts": [
+    "For instance, neither farming nor herding developed in pre-historic times in North America’s Arctic, while the sole element of food production to arise in Eurasia’s Arctic was reindeer herding.",
+    "Much of human history has consisted of unequal conflicts between the haves and the have-nots: between peoples with farmer power and those without it, or between those who acquired it at different times.",
+    "Nor could food production spring up spontaneously in deserts — remote from sources of water for irrigation, such as central Australia and parts of the western United States.",
+    "It should come as no surprise that food production never arose in large areas of the globe, for ecological reasons that still make it difficult or impossible there today.",
+    "Instead, what cries out for explanation is the failure of food production to appear, until modern times, in some ecologically very suitable areas that are among the world’s richest centres of agriculture and herding today.",
+    "BDACE",
+    "DABCE",
+    "DEBAC",
+    "BACDE"
+   ],
+   "ans": "A"
+  },
+  "71": {
+   "sec": "VALR",
+   "group": "71-74",
+   "page": 15,
+   "q": "The propensity to exaggerate doom and gloom can be damaging when we delight in playing down successes or actually turning them into failures. The classic example has been the Millennium Dome. The exhibitions there were far better than most of the media gave them credit for and were enjoyed by most people who saw them. Unremitting criticism and mockery by people, many of whom did not actually visit the Dome, turned it into a rather embarrassing failure.\n\nThe assumption on which the author has based his conviction is",
+   "opts": [
+    "Many people did not visit the Millennium Dome influenced by the criticism of many who had not seen the Dome.",
+    "Many events can turn into successes if the media presents a favourable picture of them.",
+    "It is the duty of the media to prevent a much watched event from becoming a failure.",
+    "The media was unable to appreciate the exhibition at the Millennium Dome."
+   ],
+   "ans": "A"
+  },
+  "72": {
+   "sec": "VALR",
+   "group": "71-74",
+   "page": 15,
+   "q": "A Christmas fairy tale has come true for ‘Heinz variety’ mongrel stray. The bright-eyed dog has been rescued from an animal shelter death row and transferred to a Hollywood movie star with no less an actor than Jim Carey. And the three-year old dog with the unhappy past even gets to be a festive reindeer in the movie.\n\nThe author’s feeling for the dog is based on what assumption?",
+   "opts": [
+    "Dogs in animal shelters ‘Death Row’ are treated with utmost atrocity.",
+    "Jim Carey will take a liking for the dog and adopt it.",
+    "To feature in the movie will be a pleasant experience for the dog.",
+    "But for this opportunity, the stray dog would have remained unhappy."
+   ],
+   "ans": "C"
+  },
+  "73": {
+   "sec": "VALR",
+   "group": "71-74",
+   "page": 15,
+   "q": "For them as for their customers, the days of an artiste as a loner are clearly over. Today’s best industrial designs are not one-off works of individual geniuses but the fruits of successful resource and data sharing across the web. The old Olympia ideals used to be higher, swifter, and farther. Those of today’s digital da Vinci’s are better, smarter, and faster. Which assumption below, if taken, would justify the argument above?",
+   "opts": [
+    "The artists of today no longer seek isolation for producing works of art and creativity.",
+    "In the first sentence, the phrase ‘artiste as loner’ is a reference to Leonardo da Vinci.",
+    "Today’s artists want to produce many replicas of a masterpiece they have created.",
+    "It takes many people to put resources and data on the web."
+   ],
+   "ans": "D"
+  },
+  "74": {
+   "sec": "VALR",
+   "group": "71-74",
+   "page": 15,
+   "q": "The field of human resource development (HRD) training is undergoing a sea change. There is an increasing shift in emphasis from training to learning. As a result, training professionals are now moving from the role of trainers to that of facilitators of the learning process.\n\nThose who are practicing the modified HRD training practice have assumed which of the following?",
+   "opts": [
+    "If they do not switch to the new practice, they will soon be thrown out of business.",
+    "The concept of training people is very different from that of helping them learn.",
+    "Human resources is a dynamic concept and it is very important to update oneself on that front.",
+    "Helping people learn them rather than coaching them will facilitate a more productive environment in an organization."
+   ],
+   "ans": "D"
+  },
+  "75": {
+   "sec": "VALR",
+   "group": "75-77",
+   "page": 16,
+   "q": "According to the author twentieth century philosophical thinking is restricted to:",
+   "opts": [
+    "The anti-realistic movement.",
+    "The phenomenological and the questioning.",
+    "A surrender of objectivity.",
+    "A communalized experience."
+   ],
+   "ans": "B"
+  },
+  "76": {
+   "sec": "VALR",
+   "group": "75-77",
+   "page": 16,
+   "q": "According to the author, the problem in attaining Objectivity is caused by:",
+   "opts": [
+    "A regression into anti-realism.",
+    "Understanding of the consciousness of the world.",
+    "Difficulty in maintaining detachment.",
+    "The belief in the boundary created by consciousness."
+   ],
+   "ans": "D"
+  },
+  "77": {
+   "sec": "VALR",
+   "group": "75-77",
+   "page": 16,
+   "q": "The author, in the third paragraph, implies that:",
+   "opts": [
+    "The principles of ontology are violated.",
+    "Imperatives flout logical assimilation.",
+    "There is disregard for determinate wholeness.",
+    "There is a specific structure for everything."
+   ],
+   "ans": "B"
+  },
+  "78": {
+   "sec": "VALR",
+   "group": null,
+   "page": 16,
+   "q": "Directions for Question 78: The direct speech in this question has been rewritten as reported speech (indirect form) in the four options given below. Identify the grammatically CORRECT option.\n\nShe said “ I have not been informed about the latest development within the organisation as well as the individual departments.”",
+   "opts": [
+    "She said that she had not been informed about the latest developments within the organisation, as well as in the individual departments.",
+    "She said that she hadn’t informed about the latest development within the organisation well in the individual departments.",
+    "She said, she has to be informed about the latest development within the organisation well into the individual departments.",
+    "She said she have not been informed about the latest development in the organisation and well into the individual departments."
+   ],
+   "ans": "A"
+  },
+  "79": {
+   "sec": "VALR",
+   "group": null,
+   "page": 17,
+   "q": "Directions for Question 79: This question consists of four groups of jumbled phrases, only ONE of which is grammatically correct. Identify the CORRECT option.\n\n(a) almost readers/ which produces novels/ still prefer a conventional plot and simple style/ regardless of the new modernization in literature/ that often read like diaries of madmen.",
+   "opts": [
+    "with the power of his brush /he blurs/ the distinctions among/ and the skillfulness of his mind/ high art and commercialization.",
+    "of retaliation would be a disaster/ analysts and columnists/ which would wipe out the entirehuman race/ agree that such a war.",
+    "a group of little boys / but a well behaved and civilized group/ Golding’s most famous novel concerns / that resorts to murder and savagery/ without adult supervision."
+   ],
+   "ans": "C"
+  },
+  "81": {
+   "sec": "VALR",
+   "group": "81-84",
+   "page": 17,
+   "q": "What among the following is not present during dreaming?",
+   "opts": [
+    "Mind",
+    "Structure",
+    "Ego",
+    "Identification"
+   ],
+   "ans": "C"
+  },
+  "82": {
+   "sec": "VALR",
+   "group": "81-84",
+   "page": 17,
+   "q": "In which part of the bell curve would the day’s activities be concentrated on?",
+   "opts": [
+    "The rim",
+    "The left part",
+    "The centre",
+    "Cannot say"
+   ],
+   "ans": "C"
+  },
+  "83": {
+   "sec": "VALR",
+   "group": "81-84",
+   "page": 17,
+   "q": "Which of the following is not mentioned as a dream output?",
+   "opts": [
+    "Nightmares",
+    "Disjointed dreams",
+    "A single thought",
+    "None of these"
+   ],
+   "ans": "D"
+  },
+  "84": {
+   "sec": "VALR",
+   "group": "81-84",
+   "page": 17,
+   "q": "The passage ends on a note of",
+   "opts": [
+    "Pessimism.",
+    "Awe.",
+    "Chagrin.",
+    "Warning."
+   ],
+   "ans": "B"
+  },
+  "85": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 18,
+   "q": "One morning, George Petersen of Petersen’s Garage watches as a 1995 Da Volo station wagon is towed onto his lot. Because he knows that nearly 90% of the 1995 Da Volo station wagons brought to his garage for work in the past were brought in because of malfunctioning power windows, he reasons that there is an almost 9 to 1 chance that the car he saw this morning has also been brought in to correct its faulty power windows. Which one of the following employs flawed reasoning most similar to that employed by George Petersen?",
+   "opts": [
+    "Mayor Lieberman was re-elected by a majority of almost 75%. Since Janine Davis voted in that mayoral election, the chances are almost 3 to 1 that she voted for Mayor Lieberman.",
+    "Each week nine out of 10 best-selling paperback books at The Reader’s Nook are works of fiction. Since Nash’s history of World War II was among the ten best-selling paperback books at The Reader’s Nook this week, the chances are 9 to 1 that it is a work of fiction",
+    "90% of those who attempt to get into Myrmidon Military Academy are turned down. Since the previous 10 candidates to the academy were not accepted, Vladimir’s application will almost certainly be approved.",
+    "Only one out of 50 applications for bypassing zoning regulations and establishing a new business in the Gedford residential district is accepted. Since only 12 such applications were made last month, there is virtually no chance that any of them will be accepted."
+   ],
+   "ans": "A"
+  },
+  "86": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 18,
+   "q": "Biologists attached a radio transmitter to one of a number of wolves that had been released earlier in the White River Wilderness Area as part of a relocation project. The biologists hoped to use this wolf to track the movements of the whole pack. Wolves usually range over a wide area in search of prey, and frequently follow the migrations of their prey animals. The biologists were surprised to find that this particular wolf never moved more than five miles away from the location in which it was first tagged. Which one of the following, if true, would by itself most help to explain the behaviour of the wolf tagged by the biologists?",
+   "opts": [
+    "The area in which the wolves were released was rocky and mountainous, in contrast to the flat, heavily- wooded area from which they were taken.",
+    "The wolf had been tagged and released by the biologists only three miles away from a sheep ranch that provided a large, stable population of prey animals.",
+    "The White River Wilderness Area had supported a population of wolves in past years, but they had been hunted to extinction.",
+    "Although the wolves in the White River Wilderness Area were under government protection, their numbers had been sharply reduced, within a few years of their release, by illegal hunting."
+   ],
+   "ans": "B"
+  },
+  "87": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 18,
+   "q": "It doesn’t surprise me that the critic on our local radio station went off on another tirade today about the city men’s choir. This is not the first time that he has criticized the choir. But this time his criticisms were simply inaccurate and unjustified. For ten minutes, he spoke of nothing but the choir’s lack of expressiveness. As a professional vocal instructor, I have met with these singers individually; I can state with complete confidence that each of the members of the choir has quite an expressive voice. Which one of the following is the most serious flaw in the author’s reasoning?",
+   "opts": [
+    "He directs his argument against the critic’s character rather than against his claims.",
+    "He ignores evidence that the critic’s remarks might in fact be justified.",
+    "He cites his own professional expertise as the sole explanation for his defense of the choir.",
+    "He assumes that a group will have a given attribute if each of its parts has that attribute."
+   ],
+   "ans": "D"
+  },
+  "88": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 18,
+   "q": "Video arcades, legally defined as video parlours having at least five video games, require a special city license and, in primarily residential areas such as East view, a zoning variance. The owners of the Video Zone, popular with East view teenagers, have maintained that their establishment requires neither an arcade license nor a zoning variance, because it is really a retail outlet. Which one of the following is an assumption upon which the argument of the Video Zone’s owners is based?",
+   "opts": [
+    "The existing East view zoning regulations are unconstitutionally strict.",
+    "At no time are more than four video games in operation at the Video Zone.",
+    "Stores like the Video Zone perform an important social function.",
+    "Retail establishments require no special licenses or zoning variances in East view."
+   ],
+   "ans": "D"
+  },
+  "89": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 19,
+   "q": "Choose the option that best completes the passage given. One tax-reform proposal that has gained increasing support in recent years is the flat tax, which would impose a uniform tax rate on incomes at every level. Opponents of the flat tax say that a progressive tax system, which levies a higher rate of taxes on higher-income taxpayers, is fairer, placing the greater burden on those better able to bear it. However, the present crazy quilt of tax deductions, exemptions, credits, and loopholes benefits primarily the high-income taxpayer, who is consequently able to reduce his or her effective tax rate, often to a level below that paid by the lower-income taxpayer. Therefore, ______",
+   "opts": [
+    "Higher-income taxpayers are likely to lend their support to the flat-tax proposal now being considered by Congress",
+    "A flat-tax system that allowed no deductions or exemptions would substantially increase actual government revenues",
+    "The lower-income taxpayer might well be penalized by the institution of a flat-tax system in this country",
+    "The progressive nature of our pre sent tax system is more illusory than real"
+   ],
+   "ans": "D"
+  },
+  "90": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 19,
+   "q": "Choose the option that best completes the passage given. The most serious flaw in television's coverage of election campaigns is its tendency to focus on the horse-race side of politics-that is, to concentrate on the question \"Who's winning?\" at the expense of substantive coverage of the issues and the candidates' positions on them. The endless interviews with campaign managers, discussions of campaign strategies, and, especially, the obsession with opinion polls have surrounded elections with the atmosphere of a football game or a prize-fight. To reform this situation, a first step might well be______",
+   "opts": [
+    "A shortening of the length of election campaigns to a period of six weeks",
+    "A stringent limit on campaign spending",
+    "A reduction in the television coverage of opinion polls during election campaigns",
+    "The publication and distribution of voter-education literature to inform the public about each candidate's position on the major issues"
+   ],
+   "ans": "C"
+  },
+  "91": {
+   "sec": "VALR",
+   "group": "85-91",
+   "page": 19,
+   "q": "Choose the option that best completes the passage given. In opposing government regulation of business, conservatives often appeal to the Jeffersonian ideal of limited government, expressing the wish that government would \"get off the backs of the American people.\" Yet, paradoxically, many of these same conservatives address questions of private morality, such as those dealing with sexual behaviour, by calling for______",
+   "opts": [
+    "A return to the restrictive sexual morality of the Victorian era",
+    "A strengthening of the role of the family in setting moral norms for society",
+    "A limitation on the amount of sexually provocative material appearing in books, motives, and television shows.",
+    "An increased governmental role in the regulation and control of private sexual behaviour"
+   ],
+   "ans": "D"
+  }
+ },
+ "groups": {
+  "12-14": {
+   "sec": "XQA",
+   "a": 12,
+   "b": 14,
+   "text": "Direction for questions 12 to 14: - A simple coding system, using cryptograms, is designed as below. Three concentric wheels each having all the alphabets and the number 0 to 9 are written around the rims of the wheels"
+  },
+  "22-24": {
+   "sec": "XQA",
+   "a": 22,
+   "b": 24,
+   "text": "Direction for questions 22 to 24: - Nine horses participated in a horse tournament. Five races were held in this tournament. The winner of a race gets 5 points, 2nd gets 3 and the 3rd gets 1. The table gives the points tally. Horse A B C D E F G H I Points 5 5 8 2 5 6 4 10 0 One race is held between five horses. The first race is held among the first 5 horses from the left in the above table. Out of these horses, A drops out of the race and a new horse.ie. F enters into the race. In the next race, B drops out and G enters and so on. It is also given that H is the only horse that scored in 2 consecutive races."
+  },
+  "30-31": {
+   "sec": "XQA",
+   "a": 30,
+   "b": 31,
+   "text": "Directions for questions 30 and 31: Answer the questions based on the following information. A gang of 17 thieves steals a sack of platinum coins. When they try to divide it equally, there are three coins left over. They fight over these extra coins and one of them is killed. They try to divide the coins equally a second time, but now there are 10 left over. Again they fight and one more of them get killed. When they try to divide it (now for the third time) there are no coins left after dividing the coins equally among those surviving."
+  },
+  "32-35": {
+   "sec": "XQA",
+   "a": 32,
+   "b": 35,
+   "text": "Direction for questions 32 to 35: - 12 Hockey teams participated in a tournament. These teams were equally distributed into 2 pools A and B. In the 1st round, each team played a match against all the other teams in the same pool. Top 3 teams with highest average (from both the pools) went to the next round, where all the six teams played against each other once. Again the top 3 teams with highest average qualified to the finals. In the final round, all the 3 teams played against each other and the team with the highest average was declared the winner. Scoring: A win earns 4 points, loss earns -2, and a tie will result in 2 each.\n\nAverage = Total points/ Number of matches The following table shows the points tally Teams A1 A2 A3 A4 A5 A6 B1 B2 B3 B4 B5 B6 Total 28 0 10 0 16 6 26 6 12 4 14 Average 2.33 0 1 0 1.6 1.2 2.16 1.2 1.2 0.8 1.16 Also --The winner of the tournament won both its matches in the finals --the total points earned by all the teams (Played in the second round) after second round are 100."
+  },
+  "37-40": {
+   "sec": "DM",
+   "a": 37,
+   "b": 40,
+   "text": "Direction for questions 37 to 40: - Ayush worked for a distributor and looking at his work schedule this morning, he had a lot of scheduled pickups to get ready for the trucks. The odd thing about today's work schedule was that all of the trucks scheduled for pickups were from independent trucking companies instead of the large trucking companies who handled the bulk of their shipping. Shrugging, he hurried off to get the scheduled goods ready for shipment. Determine the name of each trucking company picking up loads today, the name of each truck driver, the type of goods each was picking up, and each trucker's final destination.\n\nA. Chindio was carrying shoes but not to Delhi.\n\nB. Rohit wasn’t from Spicy Jet.\n\nC. Chandan was hauling cosmetics but he wasn’t going to Mumbai.\n\nD. Mohit worked for Fare India. Sunil wasn’t hauling peanuts.\n\nE. The truck carrying gadgets, which wasn’t from Spicy Jet, was going to Bangalore.\n\nF. Go Fare was going to Trivandrum. Sunil didn’t haul freight to Delhi."
+  },
+  "41-44": {
+   "sec": "DM",
+   "a": 41,
+   "b": 44,
+   "text": "Direction for questions 41 to 44: - While the northern regions are struggling with yet another snowstorm, the southern regions are gearing up for spring, and planting time. This week, four farmers planted seed in the first of their fields. As it happens, each farmer planted on a different day, in a different direction, and even planted a different crop. Determine the name of each farmer (one was Vinay), what day each planted, the direction that each field laid from the farmer's house, and what type of grain each farmer planted.\n\n1. Vasant planted in the west field. The corn wasn’t planted on Tuesday.\n\n2. The farmer who planted in the north field didn’t plant oats.\n\n3. The farmer who planted in the south field planted wheat. Vasant didn’t plant the corn.\n\n4. On Thursday, the east field was planted. The oats weren’t planted on Wednesday.\n\n5. Vinita planted on Monday, but she didn’t plant the corn. Vimal planted oats.\n\n6. The farmer who planted rye didn’t plant on Thursday."
+  },
+  "45-46": {
+   "sec": "DM",
+   "a": 45,
+   "b": 46,
+   "text": "Direction for questions 45 to 46: - Read the following case and choose the best alternative The school contracts in the US allowed Coke exclusive rights to sell its products – soda, juices, and bottled water – in all the public schools of a district. Under the plan, the school got $ 350,000 as an “up front” money and a percentage which ranged from 50% to 65% of total sales. The exclusive contract with Coke represented one of the fastest growing areas of commercialism of schoolhouse , according to the Center for Commercial – Free Public Education (CCFPE) in April 1998, there were 46 exclusive contracts between school districts and soft drink bottlers in 16 states in the US. By July 1999, it increased to 150 contracts across 29 states.\n\nCritics said that these contracts represented the growing trend of commercialization on school campuses. When students saw products advertised in their schools, they frequently thought that it was something that the schools were endorsing. By displaying its logos prominently in public schools, Coke hoped to re-establish brand loyalty and brand recognition. A study found that the average American teenagers could identify some 1,000 corporate logos, but could not name even ten plants and animals in the area where he or she lived.\n\nParents were concerned about the proliferation of logos on school scoreboards, walls, buses and textbooks. Some groups opposed the commercialization in schools saying that it was unethical, immoral and exploitative. They criticized the education community for encouraging commercialization in school. Alex Molnar, Professor of Education, University of Wisconsin, Milwaukee said,” it is an erosion in our culture between what is public and what is private. It represents a subversion of the idea that the school is for the public walfare.”"
+  },
+  "47-49": {
+   "sec": "DM",
+   "a": 47,
+   "b": 49,
+   "text": "DIRECTIONS for Questions 47 and 49: The case study given below is followed by a set of three questions. Choose the most appropriate answer to each question.\n\nMark Carlsberg heads a software firm in Dallas. The firm employs a team of 100 people who design, develop, test, maintain and manage the product and people who handle support calls. Mark learnt from various sources that India was booming and off-shoring business to India could roll in huge profits. He pondered over which part of his business to outsource to India: should he do testing in India or should he handle all support calls from India by running night shifts? Should he shift part of his development team so that he could develop 24X7 and reduce development time? Mark decided to offshore both testing and handling support calls to India. He reasoned that since India had a talented pool of engineering graduates, he would be able to reduce the high cost of maintaining testing engineers in the USA. Handling support calls was also low-skill work which was best outsourced to India with its cheaper pool of labour. Even though Mark received bids from Indian software firms to take up both testing and handling support calls on his behalf, on the advice of some friends he decided to invest in his own set-up by employing a pool of IIT graduates for testing and a staff of fresh college graduates for handling support calls. However, 12 months after setting up shop in Bangalore, Mark Carlsberg found that he was ending up losing money rather than achieving savings. There were frequent conflicts and misunderstandings between his testing team in Bangalore and his developers in the US, resulting in a lot of expenses in phone and communication and people flying in and out. Many engineering graduates left for better job offers and had to be replaced with other engineers at higher cost. A similar problem happened with support staff who also had to be replaced frequently because they were ill-trained. Since Mark was looking for immediate savings and profits from his offshore operations he is now actively considering closing his Bangalore office.\n\nAny decision can be broken down into six important decision-making points:\n\nI. Framing – The way the decision is visualized, articulated in the decision maker’s mind: for example a person deciding to buy a particular Brand X of air-conditioner may frame his decision as either :\n\n“I need to buy the cheapest possible air-conditioner, therefore I shall buy Brand X”, or, “I need to buy an air conditioner that has the least frequency of after sales breakdown, therefore, I shall buy Brand X”\n\nII. People - The people who are going to form part of the decision-making process III. Process - The process one is going to follow in making the decision IV. Alternatives – The alternatives one would consider in arriving at the decision V. Information – The information one would consider in making a decision VI. Values – The criteria with respect to which one would make the decision (e.g. in the air-conditioner buying example, a clear set of criteria against which the decision could have been made would have included factors such as price, design, product-performance, after-sales service, etc.)"
+  },
+  "57-60": {
+   "sec": "DM",
+   "a": 57,
+   "b": 60,
+   "text": "Direction for questions 57 to 60: - Sunday, the local mansion held a big auction to raise money for local charities. The day was a big success with lots of treasures and lots of bidding. Sunita and three others were especially pleased with their purchases. Determine the full name of each person, the item each won, and how much each paid for it. 1. Sunita, whose last name wasn't Shina, didn't bid on the gold necklace but she won a more expensive item than the antique clock.\n\n2. Mr.Pandey won the most expensive item, which was 1000.\n\n3. Anita's item was more expensive than the one Trinadh won but less expensive than the music box. 4. The Victorian lamp was won for 750, but Mahesh didn't win it.\n\n5. Trinad, whose last name isn't Nagraj, won the 250 item. The 500 item was won by Ms.Shadu. 6. Anita didn't win the antique clock."
+  },
+  "61-63": {
+   "sec": "VALR",
+   "a": 61,
+   "b": 63,
+   "text": "Direction for questions 61 to 63: Fill up the blanks, numbered [61], [62] ..up to [63], in the passage below with the most appropriate word from the options given for each blank.\n\nIn any known civilization there will be found something in the way of ___[61]___ knowledge. This body of knowledge will vary characteristically from one culture to another, differing both in content and in respect of the ___[62]___ of truth and reality relied on by its adepts. In the apprehension of the given society within which any such body of knowledge is found it will also be found that the knowledge in question is rated as an article of great intrinsic value, in some way a matter of more ___[63]___ than any or all of the material achievements or possessions of the community."
+  },
+  "64-67": {
+   "sec": "VALR",
+   "a": 64,
+   "b": 67,
+   "text": "DIRECTIONS for Questions 64 to 67: The passage given below is followed by a set of questions. Choose the most appropriate answer to each question.\n\nIf translated into English, most of the ways economists talk among themselves would sound plausible enough to poets, journalists, businesspeople, and other thoughtful though non-economical folk. Like serious talk anywhere — among boat designers and baseball fans, say — the talk is hard to follow when one has not made a habit of listening to it for a while. The culture of the conversation makes the words arcane. But the people in the unfamiliar conversation are not Martians. Underneath it all (the economist’s favourite phrase) conversational habits are similar. Economics uses mathematical models and statistical tests and market arguments, all of which look alien to the literary eye. But looked at closely they are not so alien. They may be seen as figures of speech-metaphors, analogies, and appeals to authority. Figures of speech are not mere frills. They think for us. Someone who thinks of a market as an ‘invisible hand’ and the organization of work as a ‘production function’ and his coefficients as being ‘significant’, as an economist does, is giving the language a lot of responsibility. It seems a good idea to look hard at his language.\n\nIf the economic conversation were found to depend a lot on its verbal forms, this would not mean that economics would be not a science, or just a matter of opinion, or some sort of confidence game. Good poets, though not scientists, are serious thinkers about symbols; good historians, though not scientists, are serious thinkers about data. Good scientists also use language. What is more (though it remains to be shown) they use the cunning of language, without particularly meaning to. The language used is a social object, and using language is a social act. It requires cunning (or, if you prefer, consideration), attention to the other minds present when one speaks.\n\nThe paying of attention to one’s audience is called ‘rhetoric’, a word that I later exercise hard. One uses rhetoric, of course, to warn of a fire in a theatre or to arouse the xenophobia of the electorate. This sort of yelling is the vulgar meaning of the word, like the president’s ‘heated rhetoric’ in a press conference or the ‘mere rhetoric’ to which our enemies stoop. Since the Greek flame was lit, though, the word has been used also in a broader and more amiable sense, to mean the study of all the ways of accomplishing things with language: inciting a mob to lynch the accused, to be sure, but also persuading readers of a novel that its characters breathe, or bringing scholars to accept the better argument and reject the worse.\n\nThe question is whether the scholar—who usually fancies himself an announcer of ‘results’ or a stater of ‘conclusions’ free of rhetoric — speaks rhetorically. Does he try to persuade? It would seem so. Language, I just said, is not a solitary accomplishment. The scholar doesn’t speak into the void, or to himself. He speaks to a community of voices. He desires to be heeded, praised, published, imitated, honoured, en-Nobeled. These are the desires. The devices of language are the means.\n\nRhetoric is the proportioning of means to desires in speech. Rhetoric is an economics of language, the study of how scarce means are allocated to the insatiable desires of people to be heard. It seems on the face of it a reasonable hypothesis that economists are like other people in being talkers, who desire listeners when they go to the library or the laboratory as much as when they go to the office or the polls. The purpose here is to see if this is true, and to see if it is useful: to study the rhetoric of economic scholarship.\n\nThe subject is scholarship. It is not the economy, or the adequacy of economic theory as a description of the economy, or even mainly the economist’s role in the economy. The subject is the conversation economists have among themselves, for purposes of persuading each other that the interest elasticity of demand for investment is zero or that the money supply is controlled by the Federal Reserve.\n\nUnfortunately, though, the conclusions are of more than academic interest. The conversations of classicists or of astronomers rarely affect the lives of other people. Those of economists do so on a large scale. A well-known joke describes a May Day parade through Red Square with the usual mass of soldiers, guided missiles, rocket launchers. At last come rank upon rank of people in gray business suits. A bystander asks, “Who are those?” “Aha!” comes the reply,”those are economists: you have no idea what damage they can do!” Their conversations do it."
+  },
+  "71-74": {
+   "sec": "VALR",
+   "a": 71,
+   "b": 74,
+   "text": "Direction for questions 71 to 74: Read the arguments given below and answer the questions that follow."
+  },
+  "75-77": {
+   "sec": "VALR",
+   "a": 75,
+   "b": 77,
+   "text": "DIRECTIONS for Questions 75 to 77: The passage given below is followed by a set of questions. Choose the most appropriate answer to each question.\n\nTwentieth Century philosophical thought has expressed itself for the most part through two great Movements: the phenomenological and the analytical. Each movement originated in reaction against idealistic—or at least antirealistic—views of “the world”. And each has collapsed back into idealism not different in effect from that which it initially rejected. Both movements began with an appeal to meanings or concepts, regarded as objective realities capable of entering the flow of experience without loss of their objective status or of their power to reveal to us an objective world as it would be if there were no subjective apprehensions of it. Both movements ended with a surrender of the objectivity of meanings and concepts in this strong sense, coming to treat them as at most more-or-less shareable components of a somehow communalized experience, but in any case incapable of revealing how things are irrespective of actual human experience. For the old Egocentric Predicament, with its “ideas” etc., is substituted a Lingocentric or Histrocentric Predicament of “language” and its elements. Hilary Putnam speaks for the current consensus: ‘Internal realism says that we don’t know what we are talking about when we talk about “things in themselves”’.\n\nWas this collapse back into anti-realism the result of some new discovery, perhaps about the relationship of consciousness to language—as might be suggested by the emergence of “language” in this century as the focal point for philosophical discussion? Or is it merely the result of finding that, after all, the replacement of sensations and ideas by language and its elements, in the effort to understand our consciousness of the world, does not deal with fundamental questions about how objects are present to us in consciousness? Statements from Putnam and others (Derrida) suggests that it is the latter. In particular, it does not deal with the question of what the “inside” and “outside” of consciousness amounts to, and with the prior question of what the mind or language does to things in the process of cognizing them. History shows that the problem of attaining objectivity is created mainly by the assumption that consciousness—whether linguistically interpreted or not—in taking something as object is “creative” of a boundary which cannot be crossed by consciousness (reference, concepts, etc.).\n\nEfforts to cross this uncross able boundary result in the insertion of magical elements—”ideas” or “terms” or “rules”— into the act without regard to how the act as a whole fits together. The magical element achieves tie up with the “world”, variously interpreted by a Locke or Berkeley, a Quine or Wittgenstein, without regard to its coherent integration into the structure of the individual mind and act of thought. (Of course abstract patterns of integration are always suggested). What I call “the ontological principle of determinacy” is thus violated. This principle holds that everything that exists, including events, of which an act of consciousness is one type, is bounded and internally structured and externally related in specific ways, with no “gaps.” Most significantly, for every entity, there are entities which are and entities which are not parts of it, and qualities which are and are not properties of it or of its parts. This determines an ontological “inside” for the entity, a determinate wholeness, which in turn through its specific type makes the entity “accessible” in various appropriate ways—including the “intentional”—to others and others to it. With respect to the present century, analytic philosophers failed the test of determinacy from the beginning. Consider G. E. Moore’s abortive attempt to introduce the “act” of consciousness to refute idealism. Or the recourse to “ideal” languages in philosophical analysis—which were not languages at all, not even ideal ones. The turn to “natural” languages has not really fared much better with reference to the issue of determinacy of structure in the linguistic or conscious act. Examination of analyses from Wittgenstein and Putnam will perhaps show this to be the case."
+  },
+  "81-84": {
+   "sec": "VALR",
+   "a": 81,
+   "b": 84,
+   "text": "DIRECTIONS for Questions 81 to 84: The passage given below is followed by a set of questions. Choose the most appropriate answer to each question.\n\nHow does the mind produce such prophetic dreams? During dreaming, sensory inputs are blocked and the ego-sense ‘I’ is absent. This allows free reign to random thought patterns, emanating from existing memories from different parts of the brain, which produce dreams. The dreaming process therefore follows the Maxwellian distribution (the bell curve), where a majority dream about a day’s events or activities. Scientists claim that the day’s learning process is consolidated in our memory during sleep. This dreaming process sometimes produces disjointed dreams and at other times, nightmares. Sometimes, however, the brain synchronizes random thoughts into a powerful single thought. Imagine 100 billion neurons of the brain synchronizing in a laser-like fashion to produce a higher dimensional thought signature. This thought connects us to a higher dimensional space-time continuum from which we get the knowledge and powers of clairvoyance. The probability of this type of synchronization is very small but it is there."
+  },
+  "85-91": {
+   "sec": "VALR",
+   "a": 85,
+   "b": 91,
+   "text": "DIRECTIONS for Questions 85 to 91: Read the passages and answer the question given at the beginning / end of each paragraph:"
+  },
+  "50-55": {
+   "sec": "DM",
+   "text": "Mr. Rajiv Singhal, Chairman of the Board of Directors of Loha India Ltd., (a steel manufacturing company) had just been visited by several other directors of the company. The directors were upset with recent actions of the company president, Mr. Ganesh Thakur. They demanded that the board consider firing the president. Mr. Thakur, recently appointed as president, had undertaken to solve some of the management-employees problems by dealing directly with the individuals, as often as possible. The company did not have a history of strikes or any other form of collective action and was considered to have good work culture. However, Mr. Thakur felt that by dealing directly with individuals, he could portray the management‟s concern for the employees. An important initiative of Mr. Thakur was to negotiate wages of the supervisors with each supervisor. In these negotiation meetings he would not involve anyone else, including the Personnel Department which reported to him, so as to take unbiased decision. After negotiation, a wage contract would be drawn up for each supervisor. This, he felt, would recognize and reward the better performers. Mr. Thakur successfully implemented the process for most of the supervisors, except those working in night shift. For them he had drawn up the contracts unilaterally benchmarking the wages of supervisors of night shift with that of supervisors of the day shift.\n\nFor several days Ram Lal a night shift supervisor, had been trying to seek an appointment with Mr. Thakur about his wages. He was disgruntled, not only over his failure to see the president, but also over the lack of discussions about his wage contract prior to its being effected. As a family man with six dependents, he felt his weekly wage should be higher than that granted to him.Last Thursday afternoon Ram Lal stopped by the president‟s office and tried to see him. Mr. Thakur‟s secretary refused his request on the grounds that Mr. Thakur was busy. Infuriated, Ram Lal stormed into the president‟s office and confronted the startled Mr. Thakur, with his demands for a better wage. Mr. Thakur stood up and told Ram Lal to get out of his office and express his grievance through official channel. Ram Lal took a swing at the president who in turn punched Ram Lal on the jaw and knocked him unconscious.",
+   "a": 50,
+   "b": 55
+  }
+ }
+}

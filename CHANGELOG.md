@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.43.0
+
+Added Larp Tracker Mock 1 (85 questions: 32 QA & DI, 24 reasoning and decision making, 29 verbal) under `07 XAT ▸ Mocks ▸ Larp Tracker`, with 16 set cards.
+
+- QA Q2: the three-circle figure is drawn with the shaded regions; Q15: the rectangle and inscribed quadrilateral are drawn; Q17: the lever is drawn to scale in steps.
+- QA Q22–24: the points table is a phone-width table, and the set solution gives the top three of every race.
+- QA Q32–33: the hockey table is a phone-width table; the set solution recovers each team’s matches from its average.
+- Reasoning Q37–44 and Q57–60: each set solution gives the finished grid.
+- Verbal Q68–69: the sentences to arrange are set out one per line; Q79: the four phrase groups are written out as options.
+- Formulas, fractions and roots are typeset as maths.
+
 ## v0.42.0
 
 Added a second XAT mock series, `07 XAT ▸ Mocks ▸ Larp Tracker`, starting with Practice Test 1 (47 questions: 32 QA, 6 reasoning, 9 verbal), with 6 set cards.
