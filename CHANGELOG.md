@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.45.0
+
+Added a second CAT mock series, `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`, starting with PC 1 and PC 2 (66 questions each: 24 VARC, 20 DILR, 22 QA), with 16 set cards.
+
+- DILR: every set solution gives the finished grid or table; the tagging set in PC 2 is given as a phone-width table of each person’s tags, and the switch-panel set lists the button combination and power for all eight appliances.
+- DILR PC 1 Set 2: the test calendar is worked out month by month, with speeds and distances in one table.
+- QA: formulas, roots, sums and floors are typeset as maths; PC 2 Q7’s inscribed rectangle is drawn.
+- Para-jumble sentences are set out one per line, and missing-sentence paragraphs mark each blank.
+
 ## v0.44.0
 
 Added `07 XAT ▸ Decision Making 2008–12`: the 65 Decision Making questions from the XAT papers of 2008 to 2012, one deck per year, with 17 set cards.

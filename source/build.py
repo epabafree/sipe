@@ -22,9 +22,21 @@ MOCK_ONE = "Simp Mock"
 MOCK_TAG = "Simp_Mocks"
 MOCK_FULL = {"VARC": 24, "DILR": 20, "QA": 22}
 # q["mock"] = series * 100 + number (e.g. 202301, 202505); 0 for past papers
-def mock_name(m): return f"{MOCK_ONE} {m % 100} ({m // 100})"
-def mock_deck(m): return f"{D_PAPERS}::{MOCK_SERIES}::{m // 100}::Mock {m % 100:02d}"
-def mock_qid(m): return f"SM{m % 100:02d}" if m // 100 == 2023 else f"SM{m // 100 % 100}-{m % 100:02d}"
+# CAT mocks from other series: mock // 100 is a code in CSER (name, sub-series, year, ID prefix)
+CSER = {9001: ("Cope Launcher", "PC", 2023, "CLPC"), 9002: ("Cope Launcher", "CDC", 2023, "CLCDC")}
+def mock_cl(m): return m // 100 in CSER
+def mock_series_name(m): return CSER[m // 100][0] if mock_cl(m) else MOCK_ONE.rsplit(" ", 1)[0]
+def mock_name(m):
+    if mock_cl(m): c = CSER[m // 100]; return f"{c[0]} {c[1]} {m % 100} ({c[2]})"
+    return f"{MOCK_ONE} {m % 100} ({m // 100})"
+def mock_deck(m):
+    if mock_cl(m): c = CSER[m // 100]; return f"{D_PAPERS}::{c[0]}::{c[2]}::{c[1]} {m % 100:02d}"
+    return f"{D_PAPERS}::{MOCK_SERIES}::{m // 100}::Mock {m % 100:02d}"
+def mock_qid(m):
+    if mock_cl(m): return f"{CSER[m // 100][3]}{m % 100:02d}"
+    return f"SM{m % 100:02d}" if m // 100 == 2023 else f"SM{m // 100 % 100}-{m % 100:02d}"
+def mock_src(m): return f"Source::{tagify(CSER[m // 100][0])}" if mock_cl(m) else f"Source::{MOCK_TAG}"
+def mock_order(m): return (2100 - CSER[m // 100][2]) * 10 + (m // 100 - 9000) if mock_cl(m) else (2100 - m // 100) * 10
 # q["xat"]: the paper's year for official XAT papers; series * 100 + number for XAT mocks (series 31, 32, …)
 XSER = {31: ("Cope Launcher", "CL"), 32: ("Larp Tracker", "LT"), 33: ("Decision Making 2008–12", "DM")}
 def xat_dm(x): return x // 100 == 33
@@ -48,6 +60,7 @@ def xat_deck(x):
 def q_paper(q): return xat_name(q["xat"]) if q.get("xat") else mock_name(q["mock"]) if q.get("mock") else paper_name(q["year"], q["slot"])
 def q_ptag(q):
     if q.get("xat"): return xat_tag(q["xat"])
+    if q.get("mock") and mock_cl(q["mock"]): c = CSER[q["mock"] // 100]; return f"Paper::{tagify(c[0])}_{c[1]}_{c[2]}_{q['mock'] % 100:02d}"
     return f"Paper::{MOCK_TAG}_{q['mock'] // 100}_{q['mock'] % 100:02d}" if q.get("mock") else f"Paper::{q['year']}_S{q['slot']}"
 SECN = {"VARC": "Verbal Ability & Reading Comprehension", "DILR": "Data Interpretation & Logical Reasoning", "QA": "Quantitative Aptitude",
         "VALR": "Verbal & Logical Ability", "DM": "Decision Making", "XQA": "Quantitative Ability & Data Interpretation", "GK": "General Knowledge"}
@@ -132,7 +145,7 @@ SOURCES = [(ex_varc.VARC, data_varc.SOL, "VARC", "pilot"), (b2_varc.ITEMS, b2_va
            (ex_qa.QA, data_qa.SOL, "QA", "pilot"), (b2_qa.ITEMS, b2_qa.SOL, "QA", "b2")]
 # Later papers: one module per paper (VARC) plus its _dilr / _qa add-on modules, all sharing one Paper object.
 import importlib
-MOCK_MODULES = [f"m{n:02d}" for n in range(1, 16)] + [f"m25_{n:02d}" for n in range(1, 20)]
+MOCK_MODULES = [f"m{n:02d}" for n in range(1, 16)] + [f"m25_{n:02d}" for n in range(1, 20)] + [f"clpc{n:02d}" for n in range(1, 16)] + [f"clcdc{n:02d}" for n in range(1, 16)]
 for base in MOCK_MODULES + ["b3_s2", "b4_s3", "b5_22s1", "b6_22s2", "b7_22s3", "b8_21s1", "b9_21s2", "b10_21s3", "b11_20s1", "b12_20s2", "b13_20s3", "b14_19s1", "b15_19s2", "b16_18s1", "b17_24s1", "b18_24s2", "b19_24s3", "b20_25s1", "b21_25s2", "b22_25s3"]:
     try: P = importlib.import_module(base).P
     except ModuleNotFoundError: continue
@@ -178,7 +191,7 @@ def q_tags(q):
     if q["xat"]:
         t = ["Card::Question", f"Section::{q['section']}", xat_src(q["xat"]), q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
     elif q["mock"]:
-        t = ["Card::Question", f"Section::{q['section']}", f"Source::{MOCK_TAG}", q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
+        t = ["Card::Question", f"Section::{q['section']}", mock_src(q["mock"]), q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
     else:
         t = ["Card::Question", f"Section::{q['section']}", f"Year::{q['year']}", q_ptag(q), f"Slot::{q['slot']}",
              f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
@@ -354,7 +367,7 @@ def main():
             add(f"{xat_deck(q['xat'])}::{SECN[q['section']]}", M_Q5, q_fields(q), tags, q["qid"], due, f"questions_XAT")
             index.append({"t": tags}); continue
         if q["mock"]:
-            due = 50_000_000 + (2100 - q["mock"] // 100) * 10_000 + q["mock"] % 100 * 100 + SEC_ORDER[q["section"]] * 30 + q["qno"]
+            due = 50_000_000 + mock_order(q["mock"]) * 1_000 + q["mock"] % 100 * 100 + SEC_ORDER[q["section"]] * 30 + q["qno"]
             dname = f"{mock_deck(q['mock'])}::{SECN[q['section']]}"
         else:
             due = 10_000_000 + q["year"] * 1000 + q["slot"] * 100 + SEC_ORDER[q["section"]] * 40 + q["qno"]
@@ -366,7 +379,7 @@ def main():
         if s["xat"]:
             tags = ["Card::Set", f"Section::{s['section']}", xat_src(s["xat"]), q_ptag(s["first"]), f"Set::{s['sid']}"]
         elif s["mock"]:
-            tags = ["Card::Set", f"Section::{s['section']}", f"Source::{MOCK_TAG}", q_ptag(s["first"]), f"Set::{s['sid']}"]
+            tags = ["Card::Set", f"Section::{s['section']}", mock_src(s["first"]["mock"]), q_ptag(s["first"]), f"Set::{s['sid']}"]
         else:
             tags = ["Card::Set", f"Section::{s['section']}", f"Year::{s['year']}", q_ptag(s["first"]), f"Slot::{s['slot']}", f"Set::{s['sid']}"]
         tags += [f"Topic::{s['section']}::{x}" for x in s["topics"]]
@@ -406,16 +419,16 @@ def main():
                 "set_title": q["set_title"], "directions": q["directions"], "context": q["context"].strip(), "question": wrap(q["question"]),
                 "solution": q["solution"], "shortcut": q["shortcut"],
                 "topic": " › ".join(x.replace("_", " ") for x in q["topics"][0].split("::")), **({"marks": q["marks"]} if q.get("marks") else {})}
-    for mn in sorted({q["mock"] for q in QS if q["mock"]}, key=lambda m: (-(m // 100), m % 100)):
+    for mn in sorted({q["mock"] for q in QS if q["mock"]}, key=lambda m: (mock_order(m), m % 100)):
         mq = [mock_q(q) for q in QS if q["mock"] == mn]
         name = mock_name(mn); nfull = sum(MOCK_FULL.values())
         ttl = f"{name} · full mock, {len(mq)} questions" if len(mq) >= nfull else f"{name} · {len(mq)} questions in this deck"
-        full = {s: max(sum(1 for q in mq if q["section"] == s), MOCK_FULL[s]) for s in MOCK_FULL} if mn // 100 != 2023 else MOCK_FULL
+        full = {s: max(sum(1 for q in mq if q["section"] == s), MOCK_FULL[s]) for s in MOCK_FULL} if mn // 100 != 2023 or mock_cl(mn) else MOCK_FULL
         nfull = sum(full.values())
         ttl = f"{name} · full mock, {len(mq)} questions" if len(mq) >= nfull else f"{name} · {len(mq)} questions in this deck"
         mdata = json.dumps({"title": ttl, "full": full, "questions": mq}, ensure_ascii=False).replace("<", "\\u003c")
-        gk = f"simpmock-{mn % 100:02d}" if mn // 100 == 2023 else f"simpmock-{mn // 100}-{mn % 100:02d}"
-        add(mock_deck(mn), M_MOCK, [mock_qid(mn), name, mdata], ["Card::Mock", f"Source::{MOCK_TAG}", q_ptag({"mock": mn})], gk, 45_000_000 + (2100 - mn // 100) * 100 + mn % 100, "mock")
+        gk = f"clmock-{mock_qid(mn).lower()}" if mock_cl(mn) else f"simpmock-{mn % 100:02d}" if mn // 100 == 2023 else f"simpmock-{mn // 100}-{mn % 100:02d}"
+        add(mock_deck(mn), M_MOCK, [mock_qid(mn), name, mdata], ["Card::Mock", mock_src(mn), q_ptag({"mock": mn})], gk, 45_000_000 + mock_order(mn) * 100 + mn % 100, "mock")
     for xy in sorted({q["xat"] for q in XQS}, reverse=True):
         xq = [mock_q(q) for q in XQS if q["xat"] == xy]
         secs = [s for s in XAT_ORDER if any(q["section"] == s for q in xq)]

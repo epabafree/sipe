@@ -67,6 +67,15 @@ Full-length practice mocks in the CAT pattern, under `06 Papers & Mocks ▸ Simp
 | 2023 · Mock 11 | 24 | 20 | 22 | 66 |
 | 2023 · Mock 12 | 24 | 20 | 22 | 66 |
 
+### Cope Launcher mocks
+
+CAT-pattern mocks from a second series, under `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`, laid out like the Simp Mocks (question cards, whole-passage and whole-set cards, and a paper card). Questions are numbered within each section.
+
+| Mock | VARC | DILR | QA | Total |
+| --- | ---: | ---: | ---: | ---: |
+| PC 1 (2023) | 24 | 20 | 22 | 66 |
+| PC 2 (2023) | 24 | 20 | 22 | 66 |
+
 ### XAT
 
 Past XAT papers, under `07 XAT ▸ Papers`, one deck per year. XAT questions have five options, and each paper keeps its four sections: Verbal & Logical Ability, Decision Making, Quantitative Ability & Data Interpretation, and General Knowledge. The paper card scores with XAT marking (+1, −0.25 for a wrong answer, no negative marking in GK, and −0.10 for each unanswered question beyond eight in the first three sections). XAT questions are kept out of the CAT decks and topic practice.
@@ -129,7 +138,7 @@ sipe
 ├── 03 Quantitative Aptitude                   by year and slot
 ├── 04 Practice by Topic
 ├── 05 Formulas & Concepts
-├── 06 Papers & Mocks                          CAT Papers (one card per paper), Simp Mocks
+├── 06 Papers & Mocks                          CAT Papers (one card per paper), Simp Mocks, Cope Launcher
 └── 07 XAT                                     Papers by year, mocks by series, one card per paper
 ```
 
