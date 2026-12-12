@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.41.0
+
+Added Cope Launcher Mock 3 (101 questions, 2013 pattern) under `07 XAT ▸ Mocks ▸ Cope Launcher`, with 18 set cards.
+
+- Analytical Reasoning Q1–5: the set solution narrows the twelve-chair seating to its two possible removals and states the left/right convention.
+- Analytical Reasoning Q6–10: the set solution gives the venue of every match in a table.
+- Analytical Reasoning Q19–21: the three-conclusion answer key is written out as options on every card.
+- QA Q76: the concentric-paths figure is drawn, and each path length is worked out.
+- QA Q84–86: the sales table is split in two and the four monthly pie charts are given as one share table.
+- QA Q95–97: the cost table is split into one table per product, and Q98–101 typeset the bond-price formula.
+- Formulas are typeset as maths, and numbered statements are set out one per line.
+
 ## v0.40.0
 
 Added a mock series under `07 XAT ▸ Mocks ▸ Cope Launcher`: Mock 1 (101 questions, 2011 pattern) and Mock 2 (115 questions, 2013 pattern, with General Knowledge), with 37 set cards.

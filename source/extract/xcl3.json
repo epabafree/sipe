@@ -1,0 +1,1578 @@
+{
+ "q": {
+  "1": {
+   "sec": "DM",
+   "opts": [
+    "C and D were in the same group.",
+    "Nobody was sitting opposite D.",
+    "C and E were not in the same group.",
+    "C was sitting opposite H.",
+    "E and H were in the same group."
+   ],
+   "group": "1-5",
+   "page": 2,
+   "marks": null,
+   "q": "If it is known that I occupied seat 2 while B and H were not sitting opposite each other, then which of the following cannot be true?",
+   "ans": "D"
+  },
+  "2": {
+   "sec": "DM",
+   "opts": [
+    "B and F were in the same group.",
+    "G and I were sitting opposite each other.",
+    "E and A were not in the same group.",
+    "There were two more boys in A’s group.",
+    "D and F were not in the same group."
+   ],
+   "group": "1-5",
+   "page": 2,
+   "marks": null,
+   "q": "If C and E were in the same group then which of the following cannot be true?",
+   "ans": "C"
+  },
+  "3": {
+   "sec": "DM",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "group": "1-5",
+   "page": 2,
+   "marks": null,
+   "q": "C was sitting to the immediate left of A while H and B were sitting opposite each other. Also, H and D were not in the same group. How many of the following statements can be true?\n\n1. Number of boys common to B’s right and H’s left was 3.\n\n2. Nobody was sitting opposite G.\n\n3. E and I were in the same group.\n\n4. Seat 4 was removed.",
+   "ans": "D"
+  },
+  "4": {
+   "sec": "DM",
+   "opts": [
+    "Seat 3",
+    "Seat 4",
+    "Seat 5",
+    "Seat 7",
+    "Seat 8"
+   ],
+   "group": "1-5",
+   "page": 2,
+   "marks": null,
+   "q": "Which seat definitely got removed?",
+   "ans": "E"
+  },
+  "5": {
+   "sec": "DM",
+   "opts": [
+    "B was sitting opposite H.",
+    "I was sitting opposite G.",
+    "H was sitting next to E.",
+    "Nobody was sitting opposite H.",
+    "None of the above."
+   ],
+   "group": "1-5",
+   "page": 3,
+   "marks": null,
+   "q": "If C and D were sitting next to each other and B was sitting to the immediate left of A, then which of the following statement cannot be true?",
+   "ans": "A"
+  },
+  "6": {
+   "sec": "DM",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "Either 0 or 2",
+    "Either 1 or 2"
+   ],
+   "group": "6-10",
+   "page": 3,
+   "marks": null,
+   "q": "How many matches between Mumbai and Hyderabad were played in Mumbai?",
+   "ans": "A"
+  },
+  "7": {
+   "sec": "DM",
+   "opts": [
+    "3",
+    "5",
+    "6",
+    "2",
+    "4"
+   ],
+   "group": "6-10",
+   "page": 3,
+   "marks": null,
+   "q": "How many matches were played in Chennai?",
+   "ans": "B"
+  },
+  "8": {
+   "sec": "DM",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "Either 0 or 2",
+    "Either 1 or 2"
+   ],
+   "group": "6-10",
+   "page": 4,
+   "marks": null,
+   "q": "How many matches between Chennai and Kolkata were played in Chennai?",
+   "ans": "B"
+  },
+  "9": {
+   "sec": "DM",
+   "opts": [
+    "Mumbai, Delhi and Chennai",
+    "Mumbai, Chennai and Delhi",
+    "Delhi, Mumbai and Chennai",
+    "Chennai, Delhi and Mumbai",
+    "Delhi, Chennai and Mumbai"
+   ],
+   "group": "6-10",
+   "page": 4,
+   "marks": null,
+   "q": "Arrange Delhi, Chennai and Mumbai in the descending order of number of matches played in their own city.",
+   "ans": "E"
+  },
+  "10": {
+   "sec": "DM",
+   "opts": [
+    "Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Hyderabad",
+    "Both Kolkata and Hyderabad"
+   ],
+   "group": "6-10",
+   "page": 4,
+   "marks": null,
+   "q": "Against which team did Chennai play both the matches at Chennai?",
+   "ans": "D"
+  },
+  "11": {
+   "sec": "DM",
+   "opts": [
+    "C and A",
+    "C and F",
+    "B, G and D",
+    "B, C and G",
+    "Data insufficient"
+   ],
+   "group": "11-13",
+   "page": 4,
+   "marks": null,
+   "q": "Which of the following group of friends work out in the afternoon slot?",
+   "ans": "A"
+  },
+  "12": {
+   "sec": "DM",
+   "opts": [
+    "Friday",
+    "Wednesday",
+    "Thursday",
+    "Monday",
+    "None of the above"
+   ],
+   "group": "11-13",
+   "page": 5,
+   "marks": null,
+   "q": "Which of the following is B’s day off?",
+   "ans": "D"
+  },
+  "13": {
+   "sec": "DM",
+   "opts": [
+    "C and F",
+    "C and A",
+    "B, G and D",
+    "A, C and F",
+    "Data insufficient"
+   ],
+   "group": "11-13",
+   "page": 5,
+   "marks": null,
+   "q": "Which of the following group of friends work out in the morning slot?",
+   "ans": "C"
+  },
+  "14": {
+   "sec": "DM",
+   "opts": [
+    "If Tarun is lying then Saral must also be lying.",
+    "If Vikas is lying then Saral must also be lying.",
+    "If Tarun is lying then Himanshu must also be lying.",
+    "If Vikas is lying then Himanshu must also be lying.",
+    "If Tarun is lying then Vikas must also be lying."
+   ],
+   "group": "14-16",
+   "page": 5,
+   "marks": null,
+   "q": "Which of the following statements is definitely true?",
+   "ans": "E"
+  },
+  "15": {
+   "sec": "DM",
+   "opts": [
+    "12",
+    "14",
+    "13",
+    "15",
+    "None of these"
+   ],
+   "group": "14-16",
+   "page": 5,
+   "marks": null,
+   "q": "If Vikas and Saral are speaking the truth then which of the following may be the number of people in group ‘D’?",
+   "ans": "C"
+  },
+  "16": {
+   "sec": "DM",
+   "opts": [
+    "Tarun",
+    "Vikas",
+    "Saral",
+    "Himanshu",
+    "Both Tarun and Saral"
+   ],
+   "group": "14-16",
+   "page": 5,
+   "marks": null,
+   "q": "If it is known that the number of people in group B, group C and group D are in arithmetic progression then who was definitely not lying?",
+   "ans": "E"
+  },
+  "17": {
+   "sec": "DM",
+   "opts": [
+    "Red, Yellow and Pink",
+    "Black, Brown and Pink",
+    "Red, Yellow and Brown",
+    "Brown, Pink and Green",
+    "Green, Pink and Black"
+   ],
+   "group": "17-18",
+   "page": 6,
+   "marks": null,
+   "q": "Which of the following is a possible set of colours of the cars parked at F1?",
+   "ans": "D"
+  },
+  "18": {
+   "sec": "DM",
+   "opts": [
+    "Black",
+    "Green",
+    "Red",
+    "Brown",
+    "Silver"
+   ],
+   "group": "17-18",
+   "page": 6,
+   "marks": null,
+   "q": "Which of the following is the colour of the car that can never be parked at F1?",
+   "ans": "C"
+  },
+  "19": {
+   "sec": "DM",
+   "opts": [],
+   "group": "19-21",
+   "page": 7,
+   "marks": null,
+   "q": "It is known that Himanshu wears Formal and Party trousers with Black and Red shirts only. He wears Cargo trousers with Brown shirt only.\n\nConclusion I:\n\nHimanshu does not wear Leather shoes with Brown shirt.\n\nConclusion II: Himanshu wears Denim trousers with Brown shirt.\n\nConclusion III: Himanshu wears Denim trousers with Black shirt.",
+   "ans": "B"
+  },
+  "20": {
+   "sec": "DM",
+   "opts": [],
+   "group": "19-21",
+   "page": 7,
+   "marks": null,
+   "q": "Himanshu does not wear Leather shoes with Black shirt and Sports shoes with Red shirt. Also, he wears Party trousers with Brown and Red shirts only.\n\nConclusion I:\n\nHimanshu does not wear Denim trousers with Brown shirt.\n\nConclusion II: Himanshu wears Sports shoes with Black shirt and Denim trousers.\n\nConclusion III: The number of types of trousers with which he can wear Sports shoes is 4.",
+   "ans": "C",
+   "override": "D"
+  },
+  "21": {
+   "sec": "DM",
+   "opts": [],
+   "group": "19-21",
+   "page": 7,
+   "marks": null,
+   "q": "Each of the three friends Puneet, Tarun and Vikas has a distinct number of marbles. The number of marbles with each friend is a sum of two prime numbers and is less than 15. Also, the number of marbles with Tarun, who has the maximum number of marbles, is double of the difference in the number of marbles with Puneet and Vikas.\n\nConclusion I:\n\nTarun has 14 marbles.\n\nConclusion II: Puneet and Vikas have a total of 17 marbles.\n\nConclusion III: Vikas has 12 marbles.",
+   "ans": "D"
+  },
+  "22": {
+   "sec": "DM",
+   "opts": [
+    "Set a high hurdle for the new money they are being asked to put in and ask for a risk-management plan that might involve a dilution of the founder’s stake.",
+    "Consider the opportunity cost of not reinvesting in the company.",
+    "Ask Seven Peaks to launch a new and improved version of its cauterization device before exploring the forceps idea.",
+    "Advise Seven Peaks to create the marketing expertise that it obviously needs.",
+    "Refuse to reinvest in a company that has earlier failed."
+   ],
+   "group": null,
+   "page": 7,
+   "marks": null,
+   "q": "Seven Peaks had developed an innovative device for cauterizing blood vessels during electro surgery, and although the feedback from surgeons had been excellent, sales had been slow. A firm had invested $600,000 in Seven Peaks from its newly raised second fund of $100 million. The firm’s current investment strategy focused on early-stage medical technology companies, and Seven Peaks was a typical investment for the firm, which liked to get in on promising ideas modestly and then follow with additional rounds of capital after technological and market milestones, had been met. Now Seven Peaks was looking for another $400,000 to develop a second product based on its proprietary technology, which enabled surgical instruments to do their work without sticking to tissue - a frustrating problem for most electro surgeons. The $600,000 was nearly gone; the firm had to decide whether to put more into the struggling company.\n\nWhich course of action should the firm take?",
+   "ans": "A"
+  },
+  "23": {
+   "sec": "DM",
+   "opts": [
+    "She should hire some experienced outsiders and replace people who are causing trouble.",
+    "Seek individuals from within her team who share her vision and promote them to replace people who are not productive.",
+    "Bring in experienced outsiders, but she should pair them with members of the existing organization.",
+    "She must start signalling her openness to hearing the concerns of people with divergent points of view, understand the existing process and then incorporate changes at a slower pace.",
+    "Hire new managers and charge them with identifying any obstacles to change and with recommending new structures, initiatives, and reward systems."
+   ],
+   "group": null,
+   "page": 8,
+   "marks": null,
+   "q": "People at ABCM were thrilled when they got a new CEO with fresh, bold ideas - until she started to act on them. Madhuri was just approaching her three-month anniversary as the CEO of ABCM. It seemed as though her managers were giving her the nod on the surface, all the while building elaborate arguments for going more slowly than she knew they needed to go. “Why,” she wondered, “does everyone up here seem to be dragging their feet? My manufacturing head doesn’t want to manufacture overseas,” she mused, “and my design director protects his little, mediocre design firm. I’ve been trying since my first week to get the procurement people to look at consolidating vendors for core parts, but you’d think I’d asked them to cut off their hands. Everyone here is in the slow lane. They’re all wedded to the ways things have always been done.”\n\nWhat should Madhuri do to make things work?",
+   "ans": "D"
+  },
+  "24": {
+   "sec": "DM",
+   "opts": [
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "4, 3, 2, 1",
+    "4, 3, 1, 2",
+    "4, 1, 2, 3"
+   ],
+   "group": "24-25",
+   "page": 8,
+   "marks": null,
+   "q": "Choose and arrange the following possible steps that DH Partners can take in increasing order of their probable effectiveness 1. Rajan should conduct “listening tours “ which will include visiting different departments and gathering direct feedback from supervisors and employees 2. Rajan can start a weekly blog discussing various issues and asking for opinions, which people can anonymously give.\n\n3. The company should develop an open door policy so that employees know that they can talk to someone above their supervisors if they have a complaint.\n\n4. Make leaders accountable for hiring and retaining talent.",
+   "ans": "D"
+  },
+  "25": {
+   "sec": "DM",
+   "opts": [
+    "Yes, because desperate times call for desperate measures",
+    "Yes, the message that will go the employees is exceptions can be made from normal HR procedures for rising talents.",
+    "No, because it is not fair, if there is a vacancy available, then others should also get a crack at it",
+    "No, because it will look like an act of desperation.",
+    "No, because it might send a wrong message and prompt other employees to do the same."
+   ],
+   "group": "24-25",
+   "page": 9,
+   "marks": null,
+   "q": "Rajan found out that a talented employee, Subhda, is threatening to leave. Rajan offered an out of turn promotion and retained her.\n\nDo you think that this decision was correct?",
+   "ans": "E"
+  },
+  "26": {
+   "sec": "DM",
+   "opts": [
+    "He should first gain the trust of his team and then take up the matter with the group manager",
+    "He should immediately take up the matter with the group manager and impress upon him the gravity of the situation",
+    "He should approach the person senior to the group manager as the group manager has remained silent on the matter for a long time",
+    "He should take up the issue with the company’s accounting group and get the bonus payments stopped",
+    "He should let the sales figures for this quarter be reported and then devise a mechanism precluding such distortion in future"
+   ],
+   "group": null,
+   "page": 9,
+   "marks": null,
+   "q": "Jonathan has a new job. Just promoted from the accounting group at headquarters, he is now the controller for a regional sales unit of a consumer electronics company. He is excited about this step up and wants to build a good relationship with his new team. However, when the quarterly numbers come due, he realizes that the next quarter’s sales are being reported early to boost bonus compensation. The group manager’s silence suggests that this sort of thing has probably happened before. Having dealt with such distortion when he sat in corporate, Jonathan is fully aware of its potential to cause major damage. But this is his first time working with people who are creating the problem instead of those who are trying to fix it. This may seem like a mundane accounting matter. But the consequences— in terms of carrying costs, distorted forecasting, compromised ethical culture, and even legal ramifications—are very serious.\n\nIn such a situation, what should Jonathan do?",
+   "ans": "B"
+  },
+  "27": {
+   "sec": "DM",
+   "opts": [
+    "Learn to manage her time well and continue with an open-door policy",
+    "Ask for suggestions to improve the coordination and interdependence among the staff members",
+    "Appoint a second-in-command, from among the staff members, who acts as a medium between her and the staff members",
+    "Curtail her open-door policy and focus on planning and strategizing",
+    "Delegate the decision making power to her subordinates and promote a culture of taking self initiative"
+   ],
+   "group": null,
+   "page": 9,
+   "marks": null,
+   "q": "Shalini Kwatra is the chief editor of a top news magazine. She is very dedicated towards her work and is a well recognized leader. Her staff considers her to be an excellent boss. She is an excellent and sympathetic listener and maintains an open-door policy. She is well respected by her staff because of her openness and helpful nature. However, of late she has recognized that her staff depends on her way too much. Even for little problems, that the staff members can solve themselves, they approach Shalini. This keeps Shalini occupied till late and leaves her with little time to plan her work and strategize accordingly.\n\nWhat course of action should Shalini opt for?",
+   "ans": "E"
+  },
+  "28": {
+   "sec": "DM",
+   "opts": [
+    "To convince the client to abandon the buzz marketing technique and focus on 30-second commercials",
+    "To make the client aware of all the consequences vis-a-vis the campaign and let him/her take the final call.",
+    "To change the pattern of the buzz marketing technique by not making it mandatory for the opinion leaders to conceal their relationship with the company",
+    "To move ahead with the campaign as the client stands a lot to gain and practically nothing to lose",
+    "To impress upon the client that the buzz marketing technique was fraught with the danger of the news regarding the relationship between the client and opinion leaders getting out in public."
+   ],
+   "group": "28-29",
+   "page": 10,
+   "marks": null,
+   "q": "Which of the following should be Rachel’s recommendation to her account team?",
+   "ans": "C"
+  },
+  "29": {
+   "sec": "DM",
+   "opts": [
+    "Concealment of sensitive information from the client",
+    "Camouflage of critical information from the customers",
+    "How to retain a client while serving his/her best interests",
+    "How best to serve the interests of her employer",
+    "Both (A) & (B)"
+   ],
+   "group": "28-29",
+   "page": 10,
+   "marks": null,
+   "q": "What is the ethical dilemma faced by Rachel?",
+   "ans": "B"
+  },
+  "30": {
+   "sec": "DM",
+   "opts": [
+    "Considering the dire nature of Diliper’s conduct generate a show cause notice to him",
+    "Set up an enquiry into Diliper’s allegedly irresponsible behaviour",
+    "Ascertain Diliper’s end of the story and work out a solution accordingly",
+    "Speak to Diliper in no uncertain terms that such behaviour is unacceptable",
+    "Warn him as a situation like this does not warrant any suspension"
+   ],
+   "group": null,
+   "page": 10,
+   "marks": null,
+   "q": "Dr. Scott Gabu, Chairman of the Emergency Department of the world-renowned, university-based Mercy Hospital, was deeply disturbed when he read the letter from the family of John Samson, a patient who had come to the emergency room one week earlier, that described an incident that occurred at the hospital in which Dr. Jason Diliper, the attending Chief Resident in charge of Mr. Samson, irresponsibly threatened Mr. Samson’s health by leaving his bedside while Mr. Samson was having difficulty breathing. Diliper had been a rising star at the hospital, but lately a number of reports about his behavior had concerned Gabu. What should Gabu do?",
+   "ans": "C"
+  },
+  "31": {
+   "sec": "VALR",
+   "opts": [
+    "Just as the bow may be drawn too taut, so too one’s life may be wasted pursuing self-gratification.",
+    "Just as a gambler’s fortunes change unpredictably, so too one’s career opportunities may come unexpectedly.",
+    "Just as a plant can be killed by over watering it, so too drinking too much water can lead to lethargy.",
+    "Just as the engine may race too quickly, so too life in the fast lane may lead to an early death.",
+    "Just as a manager’s schedule becomes very stressful, so too a manager’s schedule can become so exacting that his performance starts slacking."
+   ],
+   "group": null,
+   "page": 11,
+   "marks": null,
+   "q": "Just as the finishing line becomes too taut, so too the trials and tribulations of life in the city can become so stressful that one’s mind can snap.\n\nWhich one of the following most closely parallels the reasoning used in the argument above?",
+   "ans": "D"
+  },
+  "32": {
+   "sec": "VALR",
+   "opts": [
+    "Skepticism and its manifestations",
+    "Philosophical Skepticism",
+    "Debate on Skepticism",
+    "Skepticism – A Philosophical Doubt",
+    "Understanding Skepticism"
+   ],
+   "group": "32-33",
+   "page": 11,
+   "marks": null,
+   "q": "Which of the following would be the best title of the passage?",
+   "ans": "E"
+  },
+  "33": {
+   "sec": "VALR",
+   "opts": [
+    "Radical epistemological variety of skepticism",
+    "Local epistemological variety of skepticism",
+    "Radical ontological variety of skepticism",
+    "Local ontological variety of skepticism",
+    "None of the above"
+   ],
+   "group": "32-33",
+   "page": 12,
+   "marks": null,
+   "q": "The doubt and skepticism surrounding ghosts and demons can be best studied within the purview of",
+   "ans": "D"
+  },
+  "34": {
+   "sec": "VALR",
+   "opts": [
+    "Historians are habitual liars and rarely, if ever, report the truth",
+    "Inaccurate reporting of facts is the preserve of not only historians but also men of parts",
+    "One must never trust a man who has a multifaceted personality as he gives only inaccurate descriptions of facts and phenomena",
+    "Historians and men of parts give only inaccurate descriptions",
+    "Sophisticated and cultured men report the truth, but only in parts"
+   ],
+   "group": null,
+   "page": 12,
+   "marks": null,
+   "q": "“To give an accurate description of what has never occurred is not merely the proper occupation of the historian, but the inalienable privilege of any man of parts and culture.”\n\nThe most suitable inference that can be drawn from this statement is:",
+   "ans": "B"
+  },
+  "35": {
+   "sec": "VALR",
+   "opts": [
+    "Only II",
+    "Both II and III",
+    "Both I and II",
+    "Both I and III",
+    "I, II and III"
+   ],
+   "group": null,
+   "page": 12,
+   "marks": null,
+   "q": "Aristotle’s logical works contain the earliest formal study of logic that we have. It is therefore all the more remarkable that together they comprise a highly developed logical theory, one that was able to command immense respect for many centuries: Kant, who was ten times more distant from Aristotle than we are from him, even held that nothing significant had been added to Aristotle’s views in the intervening two millennia. Kant thought that Aristotle had discovered everything there was to know about logic, and the historian of logic Prantl drew the corollary that any logician after Aristotle who said anything new was confused, stupid, or perverse.\n\nWhich of the following assumption/s is/are necessary to the author’s argument?\n\nI.\n\nKant was an authority on logic and one of the best people to judge the quality of Aristotle’s work II . A work of knowledge that stands the test of time is worthy of respect III. Developing a comprehensive body of work right from the scratch is a long-drawn process.",
+   "ans": "A"
+  },
+  "36": {
+   "sec": "VALR",
+   "opts": [
+    "Man made carbon dioxide emissions are a key factor in global warning.",
+    "Scientists are way too concerned about the effects of global warming to bother about the effect of carbon dioxide on marine life.",
+    "Gain on the global warming front is offset by loss of coral reefs.",
+    "Coral reefs may pay the price of global warming.",
+    "As oceans become acidic the coral reefs bear the brunt of global warming"
+   ],
+   "group": null,
+   "page": 12,
+   "marks": null,
+   "q": "Scientists are predicting that coral reefs could start to dissolve within 30 years as rising carbon dioxide levels make the seas more acidic. Scientists at a climate-change conference in Exeter heard yesterday that the sea is soaking up about 48 per cent of man-made carbon dioxide emissions. The process delays global warming, but ocean scientists believe it is making the water slightly more acidic.\n\nWith which of the following will the author agree?",
+   "ans": "A"
+  },
+  "37": {
+   "sec": "VALR",
+   "opts": [
+    "Ali’s father claims that Ali does not know where the spare car keys are hidden. However, Ali reported that he discovered the spare car keys in the garage, so his father’s claim cannot be true.",
+    "Gomoti’s drama teacher claims that her policy is to give each student the opportunity to act in at least one play during the year, but since Gomoti, who attended every class, reports that she was not given such an opportunity the teacher’s claim cannot be true.",
+    "Amol claims that he can walk on water for a full hour. Satish, a metaphysics specialist, has stated that humans are incapable of doing even for half an hour; so Amol’s claim cannot be true.",
+    "Eva reports that she got home before midnight. Robot, who always keeps tab on the time, insists that she did not. If Robot is right, Eva could not possibly have listened to the late news; since she admits not having listened to the late news, her report cannot be true.",
+    "Avijit claims that he can run under hot sun, at fifty degree Celsius, for a full hour. Dr. Animesh, a cardiopulmonary specialist, has stated that humans are physiologically incapable of running in such trying conditions for even half that long; so Avijit’s claim cannot be true."
+   ],
+   "group": null,
+   "page": 13,
+   "marks": null,
+   "q": "The agriculture ministry states that in the past 5 years the national rural-development program created a 20 percent increase in cultivable land in the countryside. If these figures are true, the program must have been a success. Falguni, a distinguished logician, maintains, however, that the ministry’s program could not possibly have been successful. Evidently, therefore, the figures cited in the report cannot be true. The argument above exhibits an erroneous pattern of reasoning. Which of the following appears most similar to the one exhibited by the above?",
+   "ans": "C"
+  },
+  "38": {
+   "sec": "VALR",
+   "opts": [
+    "Arguing for the importance of brain in psychology is like arguing for the importance of ethics in business",
+    "Arguing for the importance of brain in psychology is like arguing for the importance of elections in a democracy",
+    "Arguing for the importance of brain in psychology is like arguing for the importance of constitution in the law",
+    "Arguing for the importance of brain in psychology is like arguing for the importance of the capital in a country",
+    "Both (B) and (C)"
+   ],
+   "group": null,
+   "page": 13,
+   "marks": null,
+   "q": "The brain has long enjoyed a privileged status as psychology’s favorite body organ. This is, of course, unsurprising given that the brain instantiates virtually all mental operations, from understanding language, to learning that fire is dangerous, to recalling the name of one’s kindergarten teacher, to categorizing fruits and vegetables, to predicting the future. Arguing for the importance of the brain in psychology is like arguing for the importance of money in economics.\n\nWhich of the following is least dissimilar to the comparison “Arguing for the importance … economics” used in the paragraph?",
+   "ans": "E"
+  },
+  "39": {
+   "sec": "VALR",
+   "opts": [
+    "A feat is accepted as a record, which, in fact, is not a record.",
+    "This decision will not provide a level playing field to someone who wants to better the record of Victor.",
+    "The decision will make it impossible to decide how many Guinness records Victor actually holds.",
+    "There is a high chance that someone else will break this record and then this recognition will become null or void.",
+    "Both (B) and (C)"
+   ],
+   "group": null,
+   "page": 14,
+   "marks": null,
+   "q": "Victor is known for his rich haul of Guinness records. He holds eleven records in different categories. The Guinness record committee has decided to felicitate this unique distinction of Victor by offering him the twelfth Guinness record for holding maximum number of Guinness records.\n\nIf the statements above are true, which of the following is an inherent problem in the decision taken by the Guinness Committee?",
+   "ans": "B"
+  },
+  "40": {
+   "sec": "VALR",
+   "opts": [
+    "The news reporter assumed that what is true according to an individual can be true for a country as a whole.",
+    "The news reporter is confused about the meanings of confidence building, measures and appeasement.",
+    "An assessment of a specialist is far more informed than the interpretation of people who participate in opinion polls.",
+    "The news reporter has negated the political analyst’s idea merely because the majority of poll participants believes it to be false.",
+    "The veracity of a claim is judged by someone who is not related to the issue at hand."
+   ],
+   "group": null,
+   "page": 14,
+   "marks": null,
+   "q": "Political Analyst: The extension of confidence building measures by the Indian Government towards Pakistan is simply an act of appeasement.\n\nNews Reporter: This view is incorrect as opinion polls show that most people disagree with the assessment of confidence building measures extended by India for Pakistan.\n\nWhich of the following most clearly states the flaw in the reasoning of the news reporter?",
+   "ans": "D"
+  },
+  "41": {
+   "sec": "VALR",
+   "opts": [
+    "It is wrong not to let the viewers decide what they want to see.",
+    "Censorship is required to inseminate right values in the society.",
+    "The content of reality shows is guided by what viewers wish to see.",
+    "The decline in moral values is due to reality shows.",
+    "Immoral behaviour is not acceptable even though there is freedom of speech and expression."
+   ],
+   "group": null,
+   "page": 14,
+   "marks": null,
+   "q": "Ms. Amrita: The reality shows on television are affecting the moral fabric of our society. These shows present immoral behaviour as if it is the norm of the society. People who watch these programs start believing that the immoral behaviour depicted in the programs is the norm of the society.\n\nMs. Bhanu: The reality shows show what we wish to see. So, the decline in our moral values is due to many other forces acting on society’s moral fabric. Any kind of censorship against these programs would be an action against the fundamental right of speech and expression. We should let the viewers decide what they want to see.\n\nMs. Amrita and Ms. Bhanu disagree about which of the following?",
+   "ans": "D"
+  },
+  "42": {
+   "sec": "VALR",
+   "opts": [
+    "The key to countering Alzheimer’s disease lies in addressing its memory-robbing symptoms",
+    "The solution to Alzheimer’s disease lies in not the vaccine but the therapeutic treatment",
+    "Arresting the slow mental decline in case of Alzheimer’s disease is much more important than alleviating the memory-robbing symptoms",
+    "The roots of Alzheimer’s disease can be best studied during the initial period",
+    "The chances of arresting Alzheimer’s disease are better at the start"
+   ],
+   "group": null,
+   "page": 15,
+   "marks": null,
+   "q": "It’s been nearly a decade since a much anticipated trial of a vaccine to treat Alzheimer’s disease failed to address the memory-robbing symptoms of the disease, and in the intervening years, researchers have not had much success in interrupting the slow mental decline that accompanies the condition. But that trend appears to be changing, as scientists focus their attention on intervening at earlier stages in Alzheimer’s course and developing better treatments that may more accurately target the causes of the disease. Which of the following is an assumption made by the scientists?",
+   "ans": "E"
+  },
+  "43": {
+   "sec": "VALR",
+   "opts": [
+    "Intuition constitutes a valid part of our knowledge of the external world",
+    "The knowledge derived from deduction is suspect",
+    "Some prior inherent awareness is a prerequisite to draw knowledge from the sense experience",
+    "The awareness that emanates the Sixth sense constitutes legitimate body of knowledge",
+    "Both (B) and (D)"
+   ],
+   "group": null,
+   "page": 15,
+   "marks": null,
+   "q": "The dispute between rationalism and empiricism concerns the extent to which we are dependent upon sense experience in our effort to gain knowledge. Rationalists claim that there are significant ways in which our concepts and knowledge are gained independently of sense experience. Empiricists claim that sense experience is the ultimate source of all our concepts and knowledge. Rationalists generally develop their view in two ways. First, they argue that there are cases where the content of our concepts or knowledge outstrips the information that sense experience can provide. Second, they construct accounts of how reason in some form or other provides that additional information about the world. Empiricists present complementary lines of thought. First, they develop accounts of how experience provides the information that rationalists cite, insofar as we have it in the first place. (Empiricists will at times opt for skepticism as an alternative to rationalism: if experience cannot provide the concepts or knowledge the rationalists cite, then we don’t have them.) Second, empiricists attack the rationalists’ accounts of how reason is a source of concepts or knowledge.\n\nWhich of the following claims will an empiricist approve of?",
+   "ans": "B"
+  },
+  "44": {
+   "sec": "VALR",
+   "opts": [
+    "The diversity in archetypes stems from the diversity of human experience",
+    "The knowledge of personal unconscious isn’t forwarded to the next generation",
+    "Archetypes are reflective of man’s development history",
+    "The value of archetypes is not only theoretical but also utilitarian",
+    "People can recognize archetypes even without having learnt them"
+   ],
+   "group": "44-46",
+   "page": 16,
+   "marks": null,
+   "q": "Which of the following will not be in line with the content of the passage?",
+   "ans": "A"
+  },
+  "45": {
+   "sec": "VALR",
+   "opts": [
+    "The omnipresence of archetypes is the reason why people relate differently with them",
+    "The manifestation of archetypes is determined by the interaction between the collective unconscious and the personal unconscious",
+    "Jung was of the opinion that certain instances activate the collective unconscious",
+    "The associations and the nitty-gritty corresponding to an archetype remain universally similar",
+    "Archetypes are signs rooted in mythology"
+   ],
+   "group": "44-46",
+   "page": 16,
+   "marks": null,
+   "q": "Which of the following inferences can be drawn from the passage?",
+   "ans": "C"
+  },
+  "46": {
+   "sec": "VALR",
+   "opts": [
+    "The significance of the theory of archetypes",
+    "Carl Jung’s theory of archetypes and its relevance",
+    "Symbolism of Archetypes",
+    "Understanding the hidden meaning behind archetypes",
+    "The association between Archetypes and the unconscious"
+   ],
+   "group": "44-46",
+   "page": 16,
+   "marks": null,
+   "q": "Which of the following is the main idea of the passage?",
+   "ans": "B"
+  },
+  "47": {
+   "sec": "VALR",
+   "opts": [
+    "pallette, pallet, palette, palate",
+    "pallet, palate, palette, pallette",
+    "pallete, palette, palate, pallette",
+    "pallet, palette, palate, pallette",
+    "palette, palate, pallet, pallette"
+   ],
+   "group": null,
+   "page": 17,
+   "marks": null,
+   "q": "The eccentric painter, sitting on a ________, often put his ________ on the ground, scratched the ________ of his mouth with the back of his brush and stroked the ________ of the suit he hired from a soldier.",
+   "ans": "D"
+  },
+  "48": {
+   "sec": "VALR",
+   "opts": [
+    "parson, altar, indicted, indited",
+    "person, alter, indicted, indited",
+    "parson, altar, indited, indicted,",
+    "parson, alter, indicted, indited",
+    "altar, parson, indicted, indited"
+   ],
+   "group": null,
+   "page": 17,
+   "marks": null,
+   "q": "The ________ preaching at the ________ is ________ by the jury, for he ________ a blasphemous story.",
+   "ans": "A"
+  },
+  "49": {
+   "sec": "VALR",
+   "opts": [
+    "skillfull, sleight of hand, prestidigitation, clever",
+    "skillful, prestidigitation, slight of hand, clever",
+    "skillfull, prestidigitation, sleight of hand, clever",
+    "skillful, prestidigitization, sleight of hand, clever",
+    "skillful, prestidigitation, sleight of hand, clever"
+   ],
+   "group": null,
+   "page": 17,
+   "marks": null,
+   "q": "A ________ magician is good at ________ and therefore, practices his card tricks for weeks to impress his friends with his ________ and deviously ________ magic.",
+   "ans": "E"
+  },
+  "50": {
+   "sec": "VALR",
+   "opts": [
+    "unopportune",
+    "inopportune",
+    "inauspicious",
+    "unpropitious",
+    "insolent"
+   ],
+   "group": null,
+   "page": 17,
+   "marks": null,
+   "q": "The paparazzo is known for harrying celebrities by shooting their embarrassing photos at the most ________ moments.",
+   "ans": "B"
+  },
+  "51": {
+   "sec": "VALR",
+   "opts": [
+    "Work is to lazy",
+    "Sanctum is to space",
+    "Affluent is to wealthy",
+    "Success is to seeker",
+    "Verse is to poet"
+   ],
+   "group": null,
+   "page": 17,
+   "marks": null,
+   "q": "Enthrall is to enslave as",
+   "ans": "C"
+  },
+  "52": {
+   "sec": "VALR",
+   "opts": [
+    "There are two conflicting opinions about the universe - one that is dependent on the human factor and the other, independent of it",
+    "Religion binds the soul with truth and therefore makes truth indispensable to human consciousness",
+    "What is perceived to be beautiful would cease to be so, if the perceptor i.e. we ourselves cease to be",
+    "Truth exists apart from humanity, though this fact can neither be elucidated nor proven",
+    "The world around us is an illusion. We impose it on ourselves despite knowing it to be an illusion"
+   ],
+   "group": "52-54",
+   "page": 19,
+   "marks": null,
+   "q": "Which of the following statements best reflects Einstein’s conception of truth?",
+   "ans": "D"
+  },
+  "53": {
+   "sec": "VALR",
+   "opts": [
+    "The sides involved are at cross-purposes and a resolution can never be arrived at",
+    "Though each side is convinced of itself, one side accepts a part of the other’s argument",
+    "Tagore ends up convincing Einstein about the universe being dependent on humanity",
+    "Einstein, through appreciative of the incisive nature of Tagore’s argument, disagrees with Tagore",
+    "The conversation is an example of two disciplines equally intellectual but antagonistic to each other"
+   ],
+   "group": "52-54",
+   "page": 19,
+   "marks": null,
+   "q": "Which of the following statements best describes the above conversation?",
+   "ans": "B"
+  },
+  "54": {
+   "sec": "VALR",
+   "opts": [
+    "A belief/ set of beliefs that one holds on to despite not being very sure of it",
+    "A belief/ set of beliefs that one holds on to despite not being able to corroborate it",
+    "A belief/ set of beliefs that one would be eager to spread to the whole word",
+    "A belief/ set of beliefs that one inherits from one’s ancestors",
+    "The belief/ set of beliefs that one has tried, tested and, therefore, believed"
+   ],
+   "group": "52-54",
+   "page": 19,
+   "marks": null,
+   "q": "Einstein likes the word ‘religion’ to describe his conception of truth. Which of the following comes closest to the meaning of this word, as used by Einstein?",
+   "ans": "B"
+  },
+  "55": {
+   "sec": "VALR",
+   "opts": [
+    "serendipity",
+    "cupidity",
+    "moiety",
+    "fainéant",
+    "celerity"
+   ],
+   "group": null,
+   "page": 19,
+   "marks": null,
+   "q": "Select the option that best completes the sentence.\n\nHistory has given us ample examples of the ecumenical view that ______ finally does one in.",
+   "ans": "B"
+  },
+  "56": {
+   "sec": "VALR",
+   "opts": [
+    "The social existence of men leads to a legal and political superstructure",
+    "The urge of men to produce, finally leads them to set up a legal and political superstructure",
+    "A legal and Political superstructure is a product of the conflict that exists between the social forces of production and the relations of production",
+    "A legal and political superstructure does not come from the will of men",
+    "A legal and political superstructure is an inevitable outcome of the free will of men provided to them by relations of production appropriate to a given stage in the development of their material forces of production"
+   ],
+   "group": "56-57",
+   "page": 20,
+   "marks": null,
+   "q": "Which of the following is true according to the passage?",
+   "ans": "D"
+  },
+  "57": {
+   "sec": "VALR",
+   "opts": [
+    "There will be discontent among the workers",
+    "This will lead to an organized revolution because there is change in relations of production which is inappropriate to the given stage in the development of material forces of production",
+    "Once this transformation is determined with precision by various ideological forms, men will become conscious and unite to fight it out",
+    "This will lead to a change in the superstructure",
+    "One cannot explain this period of transformation by any level of consciousness"
+   ],
+   "group": "56-57",
+   "page": 20,
+   "marks": null,
+   "q": "A recent government decision to substitute machinery with manual labour has increased the employment of workers, but the same has lead to a drop in the overall production.\n\nIf the above information is correct, what will be the imminent outcome as per the context of the passage.",
+   "ans": "D"
+  },
+  "58": {
+   "sec": "VALR",
+   "opts": [
+    "Many skilled workers will not find any job in Furab and Paryana and hence will have to return to their parent state.",
+    "Since the last decade, the service sector has provided maximum employment to the people in the state of Uttam and Sarvottam.",
+    "The Governments of Sarvottam and Uttaam are planning to train the available labour to fill the gap created by the migration of skilled labour.",
+    "Recently, major changes in the economy of Uttam and Sarvottam have led to elimination of jobs requiring skilled labour.",
+    "Job market for the skilled labour in the states of Uttam and Sarvottam is seasonal in nature."
+   ],
+   "group": null,
+   "page": 20,
+   "marks": null,
+   "q": "This year a record number of skilled labourers have migrated from the states of Uttam and Sarvottam to the developed states of Furab and Paryana. So, one can infer that the cost of skilled labour in the state of Sarvottam and Uttam will go up.\n\nWhich one of the following, if true, most weakens the argument?",
+   "ans": "D"
+  },
+  "59": {
+   "sec": "VALR",
+   "opts": [
+    "It fails to allow for the possibility that there are ways other than the ones mentioned of looking at assets of nobles.",
+    "It offers a generalization that disregards exceptions",
+    "It fails to allow for the possibility that some members of the nobility may in fact lack liquid assets as well as the probability that those who appear poor also lack liquid assets.",
+    "It diverts attention away from a fact in dispute rather than address it directly.",
+    "Draws a conclusion from premises that do not support that conclusion."
+   ],
+   "group": null,
+   "page": 21,
+   "marks": null,
+   "q": "“Either the nobles of this country appear wealthy, in which case they can be taxed for good; or they appear poor, in which case they are living frugally and must have immense savings, which can be taxed for good”. Find the flaw in the above argument.",
+   "ans": "C"
+  },
+  "60": {
+   "sec": "VALR",
+   "opts": [
+    "Some production units of B produce less than production units of A",
+    "A has more number of production units as compared with B.",
+    "Some units of A are more profitable than units of B.",
+    "Some production units of B were not functioning at the time when Comparison was done.",
+    "A produced a greater volume than B produced."
+   ],
+   "group": null,
+   "page": 21,
+   "marks": null,
+   "q": "A comparison between the production of company A and B revealed that when only one production unit is compared A produces less than B. When total production is compared, A produces more than B. From the information above, which of the following can be most reliably inferred?",
+   "ans": "B"
+  },
+  "61": {
+   "sec": "VALR",
+   "opts": [
+    "Farmers are not aware of the correct amount of insecticide to be used per hectare. Some farmers use much more than what is required and some use way too little than is required.",
+    "The increase in the use of water and fertilizer makes it necessary to use more pesticides than was used two decades ago.",
+    "These days single crops are grown in the entire area and hence any disease causes unprecedented damage to the crop.",
+    "Insecticide resistant strains of insects are developing and crop rotation, which disrupts insects’ food supply, is abandoned by farmers.",
+    "Both (C) and (D)"
+   ],
+   "group": null,
+   "page": 21,
+   "marks": null,
+   "q": "In the last two decades, the use of insecticides in the states of Punjab and Haryana has increased ten folds. However, the area under cultivation has remained the same. During the same period, crop loss from insects has approximately doubled, from about ten to twenty percent.\n\nWhich one of the following, if true, contributes most to explaining the paradoxical findings above?",
+   "ans": "D"
+  },
+  "62": {
+   "sec": "XQA",
+   "opts": [
+    "1"
+   ],
+   "group": null,
+   "page": 22,
+   "marks": null,
+   "q": "What is the range of the values of y – co-ordinate on the curve y = 2x2 which lie inside the region bounded by the curves 2x – 1 = 0, y – 4 = 0, x + y = 6 and the X – axis?",
+   "ans": "D"
+  },
+  "63": {
+   "sec": "XQA",
+   "opts": [
+    ""
+   ],
+   "group": "63-65",
+   "page": 22,
+   "marks": null,
+   "q": "What is the x – co-ordinate of the point where the given curve cuts/touches the X – axis?",
+   "ans": "C"
+  },
+  "64": {
+   "sec": "XQA",
+   "opts": [
+    "9",
+    "10",
+    "1",
+    "0",
+    "Infinitely many"
+   ],
+   "group": "63-65",
+   "page": 22,
+   "marks": null,
+   "q": "9 − B. 9 C. 1 9 D. Both (A) and (B) E. None of the above What is the number of positive integer values of x for which the y – co-ordinate on the given curve is non-negative?",
+   "ans": "D"
+  },
+  "65": {
+   "sec": "XQA",
+   "opts": [
+    "0",
+    "3",
+    "5"
+   ],
+   "group": "63-65",
+   "page": 23,
+   "marks": null,
+   "q": "What is the value of 14 i i 1 y ?\n\n=∑",
+   "ans": "E"
+  },
+  "66": {
+   "sec": "XQA",
+   "opts": [
+    "7",
+    "8",
+    "6",
+    "5",
+    "Data inconsistent"
+   ],
+   "group": null,
+   "page": 23,
+   "marks": null,
+   "q": "D. 4 E. None of the above A function ‘f’, defined on the set of real numbers, is such that it satisfies f(x – 1) + f(x + 1) = f(x) and f(– 2) + f(0) = 0, where f(0) > 0. What is the number of integer values of x [100,115[ ∈ such that f(x) > 0?",
+   "ans": "D"
+  },
+  "67": {
+   "sec": "XQA",
+   "opts": [
+    "2"
+   ],
+   "group": null,
+   "page": 23,
+   "marks": null,
+   "q": "In PQR ∆ , the length of each side is 6 cm. S and T are two points on sides QR and PR respectively such that QS : SR = PT : TR = 1 : 2. If the points P and S are joined and a line is drawn parallel to PS, passing through T and meeting QR at X, then what will be the length of TX?",
+   "ans": "B"
+  },
+  "68": {
+   "sec": "XQA",
+   "opts": [
+    "n 1"
+   ],
+   "group": null,
+   "page": 24,
+   "marks": null,
+   "q": "3 cm B. 4 7 3 cm C. 6 11 5 cm D. 3 11 5 cm E. None of the above Let R1, R2...Rn be ‘n’ rectangles with their length and breadth in the ratio 2 : 1. For n 1, ≥ the length of the diagonal Rn is the breadth of the rectangle Rn+1. If the breadth of R1 is 1cm, then what is the length of Rn(in cm)?",
+   "ans": "D"
+  },
+  "69": {
+   "sec": "XQA",
+   "opts": [],
+   "group": null,
+   "page": 24,
+   "marks": null,
+   "q": "In a ABC, AB ∆ is extended to AB' and AC is extended AC'. What is the percentage increase in the area of ABC?\n\n∆ I. ABC 6 sq.units and BAC 60 ∆ = ∠ = °.\n\nII. AB is increased by 20% and AC is increased to 130%.",
+   "ans": "B"
+  },
+  "70": {
+   "sec": "XQA",
+   "opts": [],
+   "group": null,
+   "page": 24,
+   "marks": null,
+   "q": "A sequence of natural numbers is defined as 2 n n 1 x x + = − , where n is a whole number. What is the least common multiple of x37, x156 and x201?\n\nI. x0 = 2 II. x1 = 23",
+   "ans": "D"
+  },
+  "71": {
+   "sec": "XQA",
+   "opts": [
+    "9 pm on Friday",
+    "9 am on Friday",
+    "1:30 pm on Friday",
+    "12:30 am on Saturday",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 24,
+   "marks": null,
+   "q": "Samyak’s wrist watch lagged behind by 12 min on Thursday at 6:00 am while it was 16 min ahead on Saturday at 9:00 pm in the same week. At what time did the watch show the correct time?",
+   "ans": "B"
+  },
+  "72": {
+   "sec": "XQA",
+   "opts": [
+    "6.66 < X < 73.33",
+    "5 < X < 60",
+    "10 < X < 80.33",
+    "20 < X < 100",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 25,
+   "marks": null,
+   "q": "A milkman has 100 litres solution of milk and water such that the concentration of milk is 20%. He mixes another 200 litres of milk and water solution into it such that the final concentration of milk becomes X %. What can be said about X?",
+   "ans": "A"
+  },
+  "73": {
+   "sec": "XQA",
+   "opts": [
+    "15",
+    "14 3",
+    "16 2",
+    "15 7",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 25,
+   "marks": null,
+   "q": "ABCD is a parallelogram. If the lengths of its diagonals are 37 units and 93 units, and product of its two sides is 28 square units, then what is the area (in sq. units) of the parallelogram?",
+   "ans": "B"
+  },
+  "74": {
+   "sec": "XQA",
+   "opts": [
+    "Rs.497.1",
+    "Rs.550.0",
+    "Rs.623.7",
+    "Rs.587.3",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 25,
+   "marks": null,
+   "q": "Delhi Metro carries passengers on three different lines i.e. Green, Pink and White. A train runs on only one of the three lines. On a particular day the number of passengers carried on Green line was 517, on Pink line was 799 and on White line was 1128. The price of the ticket on White line is Rs 8/- per person, on Pink line is Rs 12/- per person and on Green line is Rs 14/- per person. If the number of passengers carried by each train was the same, then what could be the maximum average revenue per train for Delhi Metro on that day?",
+   "ans": "A"
+  },
+  "75": {
+   "sec": "XQA",
+   "opts": [
+    "625",
+    "608",
+    "612",
+    "624",
+    "613"
+   ],
+   "group": null,
+   "page": 25,
+   "marks": null,
+   "q": "The Registration number of Lisa’s car is a 10-digit number. Though she forgets the last four digits, she can recall that the product of those digits is an odd number which has more than two factors. How many trials would guarantee access to the online details of the vehicle?",
+   "ans": "C"
+  },
+  "76": {
+   "sec": "XQA",
+   "opts": [
+    "II, I, III",
+    "I, II, III",
+    "III, II, I",
+    "III, I, II",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 26,
+   "marks": null,
+   "q": "A B C D E F G H O 45º In the figure given above there are 3 concentric circular paths with radii 12 cm, 6 cm and 3 cm. Which of the following correctly gives the measurement of three alternate paths in ascending order?\n\n(Note: The distance between any two points is the shortest possible along the given path.) I. ABCDEF II. ADEF III. ABOHCGF",
+   "ans": "A"
+  },
+  "77": {
+   "sec": "XQA",
+   "opts": [
+    "66 km/h",
+    "60 km/h",
+    "54 km/h",
+    "48 km/h",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 26,
+   "marks": null,
+   "q": "Raman and Sohan are brothers whose shops are located at a distance of 20 km and 24 km respectively from their home. Both of them start at the same time from home every day and reach their respective shops exactly at 10 a.m. When they decided to swap shops for a day, Raman started 8 minutes earlier than Sohan. If both of them reached on time, what is the speed of Sohan?",
+   "ans": "A"
+  },
+  "78": {
+   "sec": "XQA",
+   "opts": [
+    "3",
+    "24 11",
+    "5",
+    "4",
+    "25"
+   ],
+   "group": null,
+   "page": 26,
+   "marks": null,
+   "q": "Three poles P1, P2 and P3 stand in a row, in the same order. The heights of P1, P2 and P3 are 4, 8 and 12 metres respectively. The distance between P1 and P2 and the distance between P2 and P3 are 10 and 14 metres respectively. The top of P1 is joined with the foot of P3 and the foot of P1 is joined with the top of P3. If the two lines intersect at the point X, then what is the distance (in meters) between X and the foot of P2?",
+   "ans": "C"
+  },
+  "79": {
+   "sec": "XQA",
+   "opts": [
+    "290",
+    "322",
+    "294",
+    "168",
+    "None of the above"
+   ],
+   "group": null,
+   "page": 27,
+   "marks": null,
+   "q": "A manufacturer produces two types of products A and B, both of which are subjected to two operations X and Y. Each unit of A takes 5 hours of operation X and 3 hours of operation Y whereas each unit of B takes 4 hours of operation X and 4 hours of operation Y. There are 23 machines on which operation X can be performed and 17 machines on which operation Y can be performed. Each machine is operated for 10 hours every day. The profit per unit of A and B are Rs 7/- and Rs 4/- respectively. If the manufacturer utilizes all his resources for producing these two types of items, what is the maximum profit (in Rs) that the manufacturer can make?",
+   "ans": "B"
+  },
+  "80": {
+   "sec": "XQA",
+   "opts": [
+    "16.67",
+    "25",
+    "33.33",
+    "50",
+    "66.67"
+   ],
+   "group": null,
+   "page": 27,
+   "marks": null,
+   "q": "In a B-School, 60% of the total students are male and 60% of the total students are engineers. At least 40% of the male students are non-engineers. If the total number of female non-engineer students as a percentage of the total number of male non-engineer students is x, then what is the maximum possible value of x?",
+   "ans": "E"
+  },
+  "81": {
+   "sec": "XQA",
+   "opts": [
+    "177",
+    "187",
+    "186",
+    "176",
+    "178"
+   ],
+   "group": null,
+   "page": 27,
+   "marks": null,
+   "q": "The first four factors of a number N are in A.P. If N is less than 2000, then how many values of N are possible? It is known that N has at least one prime factor less than 10.",
+   "ans": "A"
+  },
+  "82": {
+   "sec": "XQA",
+   "opts": [
+    "1"
+   ],
+   "group": null,
+   "page": 27,
+   "marks": null,
+   "q": "Tarun drives at his normal speed on 80% of the days whereas on rest of the days he travels at a higher speed. The probability of meeting with an accident is 20% more at the higher speed. One day Tarun met with an accident and the probability that he was driving at normal speed was 10/13. What is the probability that he will meet with an accident if he drives at the higher speed?",
+   "ans": "E"
+  },
+  "83": {
+   "sec": "XQA",
+   "opts": [
+    "6",
+    "3",
+    "0",
+    "4",
+    "–3"
+   ],
+   "group": null,
+   "page": 28,
+   "marks": null,
+   "q": "B. 2 5 C. 1 2 D. 3 5 E. Cannot be determined If a, b are real numbers such that the value of a2 + 5b2 + 4ab – 6b + 3 is –6, then the value of a + b is",
+   "ans": "E"
+  },
+  "84": {
+   "sec": "XQA",
+   "opts": [
+    "increased by 26.77%",
+    "increased by 42.38%",
+    "increased by 18.34%",
+    "increased by 36.78%",
+    "Cannot be determined"
+   ],
+   "group": "84-86",
+   "page": 28,
+   "marks": null,
+   "q": "Compared to January, the total sales (in Rs.) of Lupsar in April",
+   "ans": "D"
+  },
+  "85": {
+   "sec": "XQA",
+   "opts": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "Cannot be determined"
+   ],
+   "group": "84-86",
+   "page": 28,
+   "marks": null,
+   "q": "Average price for all the other motorcycles except Lupsar and Biscover is highest for",
+   "ans": "B"
+  },
+  "86": {
+   "sec": "XQA",
+   "opts": [
+    "decreased by 9.07%",
+    "decreased by 16.16%",
+    "decreased by 19.27%",
+    "decreased by 12.34%",
+    "Cannot be determined"
+   ],
+   "group": "84-86",
+   "page": 29,
+   "marks": null,
+   "q": "Compared to February, the percentage contribution in total sales (in Rs.) from Biscover in March",
+   "ans": "B"
+  },
+  "87": {
+   "sec": "XQA",
+   "opts": [
+    "21%",
+    "25%",
+    "17%",
+    "24%",
+    "16%"
+   ],
+   "group": "87-88",
+   "page": 29,
+   "marks": null,
+   "q": "If the Edge connections accounts for 26.5% of the total cost, then the total profit percentage of Caretel is approximately",
+   "ans": "B"
+  },
+  "88": {
+   "sec": "XQA",
+   "opts": [
+    "61 : 21",
+    "65 : 42",
+    "41 : 21",
+    "63 : 41",
+    "63 : 42"
+   ],
+   "group": "87-88",
+   "page": 29,
+   "marks": null,
+   "q": "What is the ratio of the cost incurred on CDMA connections to that on GSM connections?",
+   "ans": "B"
+  },
+  "89": {
+   "sec": "XQA",
+   "opts": [
+    "120 seconds",
+    "132 seconds",
+    "130 seconds",
+    "119 seconds",
+    "105 seconds"
+   ],
+   "group": null,
+   "page": 29,
+   "marks": null,
+   "q": "A tank with dimensions 50 cm × 60 cm × 100 cm has 2,40,000 cm3 of water in it. Bricks measuring 4 cm × 15 cm × 10 cm are placed into it (one brick per second) for 10 seconds. In the 11th second 1000 cm3 of water is leaked through a pipe. Then again the bricks are placed at the same rate for 10 seconds and 1000 cm3 water is leaked out in the 11th second. This process continues unless the tank is filled upto the brim. After how many seconds from the start would the tank get filled for the first time?",
+   "ans": "C"
+  },
+  "90": {
+   "sec": "XQA",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "group": null,
+   "page": 30,
+   "marks": null,
+   "q": "All possible 6-digit numbers are formed using 1, 1, 2, 3, 4, 5 exactly once. All these digits are arranged in ascending order in a row to form a single number. What will be the 1730th digit from the right of this number?",
+   "ans": "B"
+  },
+  "91": {
+   "sec": "XQA",
+   "opts": [
+    "Rs. 47.4 Cr",
+    "Rs. 23.2 Cr",
+    "Rs. 8.2 Cr",
+    "Rs. 2 Cr",
+    "Cannot be determined"
+   ],
+   "group": "91-93",
+   "page": 30,
+   "marks": null,
+   "q": "The maximum amount that Guru bhai would be able to pay Gyanidas while keeping a profit of Rs. 15 Cr for himself is",
+   "ans": "C"
+  },
+  "92": {
+   "sec": "XQA",
+   "opts": [
+    "Rs. 10,000",
+    "Rs. 15,000",
+    "Rs. 20,000",
+    "Rs. 25,000",
+    "Cannot be determined"
+   ],
+   "group": "91-93",
+   "page": 31,
+   "marks": null,
+   "q": "Gyanidas agrees to join Guru bhai for a fixed amount of Rs. 5.2 Cr. If Guru bhai wants to keep a profit of Rs. 6.4 Cr for himself, then what is the maximum discount that can be offered to students who pay the full fee in lump sum?",
+   "ans": "A"
+  },
+  "93": {
+   "sec": "XQA",
+   "opts": [
+    "Rs. 3 Cr",
+    "Rs. 4.3 Cr",
+    "Rs. 7.3 Cr",
+    "Rs. 8.6 Cr",
+    "Cannot be determined"
+   ],
+   "group": "91-93",
+   "page": 31,
+   "marks": null,
+   "q": "If Gyanidas agrees to join for a fixed amount of Rs. 1.3 Cr, the profit made by the coaching centre will increase by",
+   "ans": "C"
+  },
+  "94": {
+   "sec": "XQA",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "group": null,
+   "page": 31,
+   "marks": null,
+   "q": "In an exam, each question has five options out of which exactly one is correct. Puneet randomly marks an answer option for each question. What should be the minimum number of questions in the test such that Puneet’s probability of getting exactly two answers correct is at least 0.2?",
+   "ans": "D"
+  },
+  "95": {
+   "sec": "XQA",
+   "opts": [
+    "2009",
+    "2008",
+    "2007",
+    "2006",
+    "Cannot be determined"
+   ],
+   "group": "95-97",
+   "page": 32,
+   "marks": null,
+   "q": "Sum of the fixed costs of product A and product B is maximum for the year",
+   "ans": "B"
+  },
+  "96": {
+   "sec": "XQA",
+   "opts": [
+    "895",
+    "925",
+    "800",
+    "900",
+    "850"
+   ],
+   "group": "95-97",
+   "page": 32,
+   "marks": null,
+   "q": "What is the average number of units sold per year of product A in the given 4 years?",
+   "ans": "E"
+  },
+  "97": {
+   "sec": "XQA",
+   "opts": [
+    "2006",
+    "2007 and 2008",
+    "2008 and 2009",
+    "2009",
+    "2007, 2008 and 2009"
+   ],
+   "group": "95-97",
+   "page": 32,
+   "marks": null,
+   "q": "Profit rate of A in 2006 is less than profit rate of B in",
+   "ans": "C"
+  },
+  "98": {
+   "sec": "XQA",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "group": "98-101",
+   "page": 33,
+   "marks": null,
+   "q": "PQ as a percentage of MQ is maximum for",
+   "ans": "C"
+  },
+  "99": {
+   "sec": "XQA",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "group": "98-101",
+   "page": 33,
+   "marks": null,
+   "q": "The average return on a bond is defined as Q P P P – M 100.\n\nM × Which bond will give the lowest average return to Guruji?",
+   "ans": "A"
+  },
+  "100": {
+   "sec": "XQA",
+   "opts": [
+    "7500",
+    "22500",
+    "15000",
+    "45000",
+    "None of these"
+   ],
+   "group": "98-101",
+   "page": 33,
+   "marks": null,
+   "q": "What is the total dividend (in Rs.) on bond B for 3 years?",
+   "ans": "B"
+  },
+  "101": {
+   "sec": "XQA",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "group": "98-101",
+   "page": 33,
+   "marks": null,
+   "q": "Guruji buys only one type of bond and sells it at its MQ. Which bond would give him the maximum amount if he sells it at the end of its maturity period?",
+   "ans": "E"
+  }
+ },
+ "groups": {
+  "1-5": {
+   "sec": "DM",
+   "a": 1,
+   "b": 5,
+   "text": "Questions No. 1-5 are based on a set of conditions. In answering some of the question, it may be useful to draw a rough diagram. Choose the response that most accurately and completely answers each question.\n\n9 boys A, B, C, D, E, F, G, H and I are to be divided into 3 groups such that each group has at least two boys. The boys are to sit on symmetrically placed chairs (numbered 1 to 12) around a circle. The groups are thus formed by removing exactly three chairs out of the 12 mentioned above. Each boy must face the centre of the table. Further information is given below:\n\n1. Seat 12 was removed and A occupied seat 1.\n\n2. Either C or D was sitting opposite A.\n\n3. E and F occupied seat 3 and seat 9 (not necessarily in that order).\n\n4. G and H were in the same group.\n\n5. B and I were in the same group."
+  },
+  "6-10": {
+   "sec": "DM",
+   "a": 6,
+   "b": 10,
+   "text": "Questions No. 6-10 are based on a set of conditions. In answering some of the question, it may be useful to draw a rough diagram. Choose the response that most accurately and completely answers each question.\n\nIn a cricket tournament five teams participated each of which was named after the city to which that team belonged. The teams were Delhi, Mumbai, Chennai, Kolkata and Hyderabad. Each team played exactly two matches against each of the other teams. Also, the matches between any two teams were played in either of the two cities represented by the teams playing (i.e. a match between Delhi and Mumbai will be played at either Delhi or Mumbai). It is also known that:\n\n1. Kolkata was the only team that did not play both the matches in their own city against any of the other teams.\n\n2. Delhi and Hyderabad played both of their matches in their own city against exactly two other teams. 3. The total number of matches played by the five teams in their own city were five consecutive integers. 4. The first match between Delhi and Kolkata was played in Kolkata.\n\n5. The number of pairs of teams who played their two matches in two different cities was four. 6. Both the matches between Mumbai and Kolkata were played in Mumbai.\n\n7. Hyderabad played exactly 4 matches in their own city.\n\n8. The two matches between Delhi and Chennai were played in different cities."
+  },
+  "11-13": {
+   "sec": "DM",
+   "a": 11,
+   "b": 13,
+   "text": "Questions No. 11-13 are based on a set of conditions. In answering some of the question, it may be useful to draw a rough diagram. Choose the response that most accurately and completely answers each question.\n\nA, B, C, D, E, F and G are seven friends who go to a gymnasium regularly. Each of them takes a different day off in a week (one off for each friend) from Monday to Sunday not necessarily in the same order. Each of them works out in one of the three slots: morning, afternoon and evening, with at least two of the seven in each slot. Each of the seven friends sticks to his slot for the entire week. Further it is known that: 1. C goes in the afternoon slot and his day off is not Sunday.\n\n2. A’s day off is Tuesday and he does not work out in the same slot with either B or G.\n\n3. None of those who work out in morning slot has day off on either Wednesday or Friday. 4. F and E are the only two people who workout in the evening slot. D’s day off is Sunday. 5. F’s day off is the day next to C’s day off. E’s day off is not Wednesday.\n\n6. G’s day off is not on the previous day of A’s day off. D works out in the morning slot.\n\n7. B and C do not work out in the same slot. B’s day off is not Thursday."
+  },
+  "14-16": {
+   "sec": "DM",
+   "a": 14,
+   "b": 16,
+   "text": "Questions No. 14-16 are based on a set of conditions. In answering some of the question, it may be useful to draw a rough diagram. Choose the response that most accurately and completely answers each question.\n\nThirty-six people have been divided into four groups A, B, C and D with at least six people in each group. The number of people in groups A, B, C and D are in increasing order. Tarun, Vikas, Saral and Himanshu are the co-ordinators of groups A, B, C and D respectively. Each of them made a statement about their group.\n\nTarun: The number of people in my group is 6.\n\nVikas: The number of people in my group is not 8.\n\nSaral: The number of people in my group is 10.\n\nHimanshu: The number of people in my group is not 12.\n\nThere is chance that some of these four people may be lying."
+  },
+  "17-18": {
+   "sec": "DM",
+   "a": 17,
+   "b": 18,
+   "text": "Questions No. 17-18 are based on a set of conditions. In answering some of the question, it may be useful to draw a rough diagram. Choose the response that most accurately and completely answers each question.\n\nThe parking lot of a building has two floors: F1 and F2. F1 can accommodate 3 cars and F2 can accommodate 4 cars. Seven cars with distinct colours - Red, Yellow, Pink, Silver, Brown, Black and Green need to be parked according to the following conditions.\n\n1. Red car and Yellow car must be on the same floor.\n\n2. Black car and Brown car must be on different floors.\n\n3. Silver car must not be on the same floor as Brown car.\n\n4. Pink car must not be on the same floor as Black car."
+  },
+  "19-21": {
+   "sec": "DM",
+   "a": 19,
+   "b": 21,
+   "text": "Question No. 19-21: In each of these questions some information is followed by three conclusions. Select the answer from the following options.\n\nMark A If by using the given information, only conclusion I can be derived.\n\nMark B If by using the given information, only conclusion II can be derived.\n\nMark C If by using the given information, only conclusion III can be derived.\n\nMark D If by using the given information, exactly two of the three conclusions I, II and III can be derived. Mark E If by using the given information, all conclusions I, II and III can be derived.\n\nQuestion Nos. 19-20:\n\nHimanshu is very selective about his dress code and has a wide range of shirts, trousers and shoes to choose from. The available types with him are:\n\nShirt: Black, Brown, Red Trousers: Denim, Formal, Couterize, Cargo, Party Shoes: Sports, Leather It is also known that:\n\n(i) He never wears Sports shoes along with Formal trousers and Leather shoes along with Couterize and Cargo trousers.\n\n(ii) He wears each type of shirt with exactly three of the five types of trousers."
+  },
+  "24-25": {
+   "sec": "DM",
+   "a": 24,
+   "b": 25,
+   "text": "Question Nos. 24-25:\n\nDH partners has prided it on being a great place to work, but now talented employees are leaving and joining competition. Most of these were tight lipped during the exit interviews and the results did not reveal much. HR department conducted an employee satisfaction survey. Overall the result of the survey showed that people are quite satisfied with almost every aspect of employee experience but once Rajan, the CEO of DH partners, got into details he could find some nuances. There were few departments whose results diverged from the average. And, as always, the open-ended questions had yielded food for thought. There were no clear answers for why people are going away."
+  },
+  "28-29": {
+   "sec": "DM",
+   "a": 28,
+   "b": 29,
+   "text": "Read the following case and choose the best alternative (Question No. 28-29):\n\nRachel has just graduated with an M.A. in Advertising and taken a job at a major advertising agency in account services. In school, she studied buzz marketing, a relatively new communication technique with the objective of seeking out trendsetters in target communities and subtly pushing them to talk up the brand to their friends and acquaintances. In essence, these people were hired to generate favorable word of mouth. Rachel has been assigned to work as an assistant account executive for a major automobile client that is introducing a new sports car. The account team was recommending an interesting buzz marketing technique. Rather than spending a lot of money on 30-second commercials, opinion leaders in key markets would be recruited and given one of the new sports cars to drive for six months. The responsibility of these individuals would be to talk the car up and to hand out literature and trinkets to anyone who expresses an interest in the car. However, the individuals would have to agree not to tell anyone that they had been given the car to drive and in essence had been hired by the company to create favorable word of mouth. Rachel felt uncomfortable about this aspect of the promotion that her account team was recommending. She had heard that the client loved the promotion. She also wondered what harm the promotion could cause."
+  },
+  "63-65": {
+   "sec": "XQA",
+   "a": 63,
+   "b": 65,
+   "text": "y 2 2 < < B. 1 3 y 2 2 ≤ ≤ C. 1 y 4 2 ≤ ≤ D. 1 y 4 2 < < E. None of the above Question Nos. 63-65 Let Z1, Z2, ..., Zn be n points on the curve p y q.\n\nx = + The co-ordinates of Zi are (xi, yi), where i = 1, 2, 3, ..., n such that x1, x2, x3, ..., xn are in Harmonic Progression. The co-ordinates of Z1 and Z69 are 1 , 3 3   −     and 1 , 31 71       respectively."
+  },
+  "84-86": {
+   "sec": "XQA",
+   "a": 84,
+   "b": 86,
+   "text": "Answer question nos. 84-86 based on the following data:\n\nThe total sales, average price per motorcycle, average price per Lupsar motorcycle and average price per Biscover motorcycle for the first four months of the year 2010 of a company XYZ is summarized in the table given below.\n\nMonth Total Sale (in Rs.) Average Price/ Motorcycle (in Rs.) Average Price/ Lupsar (in Rs.) Average Price/ Biscover (in Rs.) Jan 46788000 38990 55760 43470 Feb 55440000 39600 56550 44100 Mar 70380000 39100 55900 43800 Apr 63712000 39820 57200 44350 The pie-chart gives the percentage contribution by different types of motorcycles towards the total number of motorcycles sold for the four months.\n\nJanuary Others 50% Lupsar 25% Biscover 25% February Others 50% Biscover 30% Lupsar 20% March Lupsar 35% Biscover 25% Others 40% April Lupsar 25% Biscover 35% Others 40%"
+  },
+  "87-88": {
+   "sec": "XQA",
+   "a": 87,
+   "b": 88,
+   "text": "Answer question nos. 87-88 based on the following information:\n\nCaretel Telecom sells three types of connections i.e. CDMA, GSM and Edge. The following table shows the percentage contribution of these three connections towards sales and their profit percentage. Sales Contribution Profit Percentage CDMA 50% GSM 30% Edge It is also known that sales contribution of GSM is 40% less than that of CDMA whereas the profit percentage of CDMA is 1 33 % 3 more than that of GSM."
+  },
+  "91-93": {
+   "sec": "XQA",
+   "a": 91,
+   "b": 93,
+   "text": "Answer question nos. 91-93 based on the following information:\n\nGuru bhai wants to open a coaching centre in Palampur for the preparation of RAT-2011. The number of students taking admission in the coaching centre would depend on the employment of Gyanidas, a high profile instructor in the field. Gyanidas, in case he is employed, charges a very high fee for his services. A student can enroll by giving the full fee in lump sum or by giving 20% of the amount as registration fee at the time of enrollment and the rest after one month of enrollment. However, some students do not turn up after one month after paying the registration fee.\n\nThe total cost (including study material, class rooms and the local instructors) incurred by the coaching centre is Rs. 30,000 per student. The cost in case of dropout students is Rs.10,000 per student. The students are divided into three catogories: ‘A’, ‘B’ and ‘C’. The percentage of dropouts is 20%, 30% and 50% for ‘A’, ‘B’ and ‘C’ respectively.\n\nGuru bhai decides to charge Rs. 50,000 per student as the fee. The enrollment numbers that would happen with and without employing Gyanidas are given below.\n\nWith Gyanidas Without Gyanidas A 8000 5000 B 6000 4000 C 2000 1000"
+  },
+  "95-97": {
+   "sec": "XQA",
+   "a": 95,
+   "b": 97,
+   "text": "Answer question nos. 95-97 based on the following information:\n\nCost price and selling price data for product A and product B by Saral Industries for four consecutive years are given in the following table:\n\nTotal Cost (in Rs.) Variable cost (as % of total cost) Variable cost per unit (in Rs.) Selling Price per unit (in Rs.) Total Cost (in Rs.) Variable cost (as % of total cost) Variable cost per unit (in Rs.) Selling Price per unit (in Rs.) 2006 24000 15 4.5 39 43800 15 7.3 56 2007 22000 17 4.4 41 45600 15 7.2 57 2008 23000 18 4.6 43 47500 16 7.6 59 2009 25500 15 4.5 42 37500 18 7.5 58 Product A Product B Total cost = Fixed cost + Variable cost Profit = Total sale – Total cost Profit rate = Profit/Number of units"
+  },
+  "98-101": {
+   "sec": "XQA",
+   "a": 98,
+   "b": 101,
+   "text": "Answer question nos. 98-101 based on the following information:\n\nGuru Ji wants to purchase one or more investment bonds among A, B, C, D and E from his savings of 2 lakh rupees. To purchase the bond(s) he will have to pay the market price ( P M ) of the bond(s). At the end of each year he would receive some fixed money as dividend on each bond he purchases. Dividend is calculated as a percentage of P M for each bond. The dividend earned on A, B, C, D and E are 20%, 15%, 20%, 10% and 5% in no particular order. Each bond has a maturity period at the end of which the bond must be sold. The maturity period of A, B, C, D and E are 2, 3, 4, 4 and 5 years respectively.\n\nAlso, there is a market quoted price ( ) Q M and a tentative price ( ) Q P for each bond.\n\nQ M of A, B, C, D and E are 50,000, 1,00,000, 1,50,000, 2,50,000 and 3,00,000 rupees respectively.\n\n( ) ( ) n n Q P t t 1 D P M 1 r , 1 r = = + + + ∑ where n is the maturity period of the bond, D is the dividend earned every year in rupees and r = 0.2 is the interest rate.\n\nP M of D, E, C, B, A are in A.P.\n\nP M of C is three times the difference between P M of B and A. The difference between P M of D and A is 1,00,000 rupees. The rate of dividend is the lowest on E whereas the dividend earned in rupees per year is the highest on C. The sum of dividends obtained per year from A and B is equal to that obtained from D."
+  },
+  "32-33": {
+   "sec": "VALR",
+   "text": "Philosophical views are typically classed as skeptical when they involve advancing some degree of doubt regarding claims that are elsewhere taken for granted. Varieties of skepticism can be distinguished in two main ways, depending upon the focus and the extent of the doubt.\n\nAs regards the former, skeptical views typically have an epistemological form, in that they are focused on the epistemic status of certain beliefs. For example, one common variety of skepticism concerns our beliefs about the past and argues that such beliefs lack positive epistemic status – that they are not justified, or are not rational, or cannot constitute knowledge (and perhaps even all three). Where skepticism does not have this epistemological focus, then it tends to be of an ontological form in that it is directed at beliefs about the existence of some supposedly problematic entity, such as the self or God. Here the target of the skepticism is not so much one’s putative knowledge of these entities (though it may be that as well), but rather the claim that they exist at all.\n\nAs regards the latter, one can differentiate between skeptical views that are either local or radical. Local varieties of skepticism will only concern beliefs about a certain specific subject matter, such as beliefs in abstract objects or the conclusions of inductive arguments. Since ontological varieties of skepticism tend to be concerned with the existence of particular sorts of entities, they are usually (though not always) of this local form. In contrast, radical forms of skepticism afflict most of our beliefs and thus pose, at least potentially, the most pressing philosophical challenge. Perhaps unsurprisingly, the locus for discussion of skepticism has tended to be radical epistemological varieties of skepticism, and this is certainly a trend that has continued into contemporary debate.",
+   "a": 32,
+   "b": 33
+  },
+  "44-46": {
+   "sec": "VALR",
+   "text": "Archetypes are primordial images and symbols found in the collective unconscious, which - in contrast to the personal unconscious - gathers together and passes on the experiences of previous generations, preserving traces of humanity’s evolutionary development over time.\n\nCarl Jung began to evolve his theory of archetypes around 1910 while working with patients at the Burghölzli Mental Hospital. Noting the presence of universal symbols from religion and mythology in the dreams and fantasies of uneducated patients, who would have had no conscious way of learning them, he concluded that these images belonged to a part of the unconscious not derived from personal experience. Jung proposed that universal images and ideas can be passed from generation to generation like biological traits, and he formulated the concept of the collective unconscious, whose contents become conscious when called forth by appropriate experiences in one’s life. In formulating his ideas about archetypes, Jung supplemented his clinical observations with a comprehensive study of myths and symbols that later included investigations into the religions and mythologies of preliterate peoples in Africa and the southwestern United States. Jungian archetypes are like prototypes or molds that each person fills in differently depending on his or her individual experience. For example, although the term “mother” has certain universal connotations that come to mind for most people, the details of this archetype will be different for everyone. For Jung, archetypes were more than a theoretical construct - his interest in them was primarily therapeutic. He claimed that his patients improved when they understood the ways in which their difficulties were related to archetypes. There is no limit to the number of possible archetypes: they are as varied as human experience itself. Many take the form of persons, such as the hero, the child, the trickster, the demon, and the earth mother. Others are expressed as forces of nature (sun, moon, wind, fire) or animals. They may also occur as situations, events (birth, rebirth, death), or places.",
+   "a": 44,
+   "b": 46
+  },
+  "52-54": {
+   "sec": "VALR",
+   "text": "EINSTEIN: Do you believe in the divine isolated from the world?\n\nTAGORE: Not isolated. The infinite personality of man comprehends the universe. There cannot be anything that cannot be subsumed by the human personality, and this proves that the truth of the universe is human truth.\n\nEINSTEIN: There are two different conceptions about the nature of the universe - the world as a unity dependent on humanity, and the world as reality independent of the human factor.\n\nTAGORE: When our universe is in harmony with man, the eternal, we know it as truth, we feel it as beauty.\n\nEINSTEIN: This is a purely human conception of the universe.\n\nTAGORE: The world is a human world - the scientific view of it is also that of the scientific man. Therefore, the world apart from us does not exist; it is a relative world, depending for its reality upon our consciousness. There is some standard of reason and enjoyment which gives it truth, the standard of the eternal man whose experiences are made possible through our experiences.\n\nEINSTEIN: This is a realization of the human entity.\n\nTAGORE: Yes, one eternal entity. We have to realize it through our emotions and activities. We realize the supreme man, who has no individual limitations, through our limitations. Science is concerned with that which is not confined to individuals; it is the impersonal human world of truths. Religion realizes these truths and links them up with our deeper needs. Our individual consciousness of truth gains universal significance. Religion applies values to truth, and we know truth as good through own harmony with it. EINSTEIN: Is Truth, then, or beauty, not independent of man?\n\nTAGORE: No, I do not say so.\n\nEINSTEIN: So what you mean to say is if there were no human beings any more, the Apollo Belvedere no longer would be beautiful? I agree with this conception of beauty, but not with regard to truth. TAGORE: Why not? Truth is realized through men.\n\nEINSTEIN: I cannot prove my conception is right, but that is my religion.\n\nTAGORE: Beauty is in the ideal of perfect harmony, which is in the universal being; truth is the perfect comprehension of the universal mind. We individuals approach it through our own mistakes and blunders, through our accumulated experience, through our illumined consciousness. How otherwise can we know truth?\n\nEINSTEIN: I cannot prove, but I believe in the Pythagorean argument, that the truth is independent of human beings. It is the problem of the logic of continuity.\n\nTAGORE: What we call truth lies in the rational harmony between the subjective and objective aspects of reality, both of which belong to the super-personal man.\n\nEINSTEIN: We do things with our mind, even in our everyday life, for which we are not responsible. The mind acknowledges realities outside of it, independent of it. For instance, nobody may be in this house, yet that table remains where it is.\n\nTAGORE: Yes, it remains outside the individual mind, but not the universal mind. The table is that which is perceptible by some kind of consciousness we possess.\n\nEINSTEIN: If nobody were in the house the table would exist all the same, but this is already illegitimate from your point of view, because we cannot explain what it means, that the table is there, independently of us. Our natural point of view in regard to the existence of truth apart from humanity cannot be explained or proved, but it is a belief which nobody can lack - not even primitive beings. We attribute to truth a superhuman objectivity. It is indispensable for us - this reality which is independent of our existence and our experience and our mind - though we cannot say what it means.",
+   "a": 52,
+   "b": 54
+  },
+  "56-57": {
+   "sec": "VALR",
+   "text": "In the social production of their existence, men inevitably enter into definite relations, which are independent of their will, namely relations appropriate to a given stage in the development of their material forces of production. The totality of these relations of production constitutes the economic structure of society, the real foundation, on which arises a legal and political superstructure, and to which correspond definite forms of consciousness. The mode of production of material life conditions the general process of social, political, and intellectual life. It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness. At a certain stage of development, the material productive forces of society come into conflict with the existing relations of production or - this merely expresses the same thing in legal terms - with the property relations within the framework of which they have operated hitherto. From forms of development, of the productive forces, these relations turn into their fetters. Then begins an era of social revolution. The changes in the economic foundation lead, sooner or later, to the transformation of the whole, immense, superstructure.\n\nIn studying such transformations, it is always necessary to distinguish between the material transformation of the economic conditions of production, which can be determined with the precision of natural science, and the legal, political, religious, artistic, or philosophic - in short, ideological forms in which men become conscious of this conflict and fight it out. Just as one does not judge an individual by what he thinks about himself, so one cannot judge such a period of transformation by its consciousness, but, on the contrary, this consciousness must be explained from the contradictions of material life, from the conflict existing between the social forces of production and the relations of production.",
+   "a": 56,
+   "b": 57
+  }
+ }
+}

@@ -86,12 +86,13 @@ Past XAT papers, under `07 XAT ▸ Papers`, one deck per year. XAT questions hav
 
 #### XAT mocks
 
-Full-length mocks in older XAT patterns, under `07 XAT ▸ Mocks`, grouped by series, with the same deck layout as the papers. Each question carries the marks printed on it (1 to 3), shown on the card, and the paper card scores a wrong answer at a quarter of its marks.
+Full-length mocks in older XAT patterns, under `07 XAT ▸ Mocks`, grouped by series, with the same deck layout as the papers. Where a mock prints marks per question (1 to 3), they are shown on the card and the paper card weights each answer by them; a wrong answer loses a quarter of its marks.
 
 | Mock | Verbal & Logical | Decision Making | QA & DI | GK | Total |
 |---|---|---|---|---|---|
 | Cope Launcher Mock 1 | 34 | 24 | 43 | – | 101 |
 | Cope Launcher Mock 2 | 32 | 25 | 28 | 30 | 115 |
+| Cope Launcher Mock 3 | 31 | 30 | 40 | – | 101 |
 
 Alongside the question cards there are set cards (a whole RC passage or DILR set on one card), formula and technique cards, a practice card for each topic area, and a card for each paper with a practice mode and a timed mock.
 
