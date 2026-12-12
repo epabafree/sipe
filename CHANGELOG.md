@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.42.0
+
+Added a second XAT mock series, `07 XAT ▸ Mocks ▸ Larp Tracker`, starting with Practice Test 1 (47 questions: 32 QA, 6 reasoning, 9 verbal), with 6 set cards.
+
+- Questions 1–40 have four options; the cards show only the options that exist.
+- QA Q19: the series and its telescoping split are typeset as maths.
+- Reasoning Q35–38: the eight dream teams are given as a table, and the set solution lists every player’s club.
+- Reasoning Q39–40: the set solution checks each option against the valid assignments.
+
 ## v0.41.0
 
 Added Cope Launcher Mock 3 (101 questions, 2013 pattern) under `07 XAT ▸ Mocks ▸ Cope Launcher`, with 18 set cards.

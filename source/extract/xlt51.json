@@ -1,0 +1,714 @@
+{
+ "q": {
+  "1": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "Ram and Shyam take the square of a certain decimal number and express it in base 5 and 6 respectively. Then Bush comes and he takes the two representations and assuming that the expressions are in base 10, adds the numbers. Which of the following cannot be the value of the unit’s digit of the sum obtained?",
+   "opts": [
+    "2",
+    "3",
+    "6",
+    "8"
+   ],
+   "ans": "C"
+  },
+  "2": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "Find the sum of all the natural numbers from 1 to 100 that are neither a multiple of 2 nor a multiple of 5.",
+   "opts": [
+    "2000",
+    "2275",
+    "2515",
+    "2845"
+   ],
+   "ans": "A"
+  },
+  "3": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "The sequence 2, 3, 5, 6, 7, 10, … consists of all natural numbers that are neither perfect squares nor perfect cubes. Find the 76th term of this sequence.",
+   "opts": [
+    "86",
+    "87",
+    "88",
+    "89"
+   ],
+   "ans": "B"
+  },
+  "4": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "The numbers from 1 to m are written one after another as follows 1234567…….m. The resulting number is divisible by 3 if m is of the form (n is a natural number):\n\nI. 3n II. 3n – 1 III. 3n – 2",
+   "opts": [
+    "I only",
+    "I or II only",
+    "I or III only",
+    "II or III only"
+   ],
+   "ans": "B"
+  },
+  "5": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "The number of values of ‘x’ less than 30 for which 50! – x! ends in 6 zeroes is:",
+   "opts": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": "C"
+  },
+  "6": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "LCM of two numbers is ab3, where a and b are prime numbers. If one of the numbers is b3, then which of the following cannot be the other number?",
+   "opts": [
+    "ab",
+    "ab2",
+    "ab3",
+    "None of these"
+   ],
+   "ans": "D"
+  },
+  "7": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "P denotes the sum of two three-digit numbers such that P is 606. How many of the 10 digits from 0 to 9 cannot appear as the last digit of the product of these two three-digit numbers?",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": "C"
+  },
+  "8": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "When a natural number “p” is multiplied by 4, it gives a perfect cube and when it is multiplied by 9, it gives a perfect square. Find the minimum possible value of the expression p2 - 16p + 1.",
+   "opts": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "ans": null
+  },
+  "9": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "The product of two numbers ‘231’ and ‘ABA’ is ‘BA4AA’ in a certain base system (where base is less than 10), where A and B are distinct digits. What is the base of that system?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "ans": "C"
+  },
+  "10": {
+   "sec": "XQA",
+   "group": null,
+   "page": 1,
+   "q": "A speaks the truth in 70% cases and B in 80% cases. What is the probability that they will contradict each other in describing a single event?",
+   "opts": [
+    "0.38",
+    "0.42",
+    "0.56",
+    "0.62"
+   ],
+   "ans": "A"
+  },
+  "11": {
+   "sec": "XQA",
+   "group": "11-12",
+   "page": 1,
+   "q": "If x ≤ 25, then for how many x’s, f(x) = h(x)?",
+   "opts": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "ans": "B"
+  },
+  "12": {
+   "sec": "XQA",
+   "group": "11-12",
+   "page": 1,
+   "q": "x is a non-negative number. You do not have to consider zero as an even number.\n\nIf f(x) = g(x), then",
+   "opts": [
+    "0 ≤ x ≤ 2",
+    "x = 2",
+    "x = 1",
+    "x must be either 1 or 0"
+   ],
+   "ans": "A"
+  },
+  "13": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "If 20X < Y, 23(X – 1) > Y, and 21X + Y = 500, X and Y are both positive integers, the value of X is",
+   "opts": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "ans": "C"
+  },
+  "14": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "If |x2 + 1| ≤ 1, then find the value of (x + 2) (x + 1) (x) (x – 1) (x – 2) .... 1000 terms",
+   "opts": [
+    "– 1",
+    "0",
+    "– 2",
+    ">0"
+   ],
+   "ans": "B"
+  },
+  "15": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Find the number of real solutions of the equation |x2-3x-18|=2x-3 .",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "ans": "B"
+  },
+  "16": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "If 2? ?\n\n?\n\n1−?? + ? ?\n\n1 ? −1? = 3 ? −1,find the value of f(– 1). [‘x’ assumes all real values except 1.]",
+   "opts": [
+    "– 2",
+    "– 1",
+    "1",
+    "2"
+   ],
+   "ans": "C"
+  },
+  "17": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Find the maximum value of the expression (a – 2) (b –1)(c – 3) {Given, a > 2, b > 1 and c > 3 and a + b + c = 16.}",
+   "opts": [
+    "1000 27",
+    "1331 27",
+    "1250 27",
+    "4096 27"
+   ],
+   "ans": "A"
+  },
+  "18": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "If y = max(2 + x2, 6 – 3x), then find the smallest value of y.",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": "B"
+  },
+  "19": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Find the sum of infinite number of terms of the series.\n\nS = 14",
+   "opts": [
+    ".",
+    ".",
+    ".",
+    "+ 18",
+    ".",
+    ".",
+    ".(7) + 22",
+    ".",
+    ".(7).(9) + 26",
+    ".(7).(9).(11) + ………….",
+    "13 27",
+    "10 21",
+    "22 45",
+    "4 9"
+   ],
+   "ans": "D"
+  },
+  "20": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Given a function f(x) = x2 + 1. Find the number of real values of x for which, f(x), f(2x) and f(4x) are in harmonic progression.",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "ans": "C"
+  },
+  "21": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Let ‘S’ denotes the sum to infinity and ‘Sn’ denotes the sum to ‘n’ terms of the series 1 + 4 5 + 16 25 +.. If S – Sn< 5 2, then the least value of ‘n’ is",
+   "opts": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": "C"
+  },
+  "22": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "A sequence of numbers is written in the following fashion: 1, 7, 1, 1, 7, 7, 1, 1, 1, 7, 7, 7, ... till ‘n’ terms. What is the value of (T5040 + T5042 + T5044 + T5046)?\n\n(Tn is the nth term of the given sequence.)",
+   "opts": [
+    "10",
+    "16",
+    "22",
+    "28"
+   ],
+   "ans": "C"
+  },
+  "23": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "Let 'f' be a function such that f(x – 1) = 2f(x) – 21 – x where x ≥ 2 and f(1) = 1/2 . Find the value of f(1) + f(2) + f(3) + .....+ ..... till infinite terms.",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "ans": "C"
+  },
+  "24": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "A sequence of numbers is written in the following fashion: 1, 7, 1, 1, 7, 7, 1, 1, 1, 7, 7, 7, ... till ‘n’ terms. The sum of first 5001 terms of the given sequence is",
+   "opts": [
+    "20478",
+    "19911",
+    "39822",
+    "40956"
+   ],
+   "ans": "B"
+  },
+  "25": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "A = {179, 180, 181,…..,360}. B is a subset of A such that sum of no two elements of B is divisible by 9. The number of elements in B cannot exceed",
+   "opts": [
+    "81",
+    "82",
+    "101",
+    "102"
+   ],
+   "ans": "B"
+  },
+  "26": {
+   "sec": "XQA",
+   "group": null,
+   "page": 2,
+   "q": "The functions f(x) and g(x) are defined as: f(x) = f(x – 1) + x and g(x) = g(x – 1) + f(x), where x is an integer greater than or equal to 1. If f(0) = 0, then the value of k, for which g(k) – g(4) = g(10) – g(8), is",
+   "opts": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "ans": "B"
+  },
+  "27": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "Nine dots are placed on a piece of paper. Find the maximum number of right angled triangles which can be formed by joining any three dots.",
+   "opts": [
+    "36",
+    "40",
+    "44",
+    "48"
+   ],
+   "ans": "C"
+  },
+  "28": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "What can be the maximum number of point of intersection of any two figures if there are four circles on a plane?",
+   "opts": [
+    "6",
+    "12",
+    "16",
+    "24"
+   ],
+   "ans": "B"
+  },
+  "29": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "If the digits 2, 3, 7 and 6 are arranged randomly so as to form a four-digit number, then how many numbers will be formed that will be divisible by 4? (Repetition of digits is not allowed.)",
+   "opts": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "ans": "B"
+  },
+  "30": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "There are 10 different fruits and 5 different vegetables. A grocer has to choose 3 fruits and 2 vegetables in all the possible ways he can do so. What is the number of selections in which a particular fruit and a particular vegetable are always there?",
+   "opts": [
+    "80",
+    "120",
+    "144",
+    "160"
+   ],
+   "ans": "C"
+  },
+  "31": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "A box contains 6 red balls, 7 green balls and 5 blue balls. Each ball is of a different size. One ball is selected and it is found to be red. What is the probability that it is the smallest red ball?",
+   "opts": [
+    "2/3",
+    "1/3",
+    "1/6",
+    "1/18"
+   ],
+   "ans": "C"
+  },
+  "32": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "The letters of the word ‘PERMIT’ are arranged in all possible ways and the words thus formed are arranged in a dictionary. What is the rank of the word ‘PEMRIT’?",
+   "opts": [
+    "297",
+    "369",
+    "375",
+    "387"
+   ],
+   "ans": "B"
+  },
+  "33": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "What is the number of integers greater than 7000 that can be formed with digits 3, 5, 7, 8 and 9 such that no digits are being repeated?",
+   "opts": [
+    "120",
+    "144",
+    "192",
+    "216"
+   ],
+   "ans": "C"
+  },
+  "34": {
+   "sec": "XQA",
+   "group": null,
+   "page": 3,
+   "q": "Four persons are asked the same question by an interviewer. If each has, independently, a probability 1/5 of answering it correctly, then what is the probability that at least one of them answers correctly?",
+   "opts": [
+    "1 – (4/5)4",
+    "1 – (1/5)4",
+    "(3/5)4",
+    "(4/5)7"
+   ],
+   "ans": "A"
+  },
+  "35": {
+   "sec": "DM",
+   "group": "35-38",
+   "page": 4,
+   "q": "In team 8 who is from Liverpool?",
+   "opts": [
+    "P4, P8",
+    "P10, P11",
+    "P11, P13",
+    "P4, P11"
+   ],
+   "ans": "A"
+  },
+  "36": {
+   "sec": "DM",
+   "group": "35-38",
+   "page": 4,
+   "q": "How many players belong to Chelsea from the given sixteen players?",
+   "opts": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "ans": "B"
+  },
+  "37": {
+   "sec": "DM",
+   "group": "35-38",
+   "page": 4,
+   "q": "What is the total fee per match (in Euros) for team 5?",
+   "opts": [
+    "3875",
+    "3825",
+    "3800",
+    "None of these"
+   ],
+   "ans": "A"
+  },
+  "38": {
+   "sec": "DM",
+   "group": "35-38",
+   "page": 4,
+   "q": "Which of the following combinations have only Liverpool players?",
+   "opts": [
+    "P13, P3",
+    "P3, P16",
+    "P16, P14",
+    "P14, P2"
+   ],
+   "ans": "B"
+  },
+  "39": {
+   "sec": "DM",
+   "group": "39-40",
+   "page": 4,
+   "q": "Farida can review any of the following except",
+   "opts": [
+    "Kahaani with Bindu",
+    "Kahaani with Esha",
+    "Paansinghtomar with Esha",
+    "Agent vinod with Esha"
+   ],
+   "ans": "B"
+  },
+  "40": {
+   "sec": "DM",
+   "group": "39-40",
+   "page": 4,
+   "q": "Which one of the following can be true?",
+   "opts": [
+    "Anil and Bindu review Kahaani",
+    "Anil and Farida review Housefull 2",
+    "Bindu and Deepak review Kahaani",
+    "Farida reviews Paansinghtomar and Anil reviews Agent vinod"
+   ],
+   "ans": "D"
+  },
+  "41": {
+   "sec": "VALR",
+   "group": "41-43",
+   "page": 5,
+   "q": "What does the author mean by “sociology has faded from view”?",
+   "opts": [
+    "That there is no reasoning in our actions.",
+    "That religious conflicts are on the rise.",
+    "That there is breakdown in the human society.",
+    "That there is unwarranted faith on the internet.",
+    "That women are subject to gender bias."
+   ],
+   "ans": "C"
+  },
+  "42": {
+   "sec": "VALR",
+   "group": "41-43",
+   "page": 5,
+   "q": "The author cites the turn towards abstract theory to imply:",
+   "opts": [
+    "a shift in core sociology.",
+    "a drift away from historical analysis.",
+    "the superficiality of modern day careers.",
+    "the change in the professional objectives.",
+    "a transformation in people’s perception."
+   ],
+   "ans": "C",
+   "override": "B"
+  },
+  "43": {
+   "sec": "VALR",
+   "group": "41-43",
+   "page": 6,
+   "q": "What does the author imply by stating that Tilly’s accounts have real elements and they contain lessons for achieving change successfully?",
+   "opts": [
+    "That Tilly is an advocate of theory based sociology.",
+    "That Tilly is one of the most fertile thinkers.",
+    "That offering explanations is considered old fashioned.",
+    "That learning by models is passé.",
+    "That sociology has attained a level passiveness."
+   ],
+   "ans": "D",
+   "override": "C"
+  },
+  "44": {
+   "sec": "VALR",
+   "group": "44-45",
+   "page": 6,
+   "q": "Quine’s influential paper “Two Dogmas of Empiricism” challenges the foundations of logical positivism by raising significant doubts about its project of constructing reliable knowledge out of the data of human experience. The traditional distinction between analytic and synthetic statements, on Quine’s view, depends more nearly on a conventional decision than on any bright line between distinct types of judgment. The content of our experiences counts for or against the entire body of beliefs we hold, and our efforts to reconcile them may require the modification or abandonment of any of those beliefs, no matter what their status. No statement (or, perhaps, none but the pure tautologies of logic) is forever secure from revision in the face of future evidence, and any statement can be retained if suitable changes are made in the rest of the system.",
+   "opts": [
+    "The ideas of Logical Positivism are open to revision based on the content of our experiences which is something different from the tautologies of logic.",
+    "Quine challenges the basis of Logical Positivism, especially its belief in traditional distinctions of statements and questions the basis by arguing that beliefs are open to revision in face of the content of our experiences.",
+    "Quine raises questions about the apparently sound traditional basis of Logical Positivism by showing that any statement, except the tautologies of logic, is open to revision.",
+    "Quine questions the traditional distinction between analytic and synthetic statements which weakens the basis of Logical Positivism.",
+    "Quine is in opposition to Logical Positivism as he shows that its basis-the data of human experience,is changing and hence any statement is open to revision."
+   ],
+   "ans": "B"
+  },
+  "45": {
+   "sec": "VALR",
+   "group": "44-45",
+   "page": 6,
+   "q": "Magical realism is not speculative and does not conduct thought experiments. Instead, it tells its stories from the perspective of people who live in our world and experience a different reality from the one we call objective. If there is a ghost in a story of magical realism, the ghost is not a fantasy element but a manifestation of the reality of people who believe in and have “real” experiences of ghosts. Magical realist fiction depicts the real world of people whose reality is different from ours. It’s not a thought experiment. It’s not speculation. Magical realism endeavors to show us the world through other eyes. When it works, as I think it does very well in, say, Leslie Marmon Silko’s novel Ceremony, some readers will inhabit this other reality so thoroughly that the “unreal” elements of the story, such a switches, will seem frighteningly real long after the book is finished. A fantasy about south western Indian witches allows you to put down the book with perhaps a little shiver but reassurance that what you just read is made up. Magical realism leaves you with the understanding that this world of witches is one that people really live in and the feeling that maybe this view is correct.",
+   "opts": [
+    "Magical realism is a view of real people who experience ghosts and witches.",
+    "Magical realism leaves the reader with the feeling that the world of ghosts and witches is real.",
+    "Magical realism is not speculative as the people who experience this reality are real.",
+    "Magical realism is not speculative but is the view of real people who experience a reality different from our normal objective reality.",
+    "Magical realism gives the readers an experience of a different objective world through the eyes of others."
+   ],
+   "ans": "D"
+  },
+  "46": {
+   "sec": "VALR",
+   "group": null,
+   "page": 7,
+   "q": "In a world of contingency one cannot prove that a particular attitude is the correct one to take. If this suggests relativism, it should be remembered that it too is just one more attitude or point of view, and one without the rich tradition and accumulated wisdom, philosophical reasoning and personal experience of, say, orthodox Christianity or Judaism. Indeed crude relativism, the universal judgment that one cannot make universal judgments, is self- contradictory. Whether Wittgenstein’s views suggest a more sophisticated form of relativism is another matter, but the spirit of relativism seems far from Wittgenstein’s conservatism and absolute intolerance of his own moral shortcomings. Compare the tolerance that motivates relativism with Wittgenstein’s assertion to Russell that he would prefer “by far” an organization dedicated to war and slavery to one dedicated to peace and freedom. It was apparently the complacency, and perhaps the self-righteousness, of Russell’s liberal cause that Wittgenstein objected to.",
+   "opts": [
+    "Wittgenstein’s attitude, like all other attitudes, is after all relative and his intolerance is due to his disgust with Rusell’s complacency and self –righteousness.",
+    "Wittgenstein reeks of absolute intolerance which puts him in a position from where he cannot be seen as a relativist.",
+    "Wittgenstein’s assertion to Russell demonstrates his intolerance which makes it clear that relativism itself is self – contradictory.",
+    "Wittgenstein does seem to be in the spirit of relativism due to his intolerance as Crude Relativism is self-contradictory.",
+    "Wittgenstein does not seem to be in the spirit of relativism due to conservatism and intolerance of his own moral shortcomings and Crude Relativism is self-contradictory"
+   ],
+   "ans": "E"
+  },
+  "47": {
+   "sec": "VALR",
+   "group": "47-50",
+   "page": 7,
+   "q": "Companies have been using the outsource model in order to lower production and service costs, consequently, taking away jobs from their own countrymen. Market analysts observe that this trend is vexing many employees and customers. Hence, they urge companies to minimize their outsourcing.\n\nBut, to receive tax exemption from the government, companies must have setup at least twenty outsourcing units. Assuming that the above argument is true, identify which of the following conclusions is supported by the argument?",
+   "opts": [
+    "Companies are unable to realize that many of their employees also form a part of their loyal customer base.",
+    "The government is eventually thinking about the benefit of the people and is justified in giving tax exemption to companies that use the outsource model.",
+    "Minimizing costs is the key to running a successful business which is what most people fail to see.",
+    "The tax exemption rules of the government work against its own people by causing companies to set outsource units.",
+    "Businesses are all about making profits, eventually, they cause vexation to someone or the other."
+   ],
+   "ans": "D"
+  },
+  "48": {
+   "sec": "VALR",
+   "group": "47-50",
+   "page": 7,
+   "q": "It was co-incidental that two separate teams of scientists discovered the remains of tyrannosauruses on two separate locations of the same island. The first team found that the tyrannosaurus, who was a female, had developed wings; however, it was not possible for it to fly and support its weight during its flight. The other team discovered that the tyrannosaurus, who was a male, had no traces of wings and its structure was no different from what was already known to the scientists. Eventually, both the discoveries made the scientists and island dwellers realize that the island contained many undiscovered treasures and answers.\n\nAssuming that the above argument is true, identify which of the following statements can be inferred from the argument?",
+   "opts": [
+    "There are certain islands where traces of dinosaurs and other ancient species can still be unearthed and studied to fill in the gaps.",
+    "The history of evolution provides ample evidence to justify the difference among the male and female species of a race.",
+    "It is possible that some female tyrannosauruses developed wings, but, whether this physical feature was only specific to females is open to further discovery.",
+    "The tyrannosaurus was the only species of dinosaurs that had wings but could not fly due to their humungous bodyweight.",
+    "Scientists are confident that they have already unearthed most of the information about this species of dinosaurs and can make accurate guesses."
+   ],
+   "ans": "C"
+  },
+  "49": {
+   "sec": "VALR",
+   "group": "47-50",
+   "page": 8,
+   "q": "While analyzing the progress of a group of dyslexic children, teachers observed that some children had shown progress but others, who had joined the training program at the same time, were still grappling with the basics. Due to this, teachers were compelled to divide the group further in order to impart different levels of training. While some children were upset because they had to lose their friends to the other group, others were disturbed by these changes as, now, they had to team up with new partners.\n\nAssuming that the above argument is true, identify which of the following statements can be concluded from the above argument?",
+   "opts": [
+    "Teachers do not realize that their actions have a greater impact on children.",
+    "Dyslexic children are unable to cope with change in comparison to adults who respond to change more positively.",
+    "Response to training depends upon how positively the child reacts to the training program and how effectively it displays in his work.",
+    "Some dyslexic children are averse to change because they also suffer from low self-esteem and lack social skills that could help make friends easily.",
+    "The rate of progress within a group of dyslexic children can wary irrespective to similarity in training."
+   ],
+   "ans": "E"
+  },
+  "50": {
+   "sec": "VALR",
+   "group": "47-50",
+   "page": 8,
+   "q": "Psychologists believe that most people judge others just like they would judge a book by its cover and in ninety percent of the cases most people are wrong. In fact, while judging someone on the basis of their looks or by first impression, most people fail to realize that the other person could be nervous or hesitant to open up. Most psychologists are of the view that adults are more afraid of being rejected or disliked by others, especially housewives who have limited social interaction and are constantly judged by their peers and in-laws.\n\nAssuming that the above argument is true, identify which of the following statements considerably strengthens the above argument?",
+   "opts": [
+    "Psychologists explain that when people meet someone for the first time, they are more courteous and careful so as to not judge the other instantly.",
+    "People believe that it is only natural to judge someone on the basis of their looks because it is, after all, extremely important to get others’ approval.",
+    "Many times people are inclined towards judging others on the basis of first impression or physical appearance because they are biased against people.",
+    "Some people undermine physical appearance and believe that good looks are highly overrated.",
+    "Psychologists are of the view that personality tests should also include questions based on physical appearance as it reflects a person’s attitude."
+   ],
+   "ans": "B"
+  }
+ },
+ "groups": {
+  "35-38": {
+   "sec": "DM",
+   "a": 35,
+   "b": 38,
+   "text": "Direction for questions 35 to 38: - Dream teams are formed by Football Premier League (FPL) by selecting five players from the sixteen players namely P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15 and P16. The players belong to exactly one the three teams namely Chelsea, Liverpool and United. Every dream team must have two players each from Chelsea and Liverpool and one player from United. Following information is provided.\n\n(1) P12 is not from United.\n\n(2) P7 is from Chelsea.\n\n(3) P2 and P9 are from Liverpool.\n\n(4) The “match fee” of each player belonging to Chelsea, Liverpool and United in Euro 800, Euro 775 and Euro 725 per match played respectively.\n\n8 such dream teams formed are mentioned on the next page.\n\nTeam 1 P3 P9 P7 P1 P12 Team 2 P12 P11 P13 P6 P9 Team 3 P6 P3 P5 P11 P7 Team 4 P2 P10 P7 P6 P1 Team 5 P1 P4 P16 P11 P10 Team 6 P6 P3 P7 P15 P12 Team 7 P2 P9 P12 P14 P15 Team 8 P4 P8 P13 P11 P10"
+  },
+  "39-40": {
+   "sec": "DM",
+   "a": 39,
+   "b": 40,
+   "text": "Direction for questions 39 to 40: - Six reviewers – Anil, Bindu, Chandan, Deepak, Esha, and Farida will review four movies Kahaani , Paansinghtomar , Agent vinod and Housefull 2 – according to the following conditions:Each reviewer reviews exactly one movie, and each movie is reviewed by at least one of the six reviewers. Chandan reviews the same movie as Anil. Farida reviews the same movie as exactly one other reviewer. Bindu reviews kahaani. Deepak reviews either Kahaani or else Housefull 2. Chandan does not review Housefull 2."
+  },
+  "41-43": {
+   "sec": "VALR",
+   "a": 41,
+   "b": 43,
+   "text": "Direction for questions 41 to 43: - Analyze the following passage and provide appropriate answers for the questions. Why are women paid less than men? Why were there riots in some northwestern English cities in 2000 but not in London? What is the significance of bloggers, or of the World Social Forum? One of the strange features of our times is that welleducated people can get by with very little idea of how to answer questions like these. Over the last few decades, we have witnessed great progress in the public’s level of scientific understanding, thanks to many brilliant expositors. In history, too, some of the most original minds are also first rate communicators. Much of economics has permeated into common sense, particularly of decision-makers around the world. But sociology has faded from view. It’s hey day a generation ago feels like another era. As a result, many people rely on very simple interpretive frameworks to make sense of what they see around them or on the evening news. So conflicts between Muslims and Christians are attributed to culture or history. Gender pay gaps are seen as the result of misogyny. The internet is ascribed with magical powers to turn the tables on multinational corporations or governments. Some of the reasons for sociology’s retreat from public awareness lie in the discipline itself, which took a turn towards abstract theory in the 1970s and away from observation, description and detailed historical analysis. Some of the reasons lie in the shape of professional careers which enabled sociologists to progress without having to do primary observation. Within sociology very good work is continuing to be done, and sense is being made of complex issues. But little of it is penetrating the public consciousness. Charles Tilly is probably the outstanding contemporary exponent of an engaged but theoretically rigorous sociology. It is a symptom of sociology’s relative detachment that he remains largely unknown outside academic circles in Britain, even though he is by some margin the most fertile thinker in the American social sciences, covering topics as diverse as the rise of the state in 18thcentury Europe to racial inequality, political violence to the conditions for democracy in central Asia. In some ways he is old fashioned—he offers explanations and shows how some things cause other things to happen. His accounts contain real people, history and drama, and have lessons for how change might be achieved more successfully. Like all the best sociologists, his work starts with close observation. A good example is pay inequality, which Tilly investigated along with many other kinds of inequality in his book Durable Inequality. Economists have found it hard to explain why gender pay gaps are so persistent, since in a properly functioning labor market, employers should have incentives to reward women as much as men for their skills. Tilly points out that close observation of how pay and jobs work in the real world soon shows that the most important determinant of pay is the jobs that people take. Pay differences between the sexes within the same jobs are now small (although a combination of men’s greater pushiness and some lingering discrimination means they have not entirely disappeared). “Since compensation varies systematically by job more than it varies by gender within jobs, the big question we have to ask is not, ‘How come individual bosses discriminate against women?’ but, ‘What is the process by which women stream into some occupations and men into others?’” he says."
+  },
+  "44-45": {
+   "sec": "VALR",
+   "a": 44,
+   "b": 45,
+   "text": "DIRECTIONS for Questions 44 and 45: Five alternative summaries are given below each paragraph. Choose the option that best captures the essence of the paragraph."
+  },
+  "47-50": {
+   "sec": "VALR",
+   "a": 47,
+   "b": 50,
+   "text": "DIRECTIONS for Questions 47 to 50: Read the arguments and answer the questions that follow."
+  },
+  "11-12": {
+   "sec": "XQA",
+   "text": "Answer the questions 11 and 12 based on the following information:\n\nf(x) = Nearest prime number to x on the number line and f(x) ≥ x g(x) = Nearest even number to x on the number line and g(x) ≥ x h(x) = Nearest odd number to x on the number line and h(x) ≤ x x is a non-negative number. You do not have to consider zero as an even number.",
+   "a": 11,
+   "b": 12
+  }
+ }
+}

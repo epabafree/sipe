@@ -28,11 +28,15 @@ def mock_qid(m): return f"SM{m % 100:02d}" if m // 100 == 2023 else f"SM{m // 10
 # q["xat"]: the paper's year for official XAT papers; series * 100 + number for XAT mocks (series 31, 32, …)
 XSER = {31: ("Cope Launcher", "CL"), 32: ("Larp Tracker", "LT")}
 def xat_mock(x): return x // 100 in XSER
-def xat_name(x): return f"{XSER[x // 100][0]} XAT Mock {x % 100}" if xat_mock(x) else f"XAT {x}"
+def xat_one(x): return f"Practice Test {x % 100 - 50}" if x % 100 > 50 else f"Mock {x % 100}"
+def xat_name(x): return f"{XSER[x // 100][0]} XAT {xat_one(x)}" if xat_mock(x) else f"XAT {x}"
 def xat_key(x): return f"X{XSER[x // 100][1]}{x % 100:02d}" if xat_mock(x) else f"XAT{x}"
-def xat_tag(x): return f"Paper::{tagify(XSER[x // 100][0])}_{x % 100:02d}" if xat_mock(x) else f"Paper::XAT_{x}"
+def xat_tag(x): return f"Paper::{tagify(XSER[x // 100][0])}_" + (f"Practice_Test_{x % 100 - 50:02d}" if x % 100 > 50 else f"{x % 100:02d}") if xat_mock(x) else f"Paper::XAT_{x}"
 def xat_src(x): return f"Source::{tagify(XSER[x // 100][0])}" if xat_mock(x) else "Source::XAT"
-def xat_deck(x): return f"{ROOT}::07 XAT::Mocks::{XSER[x // 100][0]}::Mock {x % 100:02d}" if xat_mock(x) else f"{D_XAT}::{x}"
+def xat_deck(x):
+    if not xat_mock(x): return f"{D_XAT}::{x}"
+    n = x % 100
+    return f"{ROOT}::07 XAT::Mocks::{XSER[x // 100][0]}::" + (f"Practice Test {n - 50:02d}" if n > 50 else f"Mock {n:02d}")
 def q_paper(q): return xat_name(q["xat"]) if q.get("xat") else mock_name(q["mock"]) if q.get("mock") else paper_name(q["year"], q["slot"])
 def q_ptag(q):
     if q.get("xat"): return xat_tag(q["xat"])
@@ -126,7 +130,7 @@ for base in MOCK_MODULES + ["b3_s2", "b4_s3", "b5_22s1", "b6_22s2", "b7_22s3", "
     except ModuleNotFoundError: continue
     for extra in ("_dilr", "_qa"): importlib.import_module(base + extra)
     SOURCES += P.sources()
-XAT_MODULES = [f"x{y}" for y in range(2017, 2027)] + [f"xcl{n}" for n in range(1, 10)] + [f"xlt{n}" for n in range(1, 10)]
+XAT_MODULES = [f"x{y}" for y in range(2017, 2027)] + [f"xcl{n}" for n in range(1, 10)] + [f"xlt{n}" for n in list(range(1, 10)) + list(range(51, 60))]
 XSCHEME = {}
 for base in XAT_MODULES:
     try: X = importlib.import_module(base).X

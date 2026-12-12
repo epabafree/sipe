@@ -93,6 +93,7 @@ Full-length mocks in older XAT patterns, under `07 XAT ▸ Mocks`, grouped by se
 | Cope Launcher Mock 1 | 34 | 24 | 43 | – | 101 |
 | Cope Launcher Mock 2 | 32 | 25 | 28 | 30 | 115 |
 | Cope Launcher Mock 3 | 31 | 30 | 40 | – | 101 |
+| Larp Tracker Practice Test 1 | 9 | 6 | 32 | – | 47 |
 
 Alongside the question cards there are set cards (a whole RC passage or DILR set on one card), formula and technique cards, a practice card for each topic area, and a card for each paper with a practice mode and a timed mock.
 
