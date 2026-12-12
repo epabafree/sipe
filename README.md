@@ -96,6 +96,19 @@ Full-length mocks in older XAT patterns, under `07 XAT ▸ Mocks`, grouped by se
 | Larp Tracker Mock 1 | 29 | 24 | 32 | – | 85 |
 | Larp Tracker Practice Test 1 | 9 | 6 | 32 | – | 47 |
 
+#### XAT Decision Making 2008–12
+
+The Decision Making questions from the XAT papers of 2008 to 2012, under `07 XAT ▸ Decision Making 2008–12`, one deck per year. Each year has a paper card for timed practice (about 1.5 minutes per question, +1 / −0.25).
+
+| Year | Questions | Sets |
+|---|---|---|
+| 2008 | 10 | 1 |
+| 2009 | 8 | 2 |
+| 2010 | 10 | 3 |
+| 2011 | 12 | 3 |
+| 2012 | 25 | 8 |
+| Total | 65 | 17 |
+
 Alongside the question cards there are set cards (a whole RC passage or DILR set on one card), formula and technique cards, a practice card for each topic area, and a card for each paper with a practice mode and a timed mock.
 
 ## Installing

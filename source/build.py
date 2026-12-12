@@ -26,14 +26,22 @@ def mock_name(m): return f"{MOCK_ONE} {m % 100} ({m // 100})"
 def mock_deck(m): return f"{D_PAPERS}::{MOCK_SERIES}::{m // 100}::Mock {m % 100:02d}"
 def mock_qid(m): return f"SM{m % 100:02d}" if m // 100 == 2023 else f"SM{m // 100 % 100}-{m % 100:02d}"
 # q["xat"]: the paper's year for official XAT papers; series * 100 + number for XAT mocks (series 31, 32, …)
-XSER = {31: ("Cope Launcher", "CL"), 32: ("Larp Tracker", "LT")}
+XSER = {31: ("Cope Launcher", "CL"), 32: ("Larp Tracker", "LT"), 33: ("Decision Making 2008–12", "DM")}
+def xat_dm(x): return x // 100 == 33
 def xat_mock(x): return x // 100 in XSER
 def xat_one(x): return f"Practice Test {x % 100 - 50}" if x % 100 > 50 else f"Mock {x % 100}"
-def xat_name(x): return f"{XSER[x // 100][0]} XAT {xat_one(x)}" if xat_mock(x) else f"XAT {x}"
+def xat_name(x):
+    if xat_dm(x): return f"XAT {2000 + x % 100} · Decision Making"
+    return f"{XSER[x // 100][0]} XAT {xat_one(x)}" if xat_mock(x) else f"XAT {x}"
 def xat_key(x): return f"X{XSER[x // 100][1]}{x % 100:02d}" if xat_mock(x) else f"XAT{x}"
-def xat_tag(x): return f"Paper::{tagify(XSER[x // 100][0])}_" + (f"Practice_Test_{x % 100 - 50:02d}" if x % 100 > 50 else f"{x % 100:02d}") if xat_mock(x) else f"Paper::XAT_{x}"
-def xat_src(x): return f"Source::{tagify(XSER[x // 100][0])}" if xat_mock(x) else "Source::XAT"
+def xat_tag(x):
+    if xat_dm(x): return f"Paper::XAT_DM_{2000 + x % 100}"
+    return f"Paper::{tagify(XSER[x // 100][0])}_" + (f"Practice_Test_{x % 100 - 50:02d}" if x % 100 > 50 else f"{x % 100:02d}") if xat_mock(x) else f"Paper::XAT_{x}"
+def xat_src(x):
+    if xat_dm(x): return "Source::XAT"
+    return f"Source::{tagify(XSER[x // 100][0])}" if xat_mock(x) else "Source::XAT"
 def xat_deck(x):
+    if xat_dm(x): return f"{ROOT}::07 XAT::Decision Making 2008–12::{2000 + x % 100}"
     if not xat_mock(x): return f"{D_XAT}::{x}"
     n = x % 100
     return f"{ROOT}::07 XAT::Mocks::{XSER[x // 100][0]}::" + (f"Practice Test {n - 50:02d}" if n > 50 else f"Mock {n:02d}")
@@ -130,7 +138,7 @@ for base in MOCK_MODULES + ["b3_s2", "b4_s3", "b5_22s1", "b6_22s2", "b7_22s3", "
     except ModuleNotFoundError: continue
     for extra in ("_dilr", "_qa"): importlib.import_module(base + extra)
     SOURCES += P.sources()
-XAT_MODULES = [f"x{y}" for y in range(2017, 2027)] + [f"xcl{n}" for n in range(1, 10)] + [f"xlt{n}" for n in list(range(1, 10)) + list(range(51, 60))]
+XAT_MODULES = [f"x{y}" for y in range(2017, 2027)] + [f"xcl{n}" for n in range(1, 10)] + [f"xlt{n}" for n in list(range(1, 10)) + list(range(51, 60))] + [f"xdm{y}" for y in range(2008, 2013)]
 XSCHEME = {}
 for base in XAT_MODULES:
     try: X = importlib.import_module(base).X

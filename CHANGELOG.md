@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.44.0
+
+Added `07 XAT ▸ Decision Making 2008–12`: the 65 Decision Making questions from the XAT papers of 2008 to 2012, one deck per year, with 17 set cards.
+
+- Every option gets a one-line reason it is weaker than the answer, and each set card states the principle that decides the set.
+- 2010 Q24: the airline-loss arithmetic is worked out using the 366 days of 2008.
+- 2012 Q46–49: the travel set gives door-to-door times for every flight and train in a phone-width table, and each card compares the total time of every option.
+- 2012 Q56–58: the candidate profiles are a phone-width table with the remarks listed below it.
+- Questions with numbered or Roman-numeral statements set out one statement per line.
+
 ## v0.43.0
 
 Added Larp Tracker Mock 1 (85 questions: 32 QA & DI, 24 reasoning and decision making, 29 verbal) under `07 XAT ▸ Mocks ▸ Larp Tracker`, with 16 set cards.

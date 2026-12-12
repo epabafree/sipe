@@ -1,0 +1,228 @@
+{
+ "q": {
+  "29": {
+   "sec": "DM",
+   "group": null,
+   "page": 9,
+   "q": "Indian government may hold top executives responsible if state-run power companies fail to meet performance targets and punish them with fines and transfers. The strict performance parameters are aimed at ensuring that at least the reduced target for 62,000 MW of generation capacity addition is achieved before the end of the 11th Plan, said a power ministry official. Performance of chairmen and managing directors of the power Public Sector Units (PSUs) in project implementation will be assessed as per the terms and conditions stipulated in the company’s memorandum of understanding (MoU) with the power ministry, he said, requesting anonymity. Performance parameters of executives had come under strict scrutiny due to a lack of progress in capacity addition program. While the target for the 11th five year plan has already been scaled down by the government from 78,500 MW, in the first three years of the plan yielded only 22,302 MW of fresh capacity. If you were the chairman of one of these power PSU’s, which of the following statements (all of which are assumed to be true) could best be used in order to strengthen your case against the government holding top executives responsible? i.\n\nThe labour unions, owing allegiance to ruling party at the Centre, are not allowing work to progress with their demands for wage hikes that are untenable ii.\n\nThe actions of the mid-level management are not In line with the objectives laid down by the top management iii. The delays have been due to difficulties in obtaining funds at reasonable interest rates on account of the recessionary conditions iv. We are not to blame. The government is not doing enough to ensure availability of sufficient fuel to power the existing plants, let alone the new plants. v.\n\nThe government had ignored the infrastructure availability like roads etc., and environmental clearances required for such projects and therefore set an unrealistic target to begin with, and the revised target is also unrealistic as well.",
+   "opts": [
+    "i and ii",
+    "i and iii",
+    "i, iii and iv",
+    "ii, iv and v",
+    "i, ii, iii, iv and v"
+   ],
+   "year": 2011,
+   "ans": "C",
+   "sol": "The case in question presents the view of the government that holds responsible the top executives of the PSUs for the failure in the implementation of plans. Statements (i), (iii) and (v) present arguments that tell us why it is the government that is responsible and not these executives.",
+   "marks": null
+  },
+  "30": {
+   "sec": "DM",
+   "group": "30-31",
+   "page": 10,
+   "q": "Which of the following would be the most appropriate line(s) of thought for the CEO of ABC to adopt in response to the offer by LMN? i.\n\nOnce bitten twice shy. There is simply no way I can think of resuming talks with LMN after their unethical behaviour the previous time around. I would rather spend my time on merger discussions with other companies. ii.\n\nThe deal may make less business sense this time around. However, if it goes through, I will become the CEO of the world’s largest telecom company. So let us try our luck once more. iii. I will resume talks only if they provide guarantees as to the reimbursement of our expenses incurred, in the event of the deal not materializing. iv. Let me not be biased against dealing with LMN.\n\nIf we can secure the deal at a reasonably low price, benefiting our shareholders, let us go ahead with it. v.\n\nI am not sure if we can raise the money now. In any event, they are the ones facing greater financial problems. So let’s not hurry now. We might have an opportunity to buy them out at a cheaper price later.",
+   "opts": [
+    "i and iii",
+    "ii and iv",
+    "ii and iii",
+    "i and iv",
+    "iv and v"
+   ],
+   "year": 2011,
+   "ans": "E",
+   "sol": "Since both the management and the economic situation of LMN has undergone a change, it will be pragmatic to look at this deal from a fresh perspective and let bygones be bygones. Hence, statement (iv) is a wise line of thought for the CEO of ABC. He can also consider the present market value and economic situation of LMN and decide to try and bid for this company at a later time at a cheaper price. Hence, statement (v) is also correct. This eliminates all the options except E.",
+   "marks": null
+  },
+  "31": {
+   "sec": "DM",
+   "group": "30-31",
+   "page": 10,
+   "q": "The merger of ABC and LMN has been confirmed after detailed negotiation with LMN holding the majority share of the resultant entity. LMN has financed the merger by taking debt at higher-thanmarket interest rates from its bankers, in the hope that it would be able to streamline operations and reduce costs in the resultant entity which will allow it to repay the loan. If you were an investor looking to invest in telecom companies, which of the following could be the strongest reasons for staying away from investing in resultant entity?",
+   "opts": [
+    "The new entrants in the telecom market were coming with better offers for the customers.",
+    "The market would be as competitive as ever for the resultant entity, thus providing no guarantee for success.",
+    "The combined management did present have any grand strategies to the investors.",
+    "ABC’s management was giving in to Mr. Das who was a known opportunist.",
+    "LMN was using high cost debt to purchase another company in the same industry facing similar problems, with no visible advantage for the combined entity over competitors .. ,"
+   ],
+   "year": 2011,
+   "ans": "E",
+   "sol": "Since both the companies are facing similar problems and are in the same sector, there is no visible advantage monetarily as well as from the perspective of portfolio diversification for the resultant entity. The only advantage could be consolidation of assets. Hence E is the strongest option.",
+   "marks": null
+  },
+  "32": {
+   "sec": "DM",
+   "group": "32-35",
+   "page": 11,
+   "q": "In the wake of recent happenings, what decision is expected from CTM management? From the combinations given below, choose the best sequence of action.\n\nI.\n\nStop the current investigations against the contractors to ensure industrial peace; after all allegations were based on rumours.\n\nII.\n\nContinue investigations to expose exploitation and take strong actions against trouble makers.\n\nIII. Get in direct touch with all contract labourers through all possible means, communicate the need for current investigation to stop their exploitation, and convince them regarding CTM’s situation due to competition. Also expose those contractors who are creating problems.\n\nIV. Promise strong action against the security guards who are guilty.\n\nV. Increase the wages of contract labourers.",
+   "opts": [
+    "I, V",
+    "I, II",
+    "II, V",
+    "III, IV",
+    "IlI, V"
+   ],
+   "year": 2011,
+   "ans": "D",
+   "sol": "The management needs to placate workers, expose contractors and take unbiased decisions against troublemakers. This will ensure that these workers will continue to work without causing further trouble. Statements 3 and 4 are possible course of actions.",
+   "marks": null
+  },
+  "33": {
+   "sec": "DM",
+   "group": "32-35",
+   "page": 11,
+   "q": "In the current context, which among the following represent the most suitable reaction from CMMS leadership?",
+   "opts": [
+    "Distance CMMS from the episode and explain that CMMS is not involved in the fiasco through a press conference.",
+    "Offer membership to contract labourers, which would put the contract workers at par with the regular workers in CMMS.",
+    "Do not offer membership to contract labourers, but represent their interests during negotiation in order to prevent the formation of another union in CTM.",
+    "Start another union exclusively for contract labourers of CTM.",
+    "Adopt a neutral stand in public, and pass on information related to problem creators to the CTM management."
+   ],
+   "year": 2011,
+   "ans": "C",
+   "sol": "Since CMMS is an association for permanent labourers, they do not want to give membership to contract labourers. But if they continue to alienate themselves from contract labourers then their representative power will diminish. In these circumstances option C will be the best course of action.",
+   "marks": null
+  },
+  "34": {
+   "sec": "DM",
+   "group": "32-35",
+   "page": 11,
+   "q": "Out of the options given below, which one would be the best policy decision by government at the national level?",
+   "opts": [
+    "Asking CTM management to pay same wages to both regular and contract workers.",
+    "Income tax raids in offices of contractors under investigation.",
+    "Setting up a new labour welfare office within CTM premises.",
+    "Setting up a new committee to make recommendations for changes in labour legislations with an objective to reduce exploitation of contract labourers.",
+    "Use entire government machinery to support CTM, which has an impeccable track record."
+   ],
+   "year": 2011,
+   "ans": "D",
+   "sol": "At the root of the problem lies the fact that there is no significant legislation that is effective in the current market situation where contract labourers are being employed in greater numbers. Also, it seems that contract labourers do not have any legislation safeguarding their rights. Thus, taking steps to enact relevant labour legislation is the best course for the government to take. Therefore, option (D) is the best choice under the circumstances.",
+   "marks": null
+  },
+  "35": {
+   "sec": "DM",
+   "group": "32-35",
+   "page": 11,
+   "q": "The criminals in the surrounding area often took their cue from the situation in the mill, creating law and order problems outside the mill which would make it difficult for workers to come to the mill safely. Given the circumstances, identify the stakeholder that should be the immediate priority of CTM management.",
+   "opts": [
+    "Contract labourers who were allegedly beaten by the security guards of the company.",
+    "District administration that is concerned about the spread of violence.",
+    "CMMS that prefers an immediate settlement of the issue.",
+    "Customers who are concerned about prices and regular supplies.",
+    "Contract labourers who are demanding job security and same wages as regular employees."
+   ],
+   "year": 2011,
+   "ans": "E",
+   "sol": "The immediate attention is required towards the labourers who are already disgruntled. They are also more vulnerable to influence by criminals of the area. Out of A and E, E is a better choice as it takes into account the entire labour class.",
+   "marks": null
+  },
+  "36": {
+   "sec": "DM",
+   "group": "36-39",
+   "page": 12,
+   "q": "Which offer has got the maximum chance for becoming the most popular among the air travellers of Gagan during post new-year period? Among the following options, choose the best offer-explanation combination.",
+   "opts": [
+    "Cozy _travel, because the customers will get twice the number of flights and the offer is applicable for all services provided by Cozy_travel.",
+    "Cozy _travel, because it allows any customer to transfer the free tickets to anyone if they are not interested in using it.",
+    "Ek ke sath ek offer from Easy _travel, because it offers absolutely free tickets to all customers.",
+    "Cash Back offers from Easy_travel, because all other offers are restricted either in terms of airlines to choose or the period of offer.",
+    "Cozy_travel, because it allows customers to use free tickets even after post new-year period."
+   ],
+   "year": 2011,
+   "ans": "B",
+   "sol": "The major restriction in case of free tickets offered by other websites (except Cozy_travel) is that the tickets are nontransferable. Hence the free tickets may go waste if one does not wish to travel in the assigned period. However, in the Cozy_travel offer, ‘the free tickets are not amenable (except the passengers name)’. Thus the tickets can be gifted to others which increases the chance of utilising the free tickets manifold.",
+   "marks": null
+  },
+  "37": {
+   "sec": "DM",
+   "group": "36-39",
+   "page": 12,
+   "q": "Suppose the offer from Cool_yatra became the most popular, and the other two agencies have sought help from business consultants to make their offers more attractive. Identify the best recommendation among the following.",
+   "opts": [
+    "Recommendation for the Ek Ke Sath Ek Offer of Easy_travel: Negotiate with GagaAir to come up with an offer that provides one free ticket for every main ticket booked in AirSpice.",
+    "Recommendation for the Cash Back Offer of Easy_travel: Ensure that cash back amount will be credited back to customer’s account within fifteen days.",
+    "Recommendation for the offer from Cozy_travel: Reduce the number of free tickets to one and applicable only for air ticket booking (not for other services), but allow customers to book their free tickets from Cozy _travel. com in GagaAir or comparable airlines without any date restrictions.",
+    "Recommendation for the Ek Ke Sath Ek Offer of Easy_travel: Negotiate with GagaAir to come up with an offer that provides one free ticket for every main ticket booked in GagaAir and run both offers simultaneously.",
+    "Recommendation for the offer from Cozy_travel: Do not allow customers to transfer tickets to others, but disclose that Cozy _travel will consider both GagaAir and AirSpice flights that connect all cities in Gagan for issuing free tickets."
+   ],
+   "year": 2011,
+   "ans": "C",
+   "sol": "With the recommended change, the Cozy_travel offer definitely becomes far superior than the Cool_yatra offer. Though Cozy_travel were offering two free tickets initially, the customers probably didn’t find the offer very attractive due to the restriction in booking dates. Since all other offers have date restrictions removing such restrictions in case of Cozy_travel would have the greatest impact.",
+   "marks": null
+  },
+  "38": {
+   "sec": "DM",
+   "group": "36-39",
+   "page": 13,
+   "q": "Jagan is appearing for MAAT exam on January 2, 2011, in a city which is not his home town and he is yet to book the air ticket to reach his hometown from MAAT centre. Based on his MAAT performance, he is confident about getting an interview call from the institute of his choice located in Akashpur. All institutes associated with MAAT will contact the short-listed candidates within next two weeks with venue details and date of interview.\n\nInterviews will be scheduled within fifteen days from the date of announcement of shortlist, and will be held at the respective institutes. Jagan’s hometown, MAAT centre, and Akashpur are connected by all airlines and the base fares starts at Gs. 1,000. While visiting Akashpur for the interview, Jagan will have to put up in a hotel. The minimum charge for booking a hotel in Akashpur through Cozy-travel is Gs. 2,400. Equally good hotels which are not listed in the Cozy _travel website charge Gs. 1,000. All the three travel websites assure a minimum of one free air ticket for every booking. If Jagan has no other reason to fly which one of the following offers should Jagan go for?",
+   "opts": [
+    "Ek Ke Sath Ek Offer of Easy_travel",
+    "Get the flight ticket and hotel booking from Cozy _travel. He should use confirmed free ticket for return journey and exchange extra tickets (if any) on barter basis",
+    "Get the flight ticket through Cozy_travel, and use the second ticket if available for the return journey",
+    "Get the flight ticket from Cool_yatra",
+    "Get the flight ticket and hotel booking through Cozy_travel, and use free tickets for return journey"
+   ],
+   "year": 2011,
+   "ans": "D",
+   "sol": "Easy_travel offer dates don’t match with Jagan’s travel plans. Cozy_travel offer doesn’t suit him as it requires him to book the free ticket at least 21 days in advance whereas he will get a maximum of 15 days for booking a ticket to Akashpur. Jagan should get the flight ticket from Cool_yatra as it will give him time to make use of the free ticket.",
+   "marks": null
+  },
+  "39": {
+   "sec": "DM",
+   "group": "36-39",
+   "page": 13,
+   "q": "Janaki needs to reach Khilli on January 28 to visit her uncle, and will return after fifteen days. Janaki found that the minimum fare for both the to and fro journeys is Gs. 5,000 which includes Gs. 1,200 base fare. If all airlines connect Janaki’s city to Khilli, and all three offers (except the Cash Back Offer) ensure minimum of one free air ticket, which of the following should Janaki opt for?",
+   "opts": [
+    "Ek Ke Sath Ek Offer of Easy_travel",
+    "Cash Back Offer of Easy_travel",
+    "The Cozy_travel offer",
+    "The Cool_yatra offer",
+    "Buy air tickets directly from airline websites"
+   ],
+   "year": 2011,
+   "ans": "C",
+   "sol": "Easy_travel’s Ek ke sath ek offer (Option A) is not feasible because of the date restrictions. Options C and D are effectively the same and both are better than Options B and E in terms of saving money. Option C is the best as along with bringing down the cost of journey (by using one free ticket), it will give Janaki one extra free ticket that can be gifted to somebody.",
+   "marks": null
+  },
+  "40": {
+   "sec": "DM",
+   "group": null,
+   "page": 13,
+   "q": "Wind turbine maker Leone Energy posted a net loss of Rs. 250 crore for the fourth quarter ended March 31, 2010 as against a net profit of ~ 350 crore in the same quarter a year-ago. In the financial year 2009-10, the company clocked a gross income of Rs. 6,517 crore, as against Rs. 9,778 crore in the previous year. Leone Energy clocked a loss of Rs. 1100 crore in 2009-10, as against a net profit of Rs. 320 crore in 2008-09. The sales revenues stood at Rs. 22,400 crore for the year, approximately 21 per cent less as against Rs. 28,350 crore last year. For the financial year ending March 31, 2010, Leone Energy’s sales volume (in terms of capacity of projects executed) was 4,560 MW from 2,935 MW a year ago. The CEO of Leone Energy in his message to shareholders suggested that the poor performance of the company was the result of adverse economic conditions during the year ended March 31,2010 You are a shareholder owning 5% of the shares of Leone Energy, have seen the stock price decline by more than 50% during the year 2009-10, and are quite upset with the way the management has been handling the business. You have decided to confront the management at the next shareholders’ meeting and have chosen the following 5 points to argue against the CEO’s version of the story. In light of the above paragraph, select the most appropriate order of these 5 statements that you, as a disappointed shareholder, should adopt as a stinging and robust preface in your case against the management in front of the management and other shareholders. a The management is not doing its best to maintain the profitability of the company. b The company has actually increased its sales volume during the year under consideration. c The adverse economic conditions have led to a worldwide increase in the adoption of alternative energy sources, reflecting in all-time highest profits for wind turbine makers in both developed and developing countries. d The management has been lax with its employees as the management enjoys a large set of benefits from the company that they would have to forgo if they became strict with employees. e The company is trying to increase sales by charging lower, unprofitable prices.",
+   "opts": [
+    "b, c, a",
+    "a, c, b",
+    "b, e, c",
+    "c, b, e",
+    "e, b, c"
+   ],
+   "year": 2011,
+   "ans": "D",
+   "sol": "Statement a is not relevant and can be eliminated. The preface should start by statement c which says that adverse economic conditions have resulted in all-time highest profits for wind turbine makers worldwide. This negates the argument of the CEO that company’s poor performance is a result of adverse economic conditions. It should be followed by statements b and e which state that though the company’s sales volume has increased in the year under consideration, it has happened because of charging lower, unprofitable prices.",
+   "marks": null
+  }
+ },
+ "groups": {
+  "30-31": {
+   "sec": "DM",
+   "a": 30,
+   "b": 31,
+   "text": "Answer Questions 30 and 31 on the basis of the paragraph below The CEO of ABC Telecom Ltd. (ABC) is in a quandary since he received the telephone call in the morning from his counterpart at LMN Telecom Ltd. (LMN). Both companies were engaged in a bitter experience a couple of years ago when they had attempted to merge with the intention of creating a behemoth telecom company, possibly the largest in the world. The merger had fallen through due to opportunistic behaviour on the part of Mr. Das, then CEO of LMN. During the time the merger talks were taking place, Mr. Das had also approached a few other suitors for LMN in an attempt to force ABC to pay a higher price. Further, there were reports of attempts by management of LM to scuttle the deal. Back then, ABC had also faced stiff opposition to the deal from one of its large shareholders.\n\nSince then, a lot has changed for both companies. The bleak economic conditions due to recession had led to a drastic fall in the market value of both companies, with ABC comparatively losing much more in terms of market value. Raising money has become more difficult for both companies, especially for LMN. On the brighter side for ABC, the opposing shareholder had recently sold off his stake to another investor who earlier had supported the original merger deal with LMN a couple of years ago."
+  },
+  "36-39": {
+   "sec": "DM",
+   "a": 36,
+   "b": 39,
+   "text": "Answer question nos. 36 to 39 based on the following information:\n\nIn the country of Gagan, air travellers can buy their tickets either directly from the airlines or from three websites that are licensed to offer ticketing services online. In Gagan most of the commercial transactions are done electronically, and all citizens have an account with its national bank CeeCee. As a result the three websites have become popular and each transaction through these websites carries a surcharge of Gs. 250 (Gs. refers to Guppes, currency of Gagan). Given below are four post new-year (January 2, 2011 to February 28, 2011) offers from three competing websites:\n\nCozy_travel Offer: Make a confirmed booking for any service (flight ticket, hotel or rail tickets) through Cozy_travel.com from December 5,2010 to February 8, 2011 and become eligible for two free air tickets (offer is limited to the base fare). Free tickets have to be booked through online requests from January 1, 2011 to February 28, 2011. The request for free tickets should be submitted at least twenty-one days in advance. Free tickets are non amendable (except the passenger name) and cannot be cancelled. Free tickets cannot be exchanged for cash or kind with anybody. Cozy_travel will try its best to secure the free ticket as per the request. However, ticket confirmation is subject to airline schedule and seat availability in airlines selected and finalized by Cozy_travel from specific available airlines.\n\nCool_yatra Offer: Book any air ticket of any airline on Cool_yatra.com on or after December 21, 2010 and get your next ticket free. Under this offer, only the base fare of free ticket will be refunded by Cool_Yatra.com.\n\nCustomers will have to bear rest of the charges (other fees and surcharges). The value of base fare will be refunded to passenger on/after March 1 or fifteen days after completion of travel on free ticket (whichever is later).\n\nThe free ticket can be booked only on GagaAir flights.\n\nThe free ticket must be booked within fifteen days of booking the original ticket and the travel date of free ticket must be fifteen days after the booking date of free ticket. There must be a seven day gap between the travel date of main/ original ticket and the free ticket. The travel date of free ticket should be on or before February 28, 2011. The free tickets cannot be transferred. On cancellation of the original ticket(s), you no longer remain eligible for the free ticket(s).\n\nEasy_travel Cash Back Offer: Easy travel offers 25% cash back on all air ticket bookings between December 5, 2010 and February 28, 2011 using CeeCee net banking services or its debit/credit card. The cash back amount will be credited back to customers account within twenty-one days from making the transaction.\n\nMaximum cash back during this period is Gs. 400 per person per ticket and total amount that can be claimed by a customer is Gs. 2,400.\n\nEk Ke Sath Ek Offer from Easy_travel: Book an AirSpice ticket with Easy_travel using any credit/debit card, and get another ticket absolutely free. The free tickets will be issued on AirSpice on its entire network. The offer is valid for sale from January 11,2011 to January 31, 2011.\n\nThe free ticket must be booked at least fifteen days prior to the date of travel and need to be completed within the offer period. The promotion code for the free ticket will get activated only seven days after booking the main ticket.\n\nEasy_travel will charge a handling fee of Gs. 1000/- per person for any amendments made on main ticket.\n\nCancellations of tickets purchased under this offer are not permitted. The free tickets obtained under this offer can not be exchanged for cash and cannot be re-routed."
+  },
+  "32-35": {
+   "sec": "DM",
+   "text": "Chetan Textile Mills (CTM) had initiated various employee welfare schemes for its employees since the day the mill began its operations. Due to its various welfare initiatives and socially responsible business practices, the organization had developed an impeccable reputation. Majority of the regular workers in Chetan Mills had membership of Chetan Mills Mazdoor Sangh (CMMS), a non political trade union. CMMS had the welfare of its members as its guiding principle. Both CTM and CMMS addressed various worker related issues on a proactive basis. As a result no industrial dispute had been reported from the organization in the recent past. These days majority of the employers deploy large number of contract labourers in their production processes. In an open economy survival of an organization depends on its competitiveness. In order to become competitive, an organization must be able to reduce cost and have flexibility in employment of resources. Engaging workers through contractors (contract labourer) reduces the overall labour cost by almost 50%. Indian labour legislations make reduction of regular workers almost impossible, but organizations can overcome this limitation by employing contract labourers. Contract labourers neither get the same benefits as regular employees nor do they have any job security. According to various recent surveys, government owned public sector units and other departments are the biggest employers of contract labourers in the country. Contractors, as middle-men, often exploit the contract labourers, and these government organizations have failed to stop the exploitation.\n\nOver time CTM started engaging a large number of contract labourers. At present, more than 35% of CTM’s workers (total 5,000 in number) are contract labourers. CMMS leadership was wary about the slow erosion of its support base as regular workers slowly got replaced by contract workers and feared the day when regular workers would become a minority in the mill. So far, CMMS has refused to take contract labourers as members. Recently, based on rumours, CTM management started to investigate the alleged exploitation of contract labourers by certain contractors. Some contractors felt that such investigations may expose them and reduce their profit margin. They instigated contract labourers to demand for better wages. Some of the contract labourers sought the support of various political parties in order to increase their negotiation power. Contract labourers engaged in material handling and cleaning work started provoking CTM management by adopting violent tactics.\n\nToday’s news-paper reports that police and CTM security guards fired two or three rounds in air to quell the mob. The trouble started while a security guard allegedly slapped one of the contract labourers following a heated argument. Angry labourers set fire to several vehicles parked inside the premises, and to two police jeeps.",
+   "a": 32,
+   "b": 35
+  }
+ }
+}
