@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.40.0
+
+Added a mock series under `07 XAT ▸ Mocks ▸ Cope Launcher`: Mock 1 (101 questions, 2011 pattern) and Mock 2 (115 questions, 2013 pattern, with General Knowledge), with 37 set cards.
+
+- Questions carry their printed marks, shown on each card; the paper card weights every answer by its marks and takes off a quarter of them for a wrong one.
+- Mock 1, Decision Making Q35–37: the distance tables are combined into one grid with the delivery unit as the last row.
+- Mock 1, QA Q60–62: the air-base table is a phone-width table, and the set solution converts it into whole squadrons and jets.
+- Mock 1, QA Q67–69: the women’s and men’s newspaper charts are redrawn as one grouped bar chart, and the set solution splits the overlapping categories.
+- Mock 1, QA Q75–78: the tariff table is split into four short tables (rental and local calls, STD and ISD, SMS, roaming and add-ons).
+- Mock 1, QA Q80: the touching-circles figure is drawn; Q85–88 and Q98–99: the line charts are redrawn.
+- Mock 2, Decision Making Q22–25: the airline clues are decoded into one table in the set solution.
+- Mock 2, QA Q62–64: the bar chart is redrawn and tabulated; Q73–74: the two region pie charts are redrawn.
+- Formulas are typeset as maths, and numbered or lettered statements are set out one per line.
+
 ## v0.39.0
 
 Added the QA & DI section of XAT 2018 (27 questions) and XAT 2017 (97 questions), with 16 set cards, under `07 XAT ▸ Papers`. The 2018 paper card is titled as a QA & DI section.

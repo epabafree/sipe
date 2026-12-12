@@ -62,8 +62,8 @@ DM_METHOD = p("<b>Method.</b> Read the case for who wants what and what constrai
 
 
 class Xat:
-    def __init__(self, year, extract_file=None):
-        self.year = year
+    def __init__(self, year, extract_file=None, key=None, scheme=None):
+        self.year = year; self.key = key or f"XAT{year}"; self.scheme = scheme
         X = json.load(open(os.path.join(os.path.dirname(__file__), "extract", extract_file or f"xat{year}.json"), encoding="utf-8"))
         self.Q = {int(k): dict(v, q=fix(v["q"]), opts=[fix(o) for o in v["opts"]]) for k, v in X["q"].items()}
         self.G = {k: dict(v, text=fix(v["text"])) for k, v in X["groups"].items()}
@@ -80,7 +80,7 @@ class Xat:
             directions = directions or m.group(1); context = context[m.end():]
         context = re.sub(r"^\s*Comprehension:\s*", "", context)
         if sec == "DM": concept = (concept or "") + DM_METHOD
-        self.groups[gid] = dict(sid=f"XAT{self.year}_P_{sec}_{a:03d}", title=title, directions=directions,
+        self.groups[gid] = dict(sid=f"{self.key}_P_{sec}_{a:03d}", title=title, directions=directions,
                                 context=html(context),
                                 setsol=setsol, shortcut=shortcut, concept=concept)
 
@@ -98,7 +98,7 @@ class Xat:
         self.ITEMS.append(dict(xat=self.year, section=sec, qno=qno, slot=1, year=self.year,
                                set_id=g["sid"] if g else "", set_title=g["title"] if g else "", directions=g["directions"] if g else "",
                                context=g["context"] if g else "", question=text, options=list(o), qtype=qtype, answer=a,
-                               topic=[f"{sec}::{t}" for t in topics], difficulty=diff))
+                               topic=[f"{sec}::{t}" for t in topics], difficulty=diff, **({"marks": Q["marks"]} if Q.get("marks") else {})))
         self.SOL[sec][qno] = dict(hint=p(hint) if hint and not hint.startswith("<") else hint, solution=solution,
                                   setsol=g["setsol"] if g else "", shortcut=(g["shortcut"] if g else "") or shortcut,
                                   concept=concept or (g["concept"] if g else ""), why=why(why_rows) if why_rows else "")
@@ -107,4 +107,4 @@ class Xat:
     def opts(self, qno): return self.Q[qno]["opts"]
 
     def sources(self):
-        return [([i for i in self.ITEMS if i["section"] == sec], self.SOL[sec], sec, f"XAT{self.year}") for sec in SECS]
+        return [([i for i in self.ITEMS if i["section"] == sec], self.SOL[sec], sec, self.key) for sec in SECS]

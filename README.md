@@ -84,6 +84,15 @@ Past XAT papers, under `07 XAT ▸ Papers`, one deck per year. XAT questions hav
 | XAT 2018 | – | – | 27 | – | 27 |
 | XAT 2017 | 24 | 21 | 27 | 25 | 97 |
 
+#### XAT mocks
+
+Full-length mocks in older XAT patterns, under `07 XAT ▸ Mocks`, grouped by series, with the same deck layout as the papers. Each question carries the marks printed on it (1 to 3), shown on the card, and the paper card scores a wrong answer at a quarter of its marks.
+
+| Mock | Verbal & Logical | Decision Making | QA & DI | GK | Total |
+|---|---|---|---|---|---|
+| Cope Launcher Mock 1 | 34 | 24 | 43 | – | 101 |
+| Cope Launcher Mock 2 | 32 | 25 | 28 | 30 | 115 |
+
 Alongside the question cards there are set cards (a whole RC passage or DILR set on one card), formula and technique cards, a practice card for each topic area, and a card for each paper with a practice mode and a timed mock.
 
 ## Installing
@@ -105,7 +114,7 @@ sipe
 ├── 04 Practice by Topic
 ├── 05 Formulas & Concepts
 ├── 06 Papers & Mocks                          CAT Papers (one card per paper), Simp Mocks
-└── 07 XAT                                     Papers by year, one card per paper
+└── 07 XAT                                     Papers by year, mocks by series, one card per paper
 ```
 
 Every card is tagged (`sipe::Topic::QA::Algebra::Quadratic_Equations`, `sipe::Paper::2023_S1`, `sipe::Format::TITA` and so on), which is what the Study Planner and the topic cards use.

@@ -25,10 +25,17 @@ MOCK_FULL = {"VARC": 24, "DILR": 20, "QA": 22}
 def mock_name(m): return f"{MOCK_ONE} {m % 100} ({m // 100})"
 def mock_deck(m): return f"{D_PAPERS}::{MOCK_SERIES}::{m // 100}::Mock {m % 100:02d}"
 def mock_qid(m): return f"SM{m % 100:02d}" if m // 100 == 2023 else f"SM{m // 100 % 100}-{m % 100:02d}"
-def xat_name(y): return f"XAT {y}"
+# q["xat"]: the paper's year for official XAT papers; series * 100 + number for XAT mocks (series 31, 32, …)
+XSER = {31: ("Cope Launcher", "CL"), 32: ("Larp Tracker", "LT")}
+def xat_mock(x): return x // 100 in XSER
+def xat_name(x): return f"{XSER[x // 100][0]} XAT Mock {x % 100}" if xat_mock(x) else f"XAT {x}"
+def xat_key(x): return f"X{XSER[x // 100][1]}{x % 100:02d}" if xat_mock(x) else f"XAT{x}"
+def xat_tag(x): return f"Paper::{tagify(XSER[x // 100][0])}_{x % 100:02d}" if xat_mock(x) else f"Paper::XAT_{x}"
+def xat_src(x): return f"Source::{tagify(XSER[x // 100][0])}" if xat_mock(x) else "Source::XAT"
+def xat_deck(x): return f"{ROOT}::07 XAT::Mocks::{XSER[x // 100][0]}::Mock {x % 100:02d}" if xat_mock(x) else f"{D_XAT}::{x}"
 def q_paper(q): return xat_name(q["xat"]) if q.get("xat") else mock_name(q["mock"]) if q.get("mock") else paper_name(q["year"], q["slot"])
 def q_ptag(q):
-    if q.get("xat"): return f"Paper::XAT_{q['xat']}"
+    if q.get("xat"): return xat_tag(q["xat"])
     return f"Paper::{MOCK_TAG}_{q['mock'] // 100}_{q['mock'] % 100:02d}" if q.get("mock") else f"Paper::{q['year']}_S{q['slot']}"
 SECN = {"VARC": "Verbal Ability & Reading Comprehension", "DILR": "Data Interpretation & Logical Reasoning", "QA": "Quantitative Aptitude",
         "VALR": "Verbal & Logical Ability", "DM": "Decision Making", "XQA": "Quantitative Ability & Data Interpretation", "GK": "General Knowledge"}
@@ -40,6 +47,7 @@ XAT_SCHEME = {"right": 1, "wrong": -0.25, "noNeg": ["GK"], "freeSkips": 8, "skip
               "rule": "<b>+1</b> for a correct answer, <b>−0.25</b> for a wrong one (no penalty in General Knowledge), and <b>−0.10</b> for every unanswered question beyond 8 in the first three sections",
               "mins": {"VALR": 55, "DM": 55, "XQA": 60, "GK": 10}}
 
+def tagify(x): return re.sub(r"\s+", "_", x)
 def rd(p): return open(os.path.join(HERE, "tpl", p), encoding="utf-8").read()
 COMMON, TOOLBAR = rd("common.js"), rd("toolbar.html")
 CSS = rd("style.css") + "\n" + rd("extra.css") + "\n" + rd("mock.css")
@@ -118,11 +126,13 @@ for base in MOCK_MODULES + ["b3_s2", "b4_s3", "b5_22s1", "b6_22s2", "b7_22s3", "
     except ModuleNotFoundError: continue
     for extra in ("_dilr", "_qa"): importlib.import_module(base + extra)
     SOURCES += P.sources()
-XAT_MODULES = [f"x{y}" for y in range(2017, 2027)]
+XAT_MODULES = [f"x{y}" for y in range(2017, 2027)] + [f"xcl{n}" for n in range(1, 10)] + [f"xlt{n}" for n in range(1, 10)]
+XSCHEME = {}
 for base in XAT_MODULES:
     try: X = importlib.import_module(base).X
     except ModuleNotFoundError: continue
     SOURCES += X.sources()
+    if getattr(X, "scheme", None): XSCHEME[X.year] = X.scheme
 QS = []
 for ex, sol, sec, origin in SOURCES:
     for q in ex:
@@ -132,7 +142,7 @@ for ex, sol, sec, origin in SOURCES:
         main_topic = [t.split("::", 1)[1] if t.startswith(sec + "::") else t for t in topics]
         q2 = dict(q)
         q2.setdefault("slot", 1); q2.setdefault("year", YEAR); q2.setdefault("mock", 0); q2.setdefault("xat", 0)
-        if q2["xat"]: qid = f"XAT{q2['xat']}-{sec}-{q['qno']:03d}"
+        if q2["xat"]: qid = f"{xat_key(q2['xat'])}-{sec}-{q['qno']:03d}"
         else: qid = f"{mock_qid(q2['mock'])}-{sec}-{q['qno']:02d}" if q2["mock"] else f"{q2['year']}-S{q2['slot']}-{sec}-{q['qno']:02d}"
         q2.update(qid=qid, hint=s.get("hint", ""), solution=s["solution"],
                   shortcut=s.get("shortcut", ""), concept=s.get("concept", ""), why=s.get("why", ""),
@@ -154,7 +164,7 @@ assert len({q["qid"] for q in QS}) == len(QS)
 
 def q_tags(q):
     if q["xat"]:
-        t = ["Card::Question", f"Section::{q['section']}", "Source::XAT", q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
+        t = ["Card::Question", f"Section::{q['section']}", xat_src(q["xat"]), q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
     elif q["mock"]:
         t = ["Card::Question", f"Section::{q['section']}", f"Source::{MOCK_TAG}", q_ptag(q), f"Format::{q['qtype']}", f"Difficulty::{q['difficulty']}"]
     else:
@@ -171,7 +181,7 @@ def q_fields(q):
     topic = "  ·  ".join(label(x, q["section"]) for x in q["topics"])
     return [q["qid"], q["section"], SECN[q["section"]], q_paper(q), str(q["qno"]), q["qtype"], q["set_id"], q["set_title"],
             q["directions"], q["context"].strip(), wrap(q["question"])] + o + [q["answer"], q["hint"],
-            q["solution"], q["setsol"], q["shortcut"], q["concept"], q["why"], topic, q["difficulty"] + " (estimated)"]
+            q["solution"], q["setsol"], q["shortcut"], q["concept"], q["why"], topic, q["difficulty"] + " (estimated)" + (f" · {q['marks']:g} mark{'' if q['marks'] == 1 else 's'}" if q.get("marks") else "")]
 
 # ---------------- set cards ----------------
 def sq_html(q, i):
@@ -328,8 +338,8 @@ def main():
     for q in QS:
         tags = q_tags(q)
         if q["xat"]:
-            due = 60_000_000 + (2100 - q["xat"]) * 1000 + q["qno"]
-            add(f"{D_XAT}::{q['xat']}::{SECN[q['section']]}", M_Q5, q_fields(q), tags, q["qid"], due, f"questions_XAT")
+            due = (60_000_000 + (2100 - q["xat"]) * 1000 if not xat_mock(q["xat"]) else 61_000_000 + q["xat"] * 1000) + q["qno"]
+            add(f"{xat_deck(q['xat'])}::{SECN[q['section']]}", M_Q5, q_fields(q), tags, q["qid"], due, f"questions_XAT")
             index.append({"t": tags}); continue
         if q["mock"]:
             due = 50_000_000 + (2100 - q["mock"] // 100) * 10_000 + q["mock"] % 100 * 100 + SEC_ORDER[q["section"]] * 30 + q["qno"]
@@ -342,7 +352,7 @@ def main():
     # sets
     for i, s in enumerate(SETS):
         if s["xat"]:
-            tags = ["Card::Set", f"Section::{s['section']}", "Source::XAT", q_ptag(s["first"]), f"Set::{s['sid']}"]
+            tags = ["Card::Set", f"Section::{s['section']}", xat_src(s["xat"]), q_ptag(s["first"]), f"Set::{s['sid']}"]
         elif s["mock"]:
             tags = ["Card::Set", f"Section::{s['section']}", f"Source::{MOCK_TAG}", q_ptag(s["first"]), f"Set::{s['sid']}"]
         else:
@@ -350,7 +360,7 @@ def main():
         tags += [f"Topic::{s['section']}::{x}" for x in s["topics"]]
         tags = [tagify(x) for x in tags]
         topic = "  ·  ".join(label(x, s["section"]) for x in s["topics"])
-        sdeck = (f"{D_XAT}::{s['xat']}::Whole passages and sets" if s["xat"] else
+        sdeck = (f"{xat_deck(s['xat'])}::Whole passages and sets" if s["xat"] else
                  f"{mock_deck(s['mock'])}::Whole passages and sets" if s["mock"] else f"{D_SEC[s['section']]}::{SET_DECK[s['section']]}")
         add(sdeck, M_SET, [s["sid"], s["section"], SECN[s["section"]], q_paper(s["first"]), s["title"], s["directions"], s["context"],
             s["questions"], s["answers"], s["setsol"], topic], tags, "set-" + s["sid"], 20_000_000 + i, "sets")
@@ -383,7 +393,7 @@ def main():
         return {"id": q["qid"], "section": q["section"], "qno": q["qno"], "qtype": q["qtype"], "options": q["options"], "answer": q["answer"],
                 "set_title": q["set_title"], "directions": q["directions"], "context": q["context"].strip(), "question": wrap(q["question"]),
                 "solution": q["solution"], "shortcut": q["shortcut"],
-                "topic": " › ".join(x.replace("_", " ") for x in q["topics"][0].split("::"))}
+                "topic": " › ".join(x.replace("_", " ") for x in q["topics"][0].split("::")), **({"marks": q["marks"]} if q.get("marks") else {})}
     for mn in sorted({q["mock"] for q in QS if q["mock"]}, key=lambda m: (-(m // 100), m % 100)):
         mq = [mock_q(q) for q in QS if q["mock"] == mn]
         name = mock_name(mn); nfull = sum(MOCK_FULL.values())
@@ -401,9 +411,9 @@ def main():
         secs.sort(key=lambda s: min(q["qno"] for q in xq if q["section"] == s))
         full = {s: sum(1 for q in xq if q["section"] == s) for s in secs}
         xdata = json.dumps({"title": f"{xat_name(xy)}{' · QA & DI section' if secs == ['XQA'] else ''} · {len(xq)} questions", "full": full, "questions": xq, "order": secs,
-                            "secn": {s: SECN[s] for s in secs}, "scheme": XAT_SCHEME}, ensure_ascii=False).replace("<", "\\u003c")
-        add(f"{D_XAT}::{xy}", M_MOCK, [f"XAT{xy}", xat_name(xy), xdata], ["Card::Mock", "Source::XAT", f"Paper::XAT_{xy}"],
-            f"xat-{xy}", 47_000_000 + (2100 - xy), "mock")
+                            "secn": {s: SECN[s] for s in secs}, "scheme": XSCHEME.get(xy, XAT_SCHEME)}, ensure_ascii=False).replace("<", "\\u003c")
+        add(xat_deck(xy), M_MOCK, [xat_key(xy), xat_name(xy), xdata], ["Card::Mock", xat_src(xy), xat_tag(xy)],
+            f"xat-{xy}", 47_000_000 + (2100 - xy) if not xat_mock(xy) else 48_000_000 + xy, "mock")
     for pi, (py, pn) in enumerate(sorted({(q["year"], q["slot"]) for q in PYQ}, reverse=True)):
         pq = [q for q in PYQ if (q["year"], q["slot"]) == (py, pn)]
         mq = [{"id": q["qid"], "section": q["section"], "qno": q["qno"], "qtype": q["qtype"], "options": q["options"], "answer": q["answer"],

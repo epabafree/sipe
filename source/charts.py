@@ -96,10 +96,15 @@ def line(name, cats, series, ymin, ymax, step, alt, ylabel="", w=560, h=320, sho
             b += f'<circle cx="{X(i):.1f}" cy="{Y(v):.1f}" r="3.5" fill="{PAL[k]}"/>'
             if show_values: b += _t(X(i), Y(v) - 8, fmt(v), 10, col=PAL[k])
     if len(series) > 1:
-        lx = left
+        lx, ly, extra = left, h - 22, 0
         for k, (lab, _) in enumerate(series):
-            b += f'<rect x="{lx}" y="{h - 22}" width="12" height="12" fill="{PAL[k]}"/>' + _t(lx + 16, h - 12, lab, 11, "start")
-            lx += 16 + 7 * len(lab) + 18
+            wd = 16 + 7 * len(lab) + 18
+            if lx + wd - 18 > w and lx > left:   # wrap the legend onto another row
+                lx = left; ly += 18; extra += 18
+            b += f'<rect x="{lx}" y="{ly}" width="12" height="12" fill="{PAL[k]}"/>' + _t(lx + 16, ly + 10, lab, 11, "start")
+            lx += wd
+        if extra:
+            h += extra
     if ylabel: b += _t(14, top + ph / 2, ylabel, 11, col=MUT, extra=f' transform="rotate(-90 14 {top + ph / 2})"')
     return _save(name, w, h, b, alt)
 

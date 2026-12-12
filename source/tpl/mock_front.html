@@ -201,13 +201,14 @@ SIPE.ready(function () {
     M.done = true; stop();
     var tot = 0, max = 0, rows = '', topics = {};
     M.secs.forEach(function (s) {
-      var c = 0, w = 0, sc = 0;
+      var c = 0, w = 0, sc = 0, smax = 0;
       bySec[s].forEach(function (q) {
         var r = score(q, M.ans[q.id]);
         var tp = topics[q.topic] = topics[q.topic] || { c: 0, w: 0, u: 0, sec: s };
-        if (r === null) tp.u++; else if (r) { c++; sc += SCH.right; tp.c++; } else { w++; tp.w++; if (q.qtype !== 'TITA' && !(SCH.noNeg && SCH.noNeg.indexOf(s) >= 0)) sc += SCH.wrong; }
+        var mk = q.marks || 1; smax += mk * SCH.right;
+        if (r === null) tp.u++; else if (r) { c++; sc += SCH.right * mk; tp.c++; } else { w++; tp.w++; if (q.qtype !== 'TITA' && !(SCH.noNeg && SCH.noNeg.indexOf(s) >= 0)) sc += SCH.wrong * mk; }
       });
-      tot += sc; max += bySec[s].length * SCH.right;
+      tot += sc; max += smax;
       if (SCH.freeSkips != null && SCH.skipSecs && SCH.skipSecs.indexOf(s) >= 0) M.skipped = (M.skipped || 0) + (bySec[s].length - c - w);
       sc = fmtN(sc);
       var att = c + w;
