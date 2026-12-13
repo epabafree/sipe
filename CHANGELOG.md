@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.49.0
+
+Added Cope Launcher PC 7 and PC 8 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 116 questions and 15 set cards.
+
+- DILR: the pocket-money set lists every note combination each friend could have used; the cooking contest lays out all three score grids; the plant-performance chart is redrawn as a revenue and profit table, with costs worked out first.
+- DILR: the word-game set ends with the full seating, scores and roll numbers; the gossip set counts routes as paths through the friendship pairs; the painted-cube set shows each count from the colour of a unit cube’s inward and outward faces.
+- QA: the circle-and-square and street-grid questions get redrawn figures; the log identity, recurrence and three-circle questions are written out in full where the original was an image.
+
 ## v0.48.0
 
 Added Cope Launcher PC 5 and PC 6 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 123 questions and 17 set cards.
