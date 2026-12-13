@@ -249,6 +249,33 @@ for q in PYQ:
 for r in REF:
     r["seen"].sort(key=lambda x: [int(t) if t.isdigit() else t for t in re.split(r"[-S]", x)])
 assert all(x in {q["qid"] for q in QS} for r in REF for x in r["seen"]), [x for r in REF for x in r["seen"] if x not in {q["qid"] for q in QS}]
+# XAT guides: tone glossary and past essay topics (07 XAT ▸ Guides), on the Formula & Technique note type.
+import data_xguide
+D_XGUIDE = f"{ROOT}::07 XAT::Guides"
+def _toneseen(w):
+    rx = re.compile(r"\b" + re.escape(w.lower()[:-1] if w.endswith("ive") else w.lower()), re.I)
+    out = []
+    for q in QS:
+        if q["mock"] or q["section"] not in ("VARC", "VALR"): continue
+        if not re.search(r"\b(tone|attitude)\b", re.sub("<[^>]+>", "", q["question"]), re.I): continue
+        if any(rx.search(re.sub("<[^>]+>", "", o)) for o in q["options"] or []): out.append(q["qid"])
+    return out
+_tt = data_xguide.TONE_TECH
+REF.append({"rid": "XAT-TONE-000", "kind": "Technique", "section": "VALR", "topic": "Tone::Technique", "name": _tt["name"], "prompt": _tt["prompt"],
+            "formula": _tt["formula"], "symbols": [], "when": "", "trap": _tt["trap"], "example": _tt["example"],
+            "seen": [q["qid"] for q in QS if not q["mock"] and q["section"] in ("VARC", "VALR") and re.search(r"\b(tone|attitude)\b", re.sub("<[^>]+>", "", q["question"]), re.I)],
+            "deck": f"{D_XGUIDE}::Tone Glossary"})
+for i, (w, pol, mean, sig, conf, ex) in enumerate(sorted(data_xguide.TONES), 1):
+    REF.append({"rid": f"XAT-TONE-{i:03d}", "kind": "Tone", "section": "VALR", "topic": f"Tone::{pol}", "name": w, "prompt": f"What does a <b>{w.lower()}</b> tone sound like?",
+                "formula": f"<p>{mean}</p>", "symbols": [], "when": sig, "trap": f"Don’t confuse with: {conf}", "example": ex, "seen": _toneseen(w),
+                "deck": f"{D_XGUIDE}::Tone Glossary"})
+for yr, topic, asks, pro, con, struct, pit in data_xguide.ESSAYS:
+    pc = ('<div class="tbl"><table><tr><th>For</th><th>Against</th></tr>' +
+          "".join(f'<tr><td style="text-align:left;white-space:normal">{a}</td><td style="text-align:left;white-space:normal">{b}</td></tr>'
+                  for a, b in __import__("itertools").zip_longest(pro, con, fillvalue="")) + "</table></div>")
+    REF.append({"rid": f"XAT-ESSAY-{yr}", "kind": "Essay", "section": "VALR", "topic": "Essay_Writing", "name": f"XAT {yr} essay", "prompt": f"“{topic}”",
+                "formula": f"<p><b>What it asks:</b> {asks}</p>" + pc, "symbols": [], "when": struct, "trap": pit, "example": "", "seen": [],
+                "deck": f"{D_XGUIDE}::Essay Topics"})
 TECH_TOPIC = {"VARC-RC-001": "RC", "VARC-RC-002": "RC", "VARC-RC-003": "RC", "VARC-RC-004": "RC", "VARC-RC-005": "RC", "VARC-RC-006": "RC", "VARC-RC-007": "RC", "VARC-VA-001": "VA::Missing_Sentence",
               "VARC-VA-002": "VA::Odd_One_Out", "VARC-VA-003": "VA::Para_Jumble", "VARC-VA-004": "VA::Summary"}
 def ex_math(s):
@@ -394,7 +421,7 @@ def main():
     for i, r in enumerate(REF):
         topic, f = ref_fields(r)
         area = topic.split("::")[0].replace("_", " ")
-        dname = f"{D_REF}::{SECN[r['section']]}" + (f"::{area}" if r["section"] == "QA" else "")
+        dname = r.get("deck") or f"{D_REF}::{SECN[r['section']]}" + (f"::{area}" if r["section"] == "QA" else "")
         tags = [tagify(x) for x in [f"Card::{r['kind']}", f"Section::{r['section']}", f"Topic::{r['section']}::{topic}"]]
         add(dname, M_REF, f, tags, "ref-" + r["rid"], 30_000_000 + i, "formulas_techniques")
         index.append({"t": tags})

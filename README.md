@@ -105,6 +105,13 @@ Full-length mocks in older XAT patterns, under `07 XAT ▸ Mocks`, grouped by se
 | Larp Tracker Mock 1 | 29 | 24 | 32 | – | 85 |
 | Larp Tracker Practice Test 1 | 9 | 6 | 32 | – | 47 |
 
+#### XAT guides
+
+Reference cards under `07 XAT ▸ Guides`, on the same note type as the formula cards:
+
+- **Tone Glossary**: 36 tone words that come up in tone and attitude questions, each with its meaning, the signals that give it away in a passage, the word it is most often confused with, and a sentence in that tone. A technique card for tone questions lists every tone and attitude question in the deck.
+- **Essay Topics**: 24 past XAT essay topics (1996–2018 and 2022), each with what the topic asks, points for and against, a structure, and a common pitfall.
+
 #### XAT Decision Making 2008–12
 
 The Decision Making questions from the XAT papers of 2008 to 2012, under `07 XAT ▸ Decision Making 2008–12`, one deck per year. Each year has a paper card for timed practice (about 1.5 minutes per question, +1 / −0.25).

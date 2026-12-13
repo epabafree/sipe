@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.46.0
+
+Added `07 XAT ▸ Guides` with 61 reference cards.
+
+- **Tone Glossary**: 36 tones, each with its meaning, the signals that show it in a passage, a near word it is often confused with, and an example sentence. Tones are grouped as positive, neutral or negative in their topic tag. A technique card gives a three-step approach to tone questions and lists every tone and attitude question in the deck; tone cards link the past questions that use that tone word among their options.
+- **Essay Topics**: 24 past XAT essay prompts, from 1996 to 2018 and 2022, each with what the topic asks, a for-and-against table, a suggested structure and the pitfall to avoid. The 2012 and 2022 cards keep the choice between two prompts.
+- Formula and technique cards now label their back sections to suit the card: meaning and signals for tones, topic and structure for essays.
+
 ## v0.45.0
 
 Added a second CAT mock series, `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`, starting with PC 1 and PC 2 (66 questions each: 24 VARC, 20 DILR, 22 QA), with 16 set cards.

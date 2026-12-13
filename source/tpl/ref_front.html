@@ -15,7 +15,12 @@ SIPE.ready(function () {
   var S = window.SIPE, root = document.getElementById('sp'); if (!root) return;
   S.apply(); S.toolbar(root);
   ['timer', 'calc'].forEach(function (a) { var b = root.querySelector('[data-act=' + a + ']'); if (b) b.style.display = 'none'; });
-  var kw = root.querySelector('.kw'); if (kw && root.getAttribute('data-kind') === 'Technique') kw.textContent = 'steps';
+  var kind = root.getAttribute('data-kind'), kw = root.querySelector('.kw');
+  if (kw) kw.textContent = kind === 'Technique' ? 'steps' : kind === 'Tone' ? 'meaning' : kind === 'Essay' ? 'arguments' : 'formula';
+  var H = {Tone: {'When to use it': 'Signals in a passage', 'Quick example': 'In a sentence'}, Essay: {'When to use it': 'How to structure it', 'Tone': 'Topic'}}[kind];
+  if (H) [].forEach.call(document.querySelectorAll('#ans h4'), function (h) { var t = H[h.textContent.trim()]; if (t) h.textContent = t; });
+  if (kind === 'Essay') [].forEach.call(document.querySelectorAll('#ans .formula-block > h4'), function (h) { h.textContent = 'The topic'; });
+  if (kind === 'Tone') [].forEach.call(document.querySelectorAll('#ans .formula-block > h4'), function (h) { h.textContent = 'Meaning'; });
   if (document.getElementById('ans')) { var a = root.querySelector('.ref-ask'); if (a) a.style.display = 'none'; S.stepMode(document); }
 });
 </script>
