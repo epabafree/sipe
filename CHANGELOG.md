@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.47.0
+
+Added Cope Launcher PC 3 and PC 4 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 131 questions and 16 set cards.
+
+- DILR: the metro-line set gives each station’s halt and running time in a table and works every answer from a timetable; the Olympiad, auction, wickets and programmer sets end with the finished grid, listing every case that stays open.
+- DILR: the grade-recovery and toll-gate sets show each count as stay + inflow − outflow, with a summary table per gate or grade.
+- QA: algebra, sums and logs typeset as maths, with long equations split over two lines for phone screens.
+- Roman-numeral statements in DILR questions now sit on separate lines.
+
 ## v0.46.0
 
 Added `07 XAT ▸ Guides` with 61 reference cards.
