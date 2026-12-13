@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.48.0
+
+Added Cope Launcher PC 5 and PC 6 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 123 questions and 17 set cards.
+
+- DILR: the dignitaries, projects-and-people and weightlifter sets end with the full grid; the four-project Venn set lists all fifteen regions in percent and students; the election set lists the only squares and primes that fit.
+- DILR: the donations set gives each friend’s month-by-month amounts; the scheduling set gives each project’s day window and counts each person’s distinct working days.
+- QA: recurrences, logarithms and quadratic conditions are typeset as maths; the inequality and magic-square questions are written out in full where the original was an image.
+
 ## v0.47.0
 
 Added Cope Launcher PC 3 and PC 4 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 131 questions and 16 set cards.

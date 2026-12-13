@@ -13,7 +13,7 @@ LINE = table(["Station", "Halt (min)", "Run to next (min)"], [["A", "4", "8"], [
               ["T", "3", "4"], ["U", "2", "10"], ["V", "3", "8"], ["W", "2", "6"], ["B", "4", "–"]])
 P.dilr_set(1, "Set 1 — A metro line from A to B", DIR,
  p("Eight metro stations P, Q, R, S, T, U, V and W lie in that order on a line from A to B. All metros run at the same speed in both directions. The table gives each station’s halting time and the running time to the next station towards B:") + LINE,
- "DILR::LR::Arrangements",
+ "DILR::LR::Puzzles",
  steps(("One way", p("Running time 56 min plus the eight middle halts 19 min: 75 min from leaving A to arriving at B (or the reverse).")),
        ("Round trip", p("75 + 4 (halt at B) + 75 + 4 (halt at A) = 158 min.")),
        ("Method", p("Write each metro’s timetable as arrive/depart times at every station, then read positions off it."))) +
@@ -76,7 +76,7 @@ P.dilr_set(3, "Set 3 — A grade recovery programme", DIR,
  p("250 freshmen took Calculus I. Students with grades B, C, D or F in the first mid-semester exam could join a grade recovery programme (GRP).") +
  table(["Grade", "A", "B", "C", "D", "F"], [["Before", "25", "30", "60", "80", "55"], ["In GRP", "0", "27", "x", "78", "53"], ["After", "27", "71", "44", "53", "17"]]) +
  p("Of the GRP participants, 35% improved to grade C or better; the rest either didn’t improve or didn’t reach C. No grade went down. 38 students who started with D or F and didn’t improve withdrew; nobody else withdrew. One student each from D and B jumped to grade A."),
- "DILR::DI::Tables",
+ "DILR::DI::Data_Tabulation",
  steps(("Withdrawals", p("250 − 212 (the ‘after’ total) = 38, as stated.")),
        ("Into B", p("B keeps its 29 (one went to A), so 71 − 29 = 42 students moved up into B.")),
        ("Into C", p("C after = 60 − (C → B) + (D → C) + (F → C) = 44, so C → B = 16 + (D → C) + (F → C).")),
@@ -108,7 +108,7 @@ P.dilr_set(4, "Set 4 — Passing bills in an accounts office", DIR,
  "<li>C passed 10 bills in all, 2 on Friday; B passed four fewer than A.</li><li>On Monday A kept 8 and B kept 5 bills pending.</li>"
  "<li>C kept bills pending only on Monday.</li><li>From Tuesday to Friday, A passed at least one of his previous day’s pending bills each day.</li>"
  "<li>The fresh bills A passed on Tuesday equal the bills he kept pending for Wednesday.</li></ol>",
- "DILR::DI::Tables",
+ "DILR::DI::Data_Tabulation",
  steps(("Totals", p("40 passed in all; C 10, so A + B = 30 with A − B = 4: A 17, B 13. Monday pending: C 17 − 8 − 5 = 4.")),
        ("C", p("Tuesday he clears his 4 pending (and no fresh); Wednesday 1; Thursday 0; Friday 2.")),
        ("A and B", p("Most-by-one and the A − B gap force:") +

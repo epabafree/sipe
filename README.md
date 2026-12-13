@@ -77,6 +77,8 @@ CAT-pattern mocks from a second series, under `06 Papers & Mocks ▸ Cope Launch
 | PC 2 (2023) | 24 | 20 | 22 | 66 |
 | PC 3 (2023) | 24 | 20 | 21 | 65 |
 | PC 4 (2023) | 24 | 20 | 22 | 66 |
+| PC 5 (2023) | 23 | 20 | 22 | 65 |
+| PC 6 (2023) | 20 | 16 | 22 | 58 |
 
 ### XAT
 

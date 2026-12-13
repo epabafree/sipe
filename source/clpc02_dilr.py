@@ -14,7 +14,7 @@ P.dilr_set(1, "Set 1 — Two people tagging test questions", DIR,
  p("Rohan (R) and Sidhu (S) tag the questions of five tests, 1 to 5, before upload. Rohan always tags QA and DI questions correctly, and Sidhu always tags Reasoning, English and GK questions correctly. Any other question either of them may tag as any of the five topics. Each test has 25 questions, with at least one question from each of the five topics.") +
  p("The number of questions each person tagged under each topic:") +
  table(["Test", "By", "QA", "DI", "Rea", "Eng", "GK"], TAGS),
- "DILR::DI::Tables",
+ "DILR::DI::Data_Tabulation",
  steps(("What a tag tells you", p("Rohan’s QA tags include every real QA question, so real QA ≤ Rohan’s QA count; likewise DI. Sidhu’s Reasoning, English and GK counts are upper limits for those topics. Nothing else is known.")),
        ("Bounds", p("For each test: QA ≤ R’s QA, DI ≤ R’s DI, Rea ≤ S’s Rea, Eng ≤ S’s Eng, GK ≤ S’s GK, every topic ≥ 1, and the five add up to 25. A lower bound comes from the others being at their maximum.")),
        ("Example", p("Test 1: QA + DI ≤ 10, so Rea + Eng + GK ≥ 15; with Rea ≤ 4 and Eng ≤ 5, GK ≥ 6."))) +
@@ -80,7 +80,7 @@ P.dilr_set(3, "Set 3 — Seating and marks in an exam hall", DIR,
  "<li>Diya, Ezra and Fara are deaf or dumb and sit consecutively in that order, after the visually impaired and paraplegic groups.</li>"
  "<li>Marks are distinct integers from 79 to 90. The visually impaired have consecutive even marks; the deaf or dumb have consecutive odd marks.</li>"
  "<li>Laya and Diya ranked 1st and 2nd; the candidates in seats 9 and 10 ranked last and second last.</li></ol>",
- "DILR::LR::Arrangements",
+ "DILR::LR::Puzzles",
  steps(("Blocks", p("12 people plus 3 gaps fill 15 seats; Keya is in 16, so seat 1 is empty. The deaf or dumb group is last: Diya 13, Ezra 14, Fara 15, Keya 16; seat 12 is empty.")),
        ("Seats 2–11", p("Five and three with two gaps between. Seats 9 and 10 hold the lowest two marks, 79 and 80, so they can’t both be visually impaired (even marks only): the paraplegic group is 9–11, gaps 7–8, visually impaired 2–6.")),
        ("Names", p("Laya next to two empty seats: seat 6. Then Anu 2, Binu 3, Ira 4, Jiya 5. Chand, Gina, Hira in 9–11 with Gina not by a gap and Chand left of Hira: Chand 9, Gina 10, Hira 11.")),
@@ -112,7 +112,7 @@ P.dilr_set(4, "Set 4 — Applications by city and department", DIR,
  "<li>For Delhi, Mumbai and Bangalore, a city’s three department counts are all different, and in each department the three cities’ counts are all different.</li>"
  "<li>Bangalore’s HR applicants equal Hyderabad’s IT applicants; Bangalore’s IT applicants equal Hyderabad’s applicants in one of the other two departments.</li>"
  "<li>All of Bangalore’s shortlisted candidates are from HR, and they equal Bangalore’s HR applicants. In all, 19 people applied for IT.</li></ol>",
- "DILR::DI::Tables",
+ "DILR::DI::Data_Tabulation",
  steps(("Total", p("The shares need a multiple of 20; with 8 shortlisted from Delhi, Delhi needs at least 8 applicants, so 40: Delhi 10, Mumbai 12, Bangalore 6, Hyderabad 8, others 4.")),
        ("Delhi, Mumbai, Bangalore", p("Bangalore HR = 2 shortlisted. Delhi IT ≥ 7 with distinct counts: (7, 1, 2) or (7, 2, 1). Bangalore: 1, 2, 3 in some order with HR 2. Mumbai IT ≥ 7, but 7 clashes with Delhi in the IT column, and 9 forces Mumbai’s other two to be 1 and 2, clashing in a column, so Mumbai is (8, 3, 1) with Delhi (7, 1, 2) and Bangalore (1, 2, 3).")),
        ("Hyderabad and others", p("Hyderabad IT = Bangalore HR = 2; Bangalore IT = 1 is one of Hyderabad’s others: (2, 1, 5) or (2, 5, 1). IT total 19 leaves others IT = 1, so others are (1, 1, 2) or (1, 2, 1).") +

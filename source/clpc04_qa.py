@@ -32,7 +32,7 @@ P.qa(5, T(5), Q[5]["opts"], "MCQ", "4", ["Arithmetic::Mixture_and_Alligation"], 
        ("Target", p("0.9⁵ ≈ 0.59, 0.9⁶ ≈ 0.53: six draws in all, four more."))) + final("Option 4"),
  why_rows=[("1", "Counts too few."), ("2", "Counts all six, not the extra."), ("3", "Stops at 59%.")])
 
-P.qa(6, T(6), [], "TITA", "3000", ["Number_System::Digits"], "Easy",
+P.qa(6, T(6), [], "TITA", "3000", ["Number_System::Miscellaneous"], "Easy",
  "Numbers a b b 2a with a = 1–4.",
  steps(("Averages", p("Thousands: average a = 2.5. Middle digits: average 4.5 in both places. Units: average 5.")),
        ("Average", p("2500 + 450 + 45 + 5 = 3000."))) + final("3000"))

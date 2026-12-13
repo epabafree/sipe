@@ -52,7 +52,7 @@ P.dilr_set(2, "Set 2 — Uncapped players in an auction", DIR,
  "<ol type=\"i\"><li>Each team bought one or two uncapped players; the rest were capped.</li>"
  "<li>With one uncapped player, his price equals the average of the team’s top three capped prices.</li>"
  "<li>With two uncapped players, their prices add up to the team’s highest plus lowest capped price.</li></ol>",
- "DILR::DI::Tables",
+ "DILR::DI::Data_Tabulation",
  steps(("Test each team", p("Try every single player and every pair against the two rules:") +
         table(["Team", "Possible uncapped"], [["AP", "WI; or Eng; or WI + Eng"], ["BR", "SA + Aus; SL + Eng; or WI + Eng"], ["CS", "Aus; or Eng + Aus"],
               ["DD", "SA"], ["EL", "SA + Eng; or SL + WI"], ["FF", "SL; or WI"]]))) +

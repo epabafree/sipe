@@ -52,7 +52,7 @@ P.qa(8, T(8).replace("1/3", "⅓"), Q[8]["opts"], "MCQ", "2", ["Arithmetic::Time
        ("Day", p("Starting Monday, six full days end Saturday; the job finishes on the 7th day, Sunday."))) + final("Option 2"),
  why_rows=[("1", "One day too many."), ("3", "Two days too many."), ("4", "One day short.")])
 
-P.qa(9, T(9), [], "TITA", "3", ["Number_System::Primes"], "Easy",
+P.qa(9, T(9), [], "TITA", "3", ["Number_System::Factors_and_Divisibility"], "Easy",
  "Six raises each.",
  steps(("2018", p("(x + 12) + (y + 30) = 49, so x + y = 7.")), ("Primes", p("2 + 5: difference 3."))) + final("3"))
 
@@ -117,6 +117,6 @@ P.qa(21, T(21), [r"\(7\sqrt{15}\)", r"\(48\sqrt5\)", r"\(14\sqrt{15}\)", r"\(24\
        ("Area", p(r"Height on base 8: \(\sqrt{196 - 16} = 6\sqrt5\); area \(24\sqrt5\)."))) + final("Option 4"),
  why_rows=[("1", "The 8-8-14 triangle."), ("2", "Doubled."), ("3", "Slip.")])
 
-P.qa(22, T(22), [], "TITA", "12", ["Arithmetic::Pipes_and_Cisterns"], "Medium",
+P.qa(22, T(22), [], "TITA", "12", ["Arithmetic::Time_and_Work"], "Medium",
  "P1 = n, P2 = n − 6, P3 = n − 8 hours.",
  steps(("Equation", p(r"\[\tfrac1n + \tfrac1{n-6} = \tfrac1{n-8}\]\[n^2 - 16n + 48 = 0\]")), ("Root", p("n = 12 (n = 4 gives negative times)."))) + final("12"))
