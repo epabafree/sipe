@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.52.0
+
+Added Cope Launcher PC 13 and PC 14 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 113 questions and 14 set cards.
+
+- DILR: the admissions caselet shows how the “largest possible” condition settles the counts; the amusement-park set ends with the full token table; the budget set fixes every state’s total from the allowed values and lists all 36 allocations; the saree set matches each stall to its sarees day by day.
+- DILR: the hockey league works out the top five from the win total and leaves one result open; the phone-sale set places all 21 products in price bands; the truth-teller set narrows five people to two consistent cases.
+- QA: the telescoping series, the nested logs, the four-term recurrence and the log-inequality minimum are written out in full where the original was an image.
+
 ## v0.51.0
 
 Added Cope Launcher PC 11 and PC 12 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 118 questions and 17 set cards.
