@@ -1,0 +1,1037 @@
+{
+ "passages": {
+  "V1": "The Middle Ages still suffer from the embarrassment of comparison. Before it glowed the light of the ancient Greeks – the great, early speculators of the natural world and our place in it. After the Middle Ages came the scientific revolution – Copernicus, Galileo, Newton – and the surging onrush of modernity. Even if the idea of the so-called ‘dark ages’ is waning, there remains the widespread impression that the Middle Ages is in some sense a time of stagnancy, especially in its understanding of science and the natural world. Is this an accurate view of medieval science? There is one discipline, often overlooked, that serves to illuminate the Middle Ages, as well as its place in the history of scientific thought: mechanics.\n\nThe predominant assumption about the rise of modern science is that it went hand in hand with the conception of nature as a universal mechanism. By viewing nature in this way, it could be studied, analysed and experimented upon with mathematical rigour, and its functioning could be elucidated by physicists harnessing empirical methods. While the motion of inanimate bodies became theorised on the model of projectiles, some mechanical philosophers even claimed that the complex organisation of animate bodies could be understood on the model of levers, springs, pulleys and other mechanical devices. This step – nature as a universal mechanism – is often seen as the important break from the Middle Ages.\n\nBut, in fact, mechanics was not unknown in the Middle Ages, and medieval thinkers continuously discussed mechanical problems at the crossroads of natural philosophy and mathematics. Mechanics enjoyed continuous interest and progress throughout the Middle Ages, and modern physicists and mathematicians relied to a large extent on results inherited from the Middle Ages. But mechanics as a scientific discipline did not always go under that name.\n\nTaking this into account, a close look at the Middle Ages reveals that the consideration of mechanics as a core part of physics, together with the mathematical treatment of weights, forces and resistances, all generally assumed to characterise the birth of modern science, was there long before Galileo. That means that medieval thinkers did not simply lay the foundations of the scientific revolution. It means they started it. There should be no more embarrassment of comparison for that great era of scientific thought, especially when we review the fascinating history of mechanics.\n\nThe central importance of mechanics for modern science did not come from nowhere. Recent converging studies allow to affirm that, during the Middle Ages, especially in the Arabic and in the Latin worlds, major advances ensured the transmission of a long, rich and persisting tradition of mechanics to modern philosophers and scientists. What is more, the redefinition of mechanics and its scope paved the way in many respects for the modern identification of the subject of natural philosophy with the laws studied by mechanics. For a long time, people in the Middle Ages did not really know that they were investigating mechanics to the extent that they did not possess the original word for it.",
+  "V2": "In a lab in London, new born chicks took the first steps of their life and unwittingly became part of solving one of the brain’s bigger mysteries. In a simple test, researchers placed the downy animals, hatched after less than a day in complete darkness, one at a time into a special box. Two screens on opposite sides of the box played videos of moving orange balls, one moving upward, the other downward. By design, the videos were the first things these chicks saw in their lives—and, thanks to their sideways-facing eyes, they saw both at once. Computer software tracked the chick’s movements, and the results were clear. Over the course of 20 minutes, most of the chicks hesitantly toddled over to the end of the box with the upward-moving ball, confirming what scientists suspected: Even without any previous visual experiences, chicks are attracted to objects moving against gravity. The discovery is the latest development in the scientific investigation of how the minds of animals and humans prepare them for life. The preference for upward-moving objects represents the first time a stimulus this simple has been shown to trigger attention in chicks before they have any life experience.\n\nBiologists call the mechanisms that assist animals in their earliest moments “evolutionary predispositions” or “priors.” These impulses are built into the brain from birth and guide an animal’s decisions before it has any lived experiences. Elisa Raffaella Ferrè, a cognitive neuroscientist at the University of Birkbeck and co-author of the new study, arrived at the chick experiment from her research on how the human brain adapts to gravity. Studying how predispositions work in humans is difficult, says Ferrè, as babies take time to develop complex skills. By the time human infants are able to easily move and respond to stimuli, they have already spent significant time learning. Chicks, however, can perform relatively complex actions very soon after birth. That makes them prime candidates for exploring how predispositions function.\n\nIn the experiment the chick has no experience whatsoever—never seen any object, anything moving around, zero. When the chicks observed the balls, they not only investigated the ball that appeared to work against the pull of gravity, but also approached it first and faster, in addition to spending more time exploring it. The behavior not only shows an innate predisposition for objects that move against gravity, but it also shows that the chicks have some understanding—whether conscious or unconscious—of how gravity works. Why this preference for objects that move against gravity exists at all remains unclear. The researchers of this study speculate that it could be because the ability to self-propel against the force of gravity is more likely to be associated with living animals. Going against gravity in a consistent way is associated with animate objects in the ecological world because usually you see that water flows down or a rock falls down. Inanimate objects, on the other hand, are unlikely to move consistently against gravity.",
+  "V3": "Just as the currency of money, generally considered, is but a reflex of the circulation of commodities, or of the antithetical metamorphoses they undergo, so, too, the velocity of that currency reflects the rapidity with which commodities change their forms, the continued interlacing of one series of metamorphoses with another, the hurried social interchange of matter, the rapid disappearance of commodities from the sphere of circulation, and the equally rapid substitution of fresh ones in their places. Hence, in the velocity of the currency we have the fluent unity of the antithetical and complementary phases, the unity of the conversion of the useful aspect of commodities into their value-aspect, and their re-conversion from the latter aspect to the former, or the unity of the two processes of sale and purchase.\n\nOn the other hand, the retardation of the currency reflects the separation of these two processes into isolated antithetical phases, reflects the stagnation in the change of form, and therefore, in the social interchange of matter. The circulation itself, of course, gives no clue to the origin of this stagnation; it merely puts in evidence the phenomenon itself. The general public, who, simultaneously with the retardation of the currency, see money appear and disappear less frequently at the periphery of circulation, naturally attribute this retardation to a quantitative deficiency in the circulating medium.\n\nWhile prices remain constant, the quantity of the circulating medium may increase owing to the number of circulating commodities increasing, or to the velocity of currency decreasing, or to a combination of the two. On the other hand the quantity of the circulating medium may decrease with a decreasing number of commodities, or with an increasing rapidity of their circulation.\n\nWith a general fall in the prices of commodities, the quantity of the circulating medium will remain constant, provided the number of commodities increase proportionally to their fall in price, or provided the velocity of currency decrease in the same proportion. The quantity of the circulating medium will increase, provided the number of commodities increase quicker, or the rapidity of circulation decrease quicker, than the prices fall.\n\nThe variations of the different factors may mutually compensate each other, so that notwithstanding their continued instability, the sum of the prices to be realised and the quantity of money in circulation remain constant; consequently, we find, especially if we take long periods into consideration, that the deviations from the average level, of the quantity of money current in any country, are much smaller than we should at first sight expect, apart of course from excessive perturbations periodically arising from industrial and commercial crises, or less frequently, from fluctuations in the value of money.\n\nThe law, that the quantity of the circulating medium is determined by the sum of the prices of the commodities circulating, given the sum of the values of commodities, and the average rapidity of their metamorphoses, the\n\nquantity of precious metal current as money depends on the value of that precious metal.",
+  "V4": "The everyday experience of irritation conceals a paradox. When one is suitably attuned, virtually anything is liable to provoke it: a telephone left to ring or a phone call taken, people who walk too slowly or drive too quickly. Running late is irritating but so is arriving early. Impudence is irritating but obsequiousness even more so. Yet, however various its incitements, irritation is also an empty and tautological feeling. The irate know their claims against the world to be baseless or at least wildly exaggerated, and this, too, annoys them. Seemingly about every little thing and also nothing at all, irritation is a feeling in search of causes: it goes out into the world, and finds them.\n\nOn a recent train journey, my irritation flared by degrees. There were no tables or plugs, so I couldn’t work. The chair was uncomfortable, my back sore, and the loudspeaker kept sounding directly overhead. I sighed and shifted in my seat, feeling my partner grow irritated by me, and this seemed to relieve me of the feeling. Moving closer, I tried to comfort her; at which point she got up to fetch her water bottle, took a few performative sips, and settled into the chair opposite. I found the dishonesty of this gesture grating and, as the train crawled towards our destination, irritation passed between us like a ball, both of us insisting that nothing at all was the matter.\n\nSomething about this ordinary, negligible feeling seems to make it inaccessible to critical reflection. Perhaps because, when irritable, we tend to be at our least reflective – preoccupied with those diminutive miseries whose oversize effect we know would not stand up to criticism. It is as though irritation always suspects itself to be ridiculous, and must avoid looking at itself too closely lest it be annoyed by its own speciousness.\n\nFor Aristotle, irritation was closely related to anger. You might say that irritation is anger’s meaner little sibling – what, in Ugly Feelings (2007), the scholar Sianne Ngai calls ‘inadequate’ anger. One loses oneself in a rage – that is one of anger’s seductions: it offers a holiday from the self, that licenses acts ordinarily proscribed. To be irritated is to hover at anger’s threshold, while knowing its repertoire of decisive actions are inappropriate responses to the present situation. Communicated by huffs and sighs but rarely through more drastic measures, irritation is a feeling that’s expressed only through being inadequately expressed. One is not moved to commit appalling acts due to irritation. Nor is one permitted to do so: there are no ‘crimes of irritation’, no clemency for the irate.\n\nOnce we have entered a state of irritation, we are often afflicted by one thing after another – as if via all the accumulating annoyances we might cross the threshold that will stir us, finally, into action. But for the most part we continue to endure it. It is true that when we are irritable, we do not make it easy for those around us."
+ },
+ "q": {
+  "VARC": {
+   "1": {
+    "q": "The author claims that, \" medieval thinkers started the scientific revolution \". Which one of the following statements best substantiates the reason for the same?",
+    "opts": [
+     "They laid the foundation to new laws and principles of Mechanics that were unknown to previous generations.",
+     "They used mathematical techniques and viewed mechanics as an essential part of physics.",
+     "They studied physical principles with a mathematical emphasis as they believed that mechanics was the core of physics.",
+     "They contributed to a new scientific thought process in Mechanics with the mathematical treatment"
+    ],
+    "ans": "2",
+    "pkey": "V1",
+    "raw": "The author claims that, \" medieval thinkers started the scientific revolution \". Which one of the following statements best substantiates the reason for the same?",
+    "dir": "",
+    "img": []
+   },
+   "2": {
+    "q": "The author is likely to agree with all of the following statements, EXCEPT?",
+    "opts": [
+     "Greek culture played a significant role in the advancement of natural science and philosophy.",
+     "Scientific revolution was a period of significant innovation in the understanding of nature.",
+     "Mechanics that originated in the Middle Ages is central to modern science can reveal the scientific achievements of it.",
+     "Natural world in the passage refers to both the physical and the biological aspects of nature."
+    ],
+    "ans": "3",
+    "pkey": "V1",
+    "raw": "The author is likely to agree with all of the following statements, EXCEPT?",
+    "dir": "",
+    "img": []
+   },
+   "3": {
+    "q": "Which of the following can be implied when the author says that the central importance of mechanics for modern science did not come from nowhere?",
+    "opts": [
+     "Middle Ages saw significant advancements in Mechanics that helped to establish its significance.",
+     "Modern science owes a debt to the medieval tradition of Mechanics.",
+     "The redefinition of mechanics by modern scientists is the reason for its current importance.",
+     "Modern science has rejected the medieval tradition of Mechanics."
+    ],
+    "ans": "2",
+    "pkey": "V1",
+    "raw": "Which of the following can be implied when the author says that the central importance of mechanics for modern science did not come from nowhere?",
+    "dir": "",
+    "img": []
+   },
+   "4": {
+    "q": "The author raises questions about the perception of the medieval science to?",
+    "opts": [
+     "To elaborate the underappreciated field of Mechanics and how it sheds light on the Middle Ages, along with its role in the development of scientific thought.",
+     "To show how outdated the idea of the dark ages is and how dynamic the Middle Ages' understanding of science and the natural world was",
+     "To explore the importance of mechanics in mediaeval scientific thought and to refute the idea that the Middle Ages were a period of scientific stagnancy.",
+     "To dispel its embarrassing analogy and show that the Middle Ages are seen as being as essential to the Greek period and the scientific revolution"
+    ],
+    "ans": "3",
+    "pkey": "V1",
+    "raw": "The author raises questions about the perception of the medieval science to?",
+    "dir": "",
+    "img": []
+   },
+   "5": {
+    "q": "According to the passage, which of the following is the fundamental conclusion of the chick experiment?",
+    "opts": [
+     "The concept of gravity is one that chicks consciously comprehend.",
+     "Compared to static objects, chicks show an intrinsic preference for moving objects.",
+     "Chicks have a greater propensity to prefer upward moving objects",
+     "Upward-moving objects trigger attention in chicks before they have any life experience"
+    ],
+    "ans": "4",
+    "pkey": "V2",
+    "raw": "According to the passage, which of the following is the fundamental conclusion of the chick experiment?",
+    "dir": "",
+    "img": []
+   },
+   "6": {
+    "q": "All of the following can be implied in the context of the passage, EXCEPT?",
+    "opts": [
+     "The chicks have some understanding of how gravity works.",
+     "It's possible that the chicks associate objects that defy gravity with living things.",
+     "Based on their mobility, the chicks cannot distinguish between living/non-living things.",
+     "The chicks are curious and exploratory when they encounter novel objects."
+    ],
+    "ans": "3",
+    "pkey": "V2",
+    "raw": "All of the following can be implied in the context of the passage, EXCEPT?",
+    "dir": "",
+    "img": []
+   },
+   "7": {
+    "q": "According to the author, which of the following best describes the reason how chicks perform relatively complex actions without any lived experience?",
+    "opts": [
+     "Due to their ability to respond to the environmental stimuli",
+     "Due to their cognitive abilities that trigger their responses.",
+     "Their choices are influenced by evolutionary biases.",
+     "They build sophisticated abilities depending on their innate propensities."
+    ],
+    "ans": "3",
+    "pkey": "V2",
+    "raw": "According to the author, which of the following best describes the reason how chicks perform relatively complex actions without any lived experience?",
+    "dir": "",
+    "img": []
+   },
+   "8": {
+    "q": "Which of the following strengthens the author's arguments?",
+    "opts": [
+     "The chicks in the experiment were hatched in complete darkness before being exposed to the videos of moving orange balls.",
+     "Human infants take time to develop complex skills, making it challenging to study their predispositions effectively.",
+     "The chicks in the experiment displayed a preference for objects moving against gravity despite having no prior visual experiences.",
+     "The researchers speculate that the preference for objects moving against gravity is linked to the association of such movement with humans."
+    ],
+    "ans": "3",
+    "pkey": "V2",
+    "raw": "Which of the following strengthens the author's arguments?",
+    "dir": "",
+    "img": []
+   },
+   "9": {
+    "q": "In the context of the passage, all of the following is reflected by the velocity of the currency, EXCEPT?",
+    "opts": [
+     "The exchange of material use-values among producers and consumers.",
+     "The frequency of economic transactions in a given period.",
+     "The continuous exchange of matter among individuals in the society.",
+     "The Value transformations in the buying and selling processes."
+    ],
+    "ans": "4",
+    "pkey": "V3",
+    "raw": "In the context of the passage, all of the following is reflected by the velocity of the currency, EXCEPT?",
+    "dir": "",
+    "img": []
+   },
+   "10": {
+    "q": "Which of the following is an incorrect inference about the Currency Retardation?",
+    "opts": [
+     "It reduces the market's visibility and availability of money",
+     "The flow of money itself cannot account for it.",
+     "It results from the separation of the purchasing and selling operations.",
+     "It is caused by a shortage of money in the economy"
+    ],
+    "ans": "4",
+    "pkey": "V3",
+    "raw": "Which of the following is an incorrect inference about the Currency Retardation?",
+    "dir": "",
+    "img": []
+   },
+   "11": {
+    "q": "Which if the following do not contradict the scenario when the prices remain constant?",
+    "opts": [
+     "If the quantity of the circulating medium increases due to an increase in money supply by the central bank, then the price level may not increase proportionally.",
+     "If the velocity of currency increases due to an increase in financial innovation, then the quantity of the circulating medium may not decrease proportionally.",
+     "If both the number of circulating commodities and the velocity of currency decrease due to an economic recession, then the quantity of the circulating medium may not decrease proportionally.",
+     "If both the number of circulating commodities and the velocity of currency increase due to an economic boom, then the quantity of the circulating medium will increase even more"
+    ],
+    "ans": "2",
+    "pkey": "V3",
+    "raw": "Which if the following do not contradict the scenario when the prices remain constant?",
+    "dir": "",
+    "img": []
+   },
+   "12": {
+    "q": "The author is likely to agree with all of the following statements, EXCEPT?",
+    "opts": [
+     "The quantity of money in circulation could be independent of the demand for money.",
+     "The quantity theory of money does not hold in the short run.",
+     "The quantity of money in circulation is relatively stable in the long run.",
+     "There may be periods of excessive perturbations in the quantity of money in circulation"
+    ],
+    "ans": "1",
+    "pkey": "V3",
+    "raw": "The author is likely to agree with all of the following statements, EXCEPT?",
+    "dir": "",
+    "img": []
+   },
+   "13": {
+    "q": "It can be inferred from the passage that the author is not likely to support the following about anger and irritation EXCEPT:",
+    "opts": [
+     "Anger is a sensation that provides a break from oneself and permits actions that are typically forbidden.",
+     "Anger is not a feeling that is closely related to irritation, while irritation is a feeling that is inadequately expressed.",
+     "Irritation is a feeling that expresses one's dissatisfaction with the present situation.",
+     "Irritation is an emotion that one may act upon, however anger is a mood that causes one to do terrible deeds."
+    ],
+    "ans": "1",
+    "pkey": "V4",
+    "raw": "It can be inferred from the passage that the author is not likely to support the following about anger and irritation EXCEPT:",
+    "dir": "",
+    "img": []
+   },
+   "14": {
+    "q": "In the context of the passage, the following can be inferred to be incorrect, EXCEPT?",
+    "opts": [
+     "Irritation can have positive effects on personal relationships",
+     "Irritation can be a difficult feeling to control, but not impossible to overcome.",
+     "The author notes that virtually anything can provoke irritation",
+     "The author suggests that irritation is often a baseless feeling."
+    ],
+    "ans": "2",
+    "pkey": "V4",
+    "raw": "In the context of the passage, the following can be inferred to be incorrect, EXCEPT?",
+    "dir": "",
+    "img": []
+   },
+   "15": {
+    "q": "In the passage, the author provides his/her personal experience to explain which of the following aspects about Irritation:",
+    "opts": [
+     "Irritation sometimes can be accompanied by a sense of calm",
+     "Irritation is a feeling that is inaccessible to social reflection",
+     "A sensation of irritation is one that looks for causes.",
+     "Irritation can sometimes lead to a positive effect on personal relationships"
+    ],
+    "ans": "3",
+    "pkey": "V4",
+    "raw": "In the passage, the author provides his/her personal experience to explain which of the following aspects about Irritation:",
+    "dir": "",
+    "img": []
+   },
+   "16": {
+    "q": "The author claims that, \"irritation conceals a paradox\". Which one of the following statements best expresses the paradox of irritation by the author?",
+    "opts": [
+     "It is caused by both trivial and serious matters",
+     "It is a feeling that looks for reasons to exist",
+     "It is concealed by everyday experiences",
+     "It is provoked by both actions and inactions"
+    ],
+    "ans": "2",
+    "pkey": "V4",
+    "raw": "The author claims that, \"irritation conceals a paradox\". Which one of the following statements best expresses the paradox of irritation by the author?",
+    "dir": "",
+    "img": []
+   },
+   "17": {
+    "q": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n\n1. I felt aimless, riding a bike up and down our street, or hitting a tennis ball against our neighbours’ wall until they got annoyed\n\n2. In the single-parent household where I grew up, there were few options for escape abroad and the six-week school summer holidays were tricky.\n\n3. The months from June to September have always given me anxiety.\n\n4. My mum, quite reasonably, wanted me and my sister out of the house, in the sun.",
+    "opts": [],
+    "ans": "3241",
+    "pkey": null,
+    "raw": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer. 1. I felt aimless, riding a bike up and down our street, or hitting a tennis ball against our neighbours’ wall until they got annoyed 2. In the single-parent household where I grew up, there were few options for escape abroad and the six-week school summer holidays were tricky. 3. The months from June to September have always given me anxiety. 4. My mum, quite reasonably, wanted me and my sister out of the house, in the sun.",
+    "dir": "",
+    "img": []
+   },
+   "18": {
+    "q": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n\n1. Sandel pushes for a redistribution of status based on civic and moral worth rather than just financial success, which simply changes the definition of merit to one he’s more comfortable with.\n\n2. And both authors struggle to offer pragmatic suggestions on how to reduce the fixation on merit.\n\n3. Harden, writing for a US audience, merely proposes the kind of welfare state common in Europe, which, while obviously preferable, still leaves huge inequalities.\n\n4. While people may be able to accept the logic of Sandel and Harden in theory, it would be very hard to organise society if, in practice, people weren’t incentivised by the prospect of reward for what feel like their efforts.",
+    "opts": [],
+    "ans": "4231",
+    "pkey": null,
+    "raw": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer. 1. Sandel pushes for a redistribution of status based on civic and moral worth rather than just financial success, which simply changes the definition of merit to one he’s more comfortable with. 2. And both authors struggle to offer pragmatic suggestions on how to reduce the fixation on merit. 3. Harden, writing for a US audience, merely proposes the kind of welfare state common in Europe, which, while obviously preferable, still leaves huge inequalities. 4. While people may be able to accept the logic of Sandel and Harden in theory, it would be very hard to organise society if, in practice, people weren’t incentivised by the prospect of reward for what feel like their efforts.",
+    "dir": "",
+    "img": []
+   },
+   "19": {
+    "q": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\n\nIn the early 19th century, the idea that organic matter could arise from inorganic substances was dismissed by Berzelius. However, the rapidly advancing field of organic chemistry changed this perspective. The compound urea was synthesized from inorganic ammonium cyanate by Friedich Wöhler, opening the door for subsequent synthesis of complex molecules. Alexander M. Butlerov also demonstrated synthesis of sugars from formaldehyde under strong alkaline conditions. In 1877, Mendeleyeev synthesized hydrocarbons from metallic carbides and water. While researchers were not initially interested in prebiotic chemistry, their efforts laid the groundwork for understanding the abiotic synthesis of organic compounds. These syntheses were performed in an attempt to understand biochemical processes in green plants, rather than being considered simulations of Darwin's warm little pond. These experiments marked the beginning of prebiotic chemistry as a means to better understand the emergence of life.\n",
+    "opts": [
+     "The early 19th century saw the emergence of prebiotic chemistry as a field of study, motivated by the synthesis of organic compounds from inorganic substances by various researchers.",
+     "The synthesis of organic compounds from inorganic substances by various researchers in the early 19th century challenged the prevailing view of Berzelius and paved the way for prebiotic chemistry as a field of study.",
+     "The early 19th century witnessed the synthesis of organic compounds from inorganic substances by various researchers, who were mainly interested in understanding biochemical processes in green plants rather than prebiotic chemistry.",
+     "The synthesis of organic compounds from inorganic substances by various researchers in the early 19th century was inspired by Darwin's warm little pond hypothesis and led to the development of prebiotic chemistry as a field of study."
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position. In the early 19th century, the idea that organic matter could arise from inorganic substances was dismissed by Berzelius. However, the rapidly advancing field of organic chemistry changed this perspective. The compound urea was synthesized from inorganic ammonium cyanate by Friedich Wöhler, opening the door for subsequent synthesis of complex molecules. Alexander M. Butlerov also demonstrated synthesis of sugars from formaldehyde under strong alkaline conditions. In 1877, Mendeleyeev synthesized hydrocarbons from metallic carbides and water. While researchers were not initially interested in prebiotic chemistry, their efforts laid the groundwork for understanding the abiotic synthesis of organic compounds. These syntheses were performed in an attempt to understand biochemical processes in green plants, rather than being considered simulations of Darwin's warm little pond. These experiments marked the beginning of prebiotic chemistry as a means to better understand the emergence of life. ",
+    "dir": "",
+    "img": []
+   },
+   "20": {
+    "q": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\n\nSentence: In 2005, for instance, the largest power company in Arizona proposed to build a transmission line to carry electricity to its customers from a new wind farm in Wyoming\n\nParagraph:\n_________1._________. Building what amounts to a new power grid on a similar scale in a small fraction of that time is a daunting challenge. _____2________. It will require tens of billions of dollars in financing, vast quantities of Steel and Aluminium and thousands of specialized workers. But building is the easy part. _________3________. What makes the target virtually impossible to hit is the byzantine approval process that typically includes separate reviews by every municipality and state through which a power line will pass, as well as a host of federal agencies. _________4______. Last month, after 1.8 years of legal battles and hearings and revisions, the Trans West Express project was finally approved. It still won’t be completed until 2028 at the earliest, though.\n",
+    "opts": [
+     "Option 1",
+     "Option 2",
+     "Option 3",
+     "Option 4"
+    ],
+    "ans": "4",
+    "pkey": null,
+    "raw": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: In 2005, for instance, the largest power company in Arizona proposed to build a transmission line to carry electricity to its customers from a new wind farm in Wyoming Paragraph: _________1._________. Building what amounts to a new power grid on a similar scale in a small fraction of that time is a daunting challenge. _____2________. It will require tens of billions of dollars in financing, vast quantities of Steel and Aluminium and thousands of specialized workers. But building is the easy part. _________3________. What makes the target virtually impossible to hit is the byzantine approval process that typically includes separate reviews by every municipality and state through which a power line will pass, as well as a host of federal agencies. _________4______. Last month, after 1.8 years of legal battles and hearings and revisions, the Trans West Express project was finally approved. It still won’t be completed until 2028 at the earliest, though. ",
+    "dir": "",
+    "img": []
+   },
+   "21": {
+    "q": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n\n1. Data binding between the View and the Model assures that data between them is synchronized.\n\n2. The View updates itself based on changes to the View Model, rather than directly to the Model.\n\n3. In MVVM, the View is connected to a View Model, which is a representation of the View’s state, and the View Model is related to the Model.\n\n4. For this, the observer pattern can be used which notifies the View when the Model changes.",
+    "opts": [],
+    "ans": "3214",
+    "pkey": null,
+    "raw": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer. 1. Data binding between the View and the Model assures that data between them is synchronized. 2. The View updates itself based on changes to the View Model, rather than directly to the Model. 3. In MVVM, the View is connected to a View Model, which is a representation of the View’s state, and the View Model is related to the Model. 4. For this, the observer pattern can be used which notifies the View when the Model changes.",
+    "dir": "",
+    "img": []
+   },
+   "22": {
+    "q": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\n\nTo evince the pulchritude of mathematics may seem recondite, so abstruse is its essence that it is arduous to correlate it to quotidian reality. But mathematical logic was not an inexorable corollary of the human intellect. In antediluvian epochs, disparate cultures had divergent methods of enumerating, quantifying and computing, oftentimes predicated on sacrosanct or esoteric doctrines. The advent of algebra and geometry in the Levant and Hellas engendered novel modalities of ratiocination and demonstration. Scientific breakthroughs in the 17th and 18th centuries precipitated the advancement of mathematics, bringing with it calculus, statistics and cryptography.\n",
+    "opts": [
+     "The development of mathematics was influenced by various factors, such as culture, religion, science and logic, and it involved complex and abstract concepts that are hard to relate to everyday life.",
+     "Mathematics is a beautiful but difficult subject that has evolved from different cultural and religious origins, and has been enhanced by scientific discoveries and logical methods over time.",
+     "Different ways of counting and calculating were based on sacred or mysterious beliefs in ancient times, but later mathematics became more logical and scientific, and introduced new concepts and techniques that are hard to understand.",
+     "Mathematical logic was not a natural outcome of human thinking, but a result of cultural, religious and scientific influences that created new forms of reasoning and proof, and made mathematics more abstract and challenging."
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position. To evince the pulchritude of mathematics may seem recondite, so abstruse is its essence that it is arduous to correlate it to quotidian reality. But mathematical logic was not an inexorable corollary of the human intellect. In antediluvian epochs, disparate cultures had divergent methods of enumerating, quantifying and computing, oftentimes predicated on sacrosanct or esoteric doctrines. The advent of algebra and geometry in the Levant and Hellas engendered novel modalities of ratiocination and demonstration. Scientific breakthroughs in the 17th and 18th centuries precipitated the advancement of mathematics, bringing with it calculus, statistics and cryptography. ",
+    "dir": "",
+    "img": []
+   },
+   "23": {
+    "q": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\n\nSentence: An organism may learn this by trial and error over many periods, or it can be hard-wired to seek the highest ambient temperature when feeding\n\nParagraph:\n_______1._________. Because learning is costly and time-consuming, efficient information transmission will ensure that the genome encodes those aspects of the organism's environment that are constant, or that change only very slowly through time and space, as compared with an individual lifetime. ______2________. By contrast, environmental conditions that vary rapidly can be dealt with by providing the organism with phenotypic plasticity in the form of the capacity to learn. For instance, suppose the environment provides an organism with the most nutrients where ambient temperature is highest. _______3______. By contrast, suppose the optimal feeding temperature varies over an individual's lifetime. Then there is no benefit to encoding this information in the individual's genome, but a flexible learning mechanism will enhance the individual's fitness. ________4_______.\n",
+    "opts": [
+     "Option 1",
+     "Option 2",
+     "Option 3",
+     "Option 4"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: An organism may learn this by trial and error over many periods, or it can be hard-wired to seek the highest ambient temperature when feeding Paragraph: _______1._________. Because learning is costly and time-consuming, efficient information transmission will ensure that the genome encodes those aspects of the organism's environment that are constant, or that change only very slowly through time and space, as compared with an individual lifetime. ______2________. By contrast, environmental conditions that vary rapidly can be dealt with by providing the organism with phenotypic plasticity in the form of the capacity to learn. For instance, suppose the environment provides an organism with the most nutrients where ambient temperature is highest. _______3______. By contrast, suppose the optimal feeding temperature varies over an individual's lifetime. Then there is no benefit to encoding this information in the individual's genome, but a flexible learning mechanism will enhance the individual's fitness. ________4_______. ",
+    "dir": "",
+    "img": []
+   },
+   "24": {
+    "q": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\n\nToday, many of the debates about human freedom and responsibility in the age of globalization resonate post-war anxieties about existentialism, absurdity and nihilism in the ‘technological society’. In his book Being and Nothingness, Sartre warns of the sophisticated use of bad faith, self-deception and rationalization, enabling ‘escape to take place on a pre-reflective level’. On our current trajectory, “existence will prove to have been merely an interlude.” The fear is that the modern age has not liberated us but condemned us, by offering up our infinite possibilities to a finite and indifferent world. In a world of conformists and bureaucrats, it’s not easy to imagine the resurgence of a culture engendered through authenticity and commitment, but concerns over the threat of alienation, despair and meaninglessness have inspired recent polemics about the need to rediscover choice and action.\n",
+    "opts": [
+     "The dangers of globalization undermine human freedom and responsibility by creating a false sense of reality.",
+     "Globalization challenges human freedom by enabling bad faith, self-deception, which prevent us from facing our finite existence.",
+     "Modern age poses a threat to human freedom by using technology to manipulate our choices and actions.",
+     "Technology creates a condition of existential crisis, where human responsibility is compromised by self-deception and rationalization."
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position. Today, many of the debates about human freedom and responsibility in the age of globalization resonate post-war anxieties about existentialism, absurdity and nihilism in the ‘technological society’. In his book Being and Nothingness, Sartre warns of the sophisticated use of bad faith, self-deception and rationalization, enabling ‘escape to take place on a pre-reflective level’. On our current trajectory, “existence will prove to have been merely an interlude.” The fear is that the modern age has not liberated us but condemned us, by offering up our infinite possibilities to a finite and indifferent world. In a world of conformists and bureaucrats, it’s not easy to imagine the resurgence of a culture engendered through authenticity and commitment, but concerns over the threat of alienation, despair and meaninglessness have inspired recent polemics about the need to rediscover choice and action. ",
+    "dir": "",
+    "img": []
+   }
+  },
+  "DILR": {
+   "1": {
+    "q": "Maximum how many candies can A have?",
+    "opts": [],
+    "ans": "76",
+    "pkey": null,
+    "raw": "Maximum how many candies can A have?",
+    "dir": "Directions for questions 25 to 29: Answer the questions on the basis of the information given below.\n\nSix mathematics enthusiasts – A, B, C, D, E, and F – were given some distinct number of candies all of\nwhich were integers such that no individual received more than 100 candies nor did they receive less than\n10 candies. The following were the conditions that were kept in mind while distributing the candies to\nthese students.\n\nA: The number of candies he receives is divisible by exactly six natural numbers, including itself. The\nnumber of candies received by A, neither exceeds a multiple of 10 by 8 nor is short of a multiple of\n10 by 8.\n\nB: The number of candies he receives is either twice the number of candies received by A or half the\nnumber of candies received by A.\n\nC: The number of candies that he receives is either 8 more or 8 less than the number of candies with\nA.\n\nD: The number of candies that he received is such that it leaves a remainder that has 4 factors when\ndivided by 50.\n\nE: The number of candies he received exceeds that received by D, by 30.\n\nF: The number of candies he received was 50 less than that received by E.",
+    "img": [
+     "sf-img-11.gif"
+    ]
+   },
+   "2": {
+    "q": "Which of the following could never be the difference between the number of candies with A and the\nnumber of candies with E?",
+    "opts": [
+     "70",
+     "60",
+     "40",
+     "50"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "Which of the following could never be the difference between the number of candies with A and the number of candies with E?",
+    "dir": "Directions for questions 25 to 29: Answer the questions on the basis of the information given below.\n\nSix mathematics enthusiasts – A, B, C, D, E, and F – were given some distinct number of candies all of\nwhich were integers such that no individual received more than 100 candies nor did they receive less than\n10 candies. The following were the conditions that were kept in mind while distributing the candies to\nthese students.\n\nA: The number of candies he receives is divisible by exactly six natural numbers, including itself. The\nnumber of candies received by A, neither exceeds a multiple of 10 by 8 nor is short of a multiple of\n10 by 8.\n\nB: The number of candies he receives is either twice the number of candies received by A or half the\nnumber of candies received by A.\n\nC: The number of candies that he receives is either 8 more or 8 less than the number of candies with\nA.\n\nD: The number of candies that he received is such that it leaves a remainder that has 4 factors when\ndivided by 50.\n\nE: The number of candies he received exceeds that received by D, by 30.\n\nF: The number of candies he received was 50 less than that received by E.",
+    "img": []
+   },
+   "3": {
+    "q": "Considering the case when the number of candies with B is maximum possible and the number of\ncandies with E is also maximum possible, which of the following could have the least number of\ncandies?",
+    "opts": [
+     "A",
+     "C",
+     "F or C",
+     "A or F"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Considering the case when the number of candies with B is maximum possible and the number of candies with E is also maximum possible, which of the following could have the least number of candies?",
+    "dir": "Directions for questions 25 to 29: Answer the questions on the basis of the information given below.\n\nSix mathematics enthusiasts – A, B, C, D, E, and F – were given some distinct number of candies all of\nwhich were integers such that no individual received more than 100 candies nor did they receive less than\n10 candies. The following were the conditions that were kept in mind while distributing the candies to\nthese students.\n\nA: The number of candies he receives is divisible by exactly six natural numbers, including itself. The\nnumber of candies received by A, neither exceeds a multiple of 10 by 8 nor is short of a multiple of\n10 by 8.\n\nB: The number of candies he receives is either twice the number of candies received by A or half the\nnumber of candies received by A.\n\nC: The number of candies that he receives is either 8 more or 8 less than the number of candies with\nA.\n\nD: The number of candies that he received is such that it leaves a remainder that has 4 factors when\ndivided by 50.\n\nE: The number of candies he received exceeds that received by D, by 30.\n\nF: The number of candies he received was 50 less than that received by E.",
+    "img": []
+   },
+   "4": {
+    "q": "The least possible average number of candies with all the students will lie in the range:",
+    "opts": [
+     "36 to 37",
+     "24 to 25",
+     "25 to 26",
+     "26 to 27"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "The least possible average number of candies with all the students will lie in the range:",
+    "dir": "Directions for questions 25 to 29: Answer the questions on the basis of the information given below.\n\nSix mathematics enthusiasts – A, B, C, D, E, and F – were given some distinct number of candies all of\nwhich were integers such that no individual received more than 100 candies nor did they receive less than\n10 candies. The following were the conditions that were kept in mind while distributing the candies to\nthese students.\n\nA: The number of candies he receives is divisible by exactly six natural numbers, including itself. The\nnumber of candies received by A, neither exceeds a multiple of 10 by 8 nor is short of a multiple of\n10 by 8.\n\nB: The number of candies he receives is either twice the number of candies received by A or half the\nnumber of candies received by A.\n\nC: The number of candies that he receives is either 8 more or 8 less than the number of candies with\nA.\n\nD: The number of candies that he received is such that it leaves a remainder that has 4 factors when\ndivided by 50.\n\nE: The number of candies he received exceeds that received by D, by 30.\n\nF: The number of candies he received was 50 less than that received by E.",
+    "img": []
+   },
+   "5": {
+    "q": "If the absolute difference between the number of candies with F and C is 2, how many different\nvalues for the number of candies with C are possible?",
+    "opts": [],
+    "ans": "4",
+    "pkey": null,
+    "raw": "If the absolute difference between the number of candies with F and C is 2, how many different values for the number of candies with C are possible?",
+    "dir": "Directions for questions 25 to 29: Answer the questions on the basis of the information given below.\n\nSix mathematics enthusiasts – A, B, C, D, E, and F – were given some distinct number of candies all of\nwhich were integers such that no individual received more than 100 candies nor did they receive less than\n10 candies. The following were the conditions that were kept in mind while distributing the candies to\nthese students.\n\nA: The number of candies he receives is divisible by exactly six natural numbers, including itself. The\nnumber of candies received by A, neither exceeds a multiple of 10 by 8 nor is short of a multiple of\n10 by 8.\n\nB: The number of candies he receives is either twice the number of candies received by A or half the\nnumber of candies received by A.\n\nC: The number of candies that he receives is either 8 more or 8 less than the number of candies with\nA.\n\nD: The number of candies that he received is such that it leaves a remainder that has 4 factors when\ndivided by 50.\n\nE: The number of candies he received exceeds that received by D, by 30.\n\nF: The number of candies he received was 50 less than that received by E.",
+    "img": [
+     "sf-img-11.gif"
+    ]
+   },
+   "6": {
+    "q": "Which participants stood first, last respectively in the competition?",
+    "opts": [
+     "Y and U",
+     "Y and S",
+     "V and S",
+     "V and W"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "Which participants stood first, last respectively in the competition?",
+    "dir": "Directions for questions 30 to 34: Answer the questions on the basis of the information given below.\n\nAt an inter school Gymnastics competition there are 11 gymnasts - P to Z - who are judged on four\nparameters - Balance, Strength, Agility, and Co-ordination. The judges grade them as A or B or C or D\nwhich carry 2,3,4, and 5 points respectively. The average scores for all parameters are calculated and the\nparticipant with the highest average score gets the first prize. The table given below shows some of the\ngradings marked by the judges.\n\n[IMG sf-img-12]\n\nIt is also known that:\n\n(i) P, T, and W got the same grade for Strength whereas P, Q, V, Y, and Z got the highest grade for\nAgility. W got a lower score than R for Agility.\n\n(ii) In Balance R, X, and Z were given the same grades while all the three of U, V, and Y got the\nhighest grade.\n\n(iii) S, W, and Y are the only gymnasts who got the same grade for all four parameters but each of\nthem had a different average score.\n\n(iv) The average score of R was same as the average score of only U and Z.\n\n(v) V got equal grades in three parameters and his average was the second highest.",
+    "img": [
+     "sf-img-12.gif"
+    ]
+   },
+   "7": {
+    "q": "What is the ratio of the number of gymnasts who got the highest points for Strength and Co-ordination\nrespectively?",
+    "opts": [
+     "2 : 3",
+     "4 : 5",
+     "1 : 4",
+     "3 : 2"
+    ],
+    "ans": "4",
+    "pkey": null,
+    "raw": "What is the ratio of the number of gymnasts who got the highest points for Strength and Co-ordination respectively?",
+    "dir": "Directions for questions 30 to 34: Answer the questions on the basis of the information given below.\n\nAt an inter school Gymnastics competition there are 11 gymnasts - P to Z - who are judged on four\nparameters - Balance, Strength, Agility, and Co-ordination. The judges grade them as A or B or C or D\nwhich carry 2,3,4, and 5 points respectively. The average scores for all parameters are calculated and the\nparticipant with the highest average score gets the first prize. The table given below shows some of the\ngradings marked by the judges.\n\n[IMG sf-img-12]\n\nIt is also known that:\n\n(i) P, T, and W got the same grade for Strength whereas P, Q, V, Y, and Z got the highest grade for\nAgility. W got a lower score than R for Agility.\n\n(ii) In Balance R, X, and Z were given the same grades while all the three of U, V, and Y got the\nhighest grade.\n\n(iii) S, W, and Y are the only gymnasts who got the same grade for all four parameters but each of\nthem had a different average score.\n\n(iv) The average score of R was same as the average score of only U and Z.\n\n(v) V got equal grades in three parameters and his average was the second highest.",
+    "img": [
+     "sf-img-12.gif"
+    ]
+   },
+   "8": {
+    "q": "Which among the four parameters had the maximum average score for these 11 participants?",
+    "opts": [
+     "Balance",
+     "Strength",
+     "Agility",
+     "Co-ordination"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Which among the four parameters had the maximum average score for these 11 participants?",
+    "dir": "Directions for questions 30 to 34: Answer the questions on the basis of the information given below.\n\nAt an inter school Gymnastics competition there are 11 gymnasts - P to Z - who are judged on four\nparameters - Balance, Strength, Agility, and Co-ordination. The judges grade them as A or B or C or D\nwhich carry 2,3,4, and 5 points respectively. The average scores for all parameters are calculated and the\nparticipant with the highest average score gets the first prize. The table given below shows some of the\ngradings marked by the judges.\n\n[IMG sf-img-12]\n\nIt is also known that:\n\n(i) P, T, and W got the same grade for Strength whereas P, Q, V, Y, and Z got the highest grade for\nAgility. W got a lower score than R for Agility.\n\n(ii) In Balance R, X, and Z were given the same grades while all the three of U, V, and Y got the\nhighest grade.\n\n(iii) S, W, and Y are the only gymnasts who got the same grade for all four parameters but each of\nthem had a different average score.\n\n(iv) The average score of R was same as the average score of only U and Z.\n\n(v) V got equal grades in three parameters and his average was the second highest.",
+    "img": [
+     "sf-img-12.gif"
+    ]
+   },
+   "9": {
+    "q": "What was the average score of W?",
+    "opts": [
+     "3",
+     "3.5",
+     "4",
+     "5"
+    ],
+    "ans": "1",
+    "pkey": null,
+    "raw": "What was the average score of W?",
+    "dir": "Directions for questions 30 to 34: Answer the questions on the basis of the information given below.\n\nAt an inter school Gymnastics competition there are 11 gymnasts - P to Z - who are judged on four\nparameters - Balance, Strength, Agility, and Co-ordination. The judges grade them as A or B or C or D\nwhich carry 2,3,4, and 5 points respectively. The average scores for all parameters are calculated and the\nparticipant with the highest average score gets the first prize. The table given below shows some of the\ngradings marked by the judges.\n\n[IMG sf-img-12]\n\nIt is also known that:\n\n(i) P, T, and W got the same grade for Strength whereas P, Q, V, Y, and Z got the highest grade for\nAgility. W got a lower score than R for Agility.\n\n(ii) In Balance R, X, and Z were given the same grades while all the three of U, V, and Y got the\nhighest grade.\n\n(iii) S, W, and Y are the only gymnasts who got the same grade for all four parameters but each of\nthem had a different average score.\n\n(iv) The average score of R was same as the average score of only U and Z.\n\n(v) V got equal grades in three parameters and his average was the second highest.",
+    "img": [
+     "sf-img-12.gif"
+    ]
+   },
+   "10": {
+    "q": "How many gymnasts got an average score of 3.5 or more?",
+    "opts": [],
+    "ans": "7",
+    "pkey": null,
+    "raw": "How many gymnasts got an average score of 3.5 or more?",
+    "dir": "Directions for questions 30 to 34: Answer the questions on the basis of the information given below.\n\nAt an inter school Gymnastics competition there are 11 gymnasts - P to Z - who are judged on four\nparameters - Balance, Strength, Agility, and Co-ordination. The judges grade them as A or B or C or D\nwhich carry 2,3,4, and 5 points respectively. The average scores for all parameters are calculated and the\nparticipant with the highest average score gets the first prize. The table given below shows some of the\ngradings marked by the judges.\n\n[IMG sf-img-12]\n\nIt is also known that:\n\n(i) P, T, and W got the same grade for Strength whereas P, Q, V, Y, and Z got the highest grade for\nAgility. W got a lower score than R for Agility.\n\n(ii) In Balance R, X, and Z were given the same grades while all the three of U, V, and Y got the\nhighest grade.\n\n(iii) S, W, and Y are the only gymnasts who got the same grade for all four parameters but each of\nthem had a different average score.\n\n(iv) The average score of R was same as the average score of only U and Z.\n\n(v) V got equal grades in three parameters and his average was the second highest.",
+    "img": [
+     "sf-img-12.gif"
+    ]
+   },
+   "11": {
+    "q": "Of those surveyed, how many persons aged ≥ 41 and < 45 years in 2022 used online banking in\n2010?",
+    "opts": [],
+    "ans": "135",
+    "pkey": null,
+    "raw": "Of those surveyed, how many persons aged ≥ 41 and < 45 years in 2022 used online banking in 2010?",
+    "dir": "Directions for questions 35 to 39: Answer the questions on the basis of the information given below.\n\nConsumer adoption of online banking has continued to increase over the years with the expansion of\ndigital banking capabilities. A survey was conducted to find out the growth rate of online banking users in\n2022. The survey selected 500 men and 500 women who were using online banking and retraced their\nbanking journey to the last sixteen years or when they started online banking, whichever came first. The\n500 men and 500 women chosen in 2022 consisted of 125 each from the following four age groups:\n37 ≤ A < 41; 41 ≤ A < 45; 45 ≤ A < 49; and 49 ≤ A < 53. The table given below shows the age profile of those\nout of these 1000 persons surveyed in 2022, who happened to have used online banking in 2018, 2014,\n2010, and 2006. In the above, a year corresponds to 1st of January of that year.\n\n[IMG sf-img-14]",
+    "img": [
+     "sf-img-15.gif",
+     "sf-img-14.gif"
+    ]
+   },
+   "12": {
+    "q": "How many people who were being surveyed and who were less than 45 years of age in 2022 used\nonline banking in 2006?",
+    "opts": [],
+    "ans": "220",
+    "pkey": null,
+    "raw": "How many people who were being surveyed and who were less than 45 years of age in 2022 used online banking in 2006?",
+    "dir": "Directions for questions 35 to 39: Answer the questions on the basis of the information given below.\n\nConsumer adoption of online banking has continued to increase over the years with the expansion of\ndigital banking capabilities. A survey was conducted to find out the growth rate of online banking users in\n2022. The survey selected 500 men and 500 women who were using online banking and retraced their\nbanking journey to the last sixteen years or when they started online banking, whichever came first. The\n500 men and 500 women chosen in 2022 consisted of 125 each from the following four age groups:\n37 ≤ A < 41; 41 ≤ A < 45; 45 ≤ A < 49; and 49 ≤ A < 53. The table given below shows the age profile of those\nout of these 1000 persons surveyed in 2022, who happened to have used online banking in 2018, 2014,\n2010, and 2006. In the above, a year corresponds to 1st of January of that year.\n\n[IMG sf-img-14]",
+    "img": [
+     "sf-img-15.gif",
+     "sf-img-14.gif"
+    ]
+   },
+   "13": {
+    "q": "Among the men in the survey aged ≥ 45 and < 49 years in the year 2022, what was the percentage\ndecrease in those who did not use online banking from 2014 to 2018?",
+    "opts": [
+     "20%",
+     "40%",
+     "26.67%",
+     "50%"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "Among the men in the survey aged ≥ 45 and < 49 years in the year 2022, what was the percentage decrease in those who did not use online banking from 2014 to 2018?",
+    "dir": "Directions for questions 35 to 39: Answer the questions on the basis of the information given below.\n\nConsumer adoption of online banking has continued to increase over the years with the expansion of\ndigital banking capabilities. A survey was conducted to find out the growth rate of online banking users in\n2022. The survey selected 500 men and 500 women who were using online banking and retraced their\nbanking journey to the last sixteen years or when they started online banking, whichever came first. The\n500 men and 500 women chosen in 2022 consisted of 125 each from the following four age groups:\n37 ≤ A < 41; 41 ≤ A < 45; 45 ≤ A < 49; and 49 ≤ A < 53. The table given below shows the age profile of those\nout of these 1000 persons surveyed in 2022, who happened to have used online banking in 2018, 2014,\n2010, and 2006. In the above, a year corresponds to 1st of January of that year.\n\n[IMG sf-img-14]",
+    "img": [
+     "sf-img-14.gif"
+    ]
+   },
+   "14": {
+    "q": "Among the women in the survey aged ≥ 33 and < 37 years in 2010, what was the percentage\nincrease in those who used online banking in 2022 compared to 2018?",
+    "opts": [
+     "15%",
+     "20%",
+     "25%",
+     "30%"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Among the women in the survey aged ≥ 33 and < 37 years in 2010, what was the percentage increase in those who used online banking in 2022 compared to 2018?",
+    "dir": "Directions for questions 35 to 39: Answer the questions on the basis of the information given below.\n\nConsumer adoption of online banking has continued to increase over the years with the expansion of\ndigital banking capabilities. A survey was conducted to find out the growth rate of online banking users in\n2022. The survey selected 500 men and 500 women who were using online banking and retraced their\nbanking journey to the last sixteen years or when they started online banking, whichever came first. The\n500 men and 500 women chosen in 2022 consisted of 125 each from the following four age groups:\n37 ≤ A < 41; 41 ≤ A < 45; 45 ≤ A < 49; and 49 ≤ A < 53. The table given below shows the age profile of those\nout of these 1000 persons surveyed in 2022, who happened to have used online banking in 2018, 2014,\n2010, and 2006. In the above, a year corresponds to 1st of January of that year.\n\n[IMG sf-img-14]",
+    "img": [
+     "sf-img-14.gif"
+    ]
+   },
+   "15": {
+    "q": "In 2014, what was the ratio of the number of men who did not use online banking to the number of\nwomen who did not use online banking among the people surveyed?",
+    "opts": [
+     "62 : 67",
+     "9 : 8",
+     "39 : 34",
+     "38 : 33"
+    ],
+    "ans": "4",
+    "pkey": null,
+    "raw": "In 2014, what was the ratio of the number of men who did not use online banking to the number of women who did not use online banking among the people surveyed?",
+    "dir": "Directions for questions 35 to 39: Answer the questions on the basis of the information given below.\n\nConsumer adoption of online banking has continued to increase over the years with the expansion of\ndigital banking capabilities. A survey was conducted to find out the growth rate of online banking users in\n2022. The survey selected 500 men and 500 women who were using online banking and retraced their\nbanking journey to the last sixteen years or when they started online banking, whichever came first. The\n500 men and 500 women chosen in 2022 consisted of 125 each from the following four age groups:\n37 ≤ A < 41; 41 ≤ A < 45; 45 ≤ A < 49; and 49 ≤ A < 53. The table given below shows the age profile of those\nout of these 1000 persons surveyed in 2022, who happened to have used online banking in 2018, 2014,\n2010, and 2006. In the above, a year corresponds to 1st of January of that year.\n\n[IMG sf-img-14]",
+    "img": [
+     "sf-img-14.gif"
+    ]
+   },
+   "16": {
+    "q": "For how many students, the three languages chosen by them can be uniquely determined?",
+    "opts": [],
+    "ans": "4",
+    "pkey": null,
+    "raw": "For how many students, the three languages chosen by them can be uniquely determined?",
+    "dir": "Directions for questions 40 to 44: Answer the questions on the basis of the information given below.\n\nEach of the six students, namely Aman, Bhagat, Chatur, Daljeet, Edhas, and Falgu, is asked to choose\nthree languages out of six different options: Hindi, English, French, German, Japanese, and Sanskrit.\nEach of the given languages is chosen by at least one of the students. The number of students who\nchoose Hindi, English, French, German, and Sanskrit is shown in the bar graph given below.\nThe additional information is also known that:\n\n(i) Falgu has chosen Sanskrit and Japanese, while Edhas did not choose English.\n\n(ii) Bhagat has chosen exactly one language, which Edhas did not choose.\n\n(iii) There are exactly two languages that have been chosen by Aman as well as Chatur.\n\n(iv) The languages not chosen by Chatur were also the ones not chosen by Falgu.\n\n[IMG sf-img-16]",
+    "img": [
+     "sf-img-16.gif"
+    ]
+   },
+   "17": {
+    "q": "Which of the following languages is definitely chosen by Aman?",
+    "opts": [
+     "Japanese",
+     "Sanskrit",
+     "Hindi",
+     "Both (2) and (3)"
+    ],
+    "ans": "4",
+    "pkey": null,
+    "raw": "Which of the following languages is definitely chosen by Aman?",
+    "dir": "Directions for questions 40 to 44: Answer the questions on the basis of the information given below.\n\nEach of the six students, namely Aman, Bhagat, Chatur, Daljeet, Edhas, and Falgu, is asked to choose\nthree languages out of six different options: Hindi, English, French, German, Japanese, and Sanskrit.\nEach of the given languages is chosen by at least one of the students. The number of students who\nchoose Hindi, English, French, German, and Sanskrit is shown in the bar graph given below.\nThe additional information is also known that:\n\n(i) Falgu has chosen Sanskrit and Japanese, while Edhas did not choose English.\n\n(ii) Bhagat has chosen exactly one language, which Edhas did not choose.\n\n(iii) There are exactly two languages that have been chosen by Aman as well as Chatur.\n\n(iv) The languages not chosen by Chatur were also the ones not chosen by Falgu.\n\n[IMG sf-img-16]",
+    "img": [
+     "sf-img-16.gif"
+    ]
+   },
+   "18": {
+    "q": "Which of the following student did not choose Hindi?",
+    "opts": [
+     "Edhas",
+     "Chatur",
+     "Daljeet",
+     "Bhagat"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "Which of the following student did not choose Hindi?",
+    "dir": "Directions for questions 40 to 44: Answer the questions on the basis of the information given below.\n\nEach of the six students, namely Aman, Bhagat, Chatur, Daljeet, Edhas, and Falgu, is asked to choose\nthree languages out of six different options: Hindi, English, French, German, Japanese, and Sanskrit.\nEach of the given languages is chosen by at least one of the students. The number of students who\nchoose Hindi, English, French, German, and Sanskrit is shown in the bar graph given below.\nThe additional information is also known that:\n\n(i) Falgu has chosen Sanskrit and Japanese, while Edhas did not choose English.\n\n(ii) Bhagat has chosen exactly one language, which Edhas did not choose.\n\n(iii) There are exactly two languages that have been chosen by Aman as well as Chatur.\n\n(iv) The languages not chosen by Chatur were also the ones not chosen by Falgu.\n\n[IMG sf-img-16]",
+    "img": [
+     "sf-img-16.gif"
+    ]
+   },
+   "19": {
+    "q": "Which of the following two students choose German?",
+    "opts": [
+     "Edhas and Daljeet",
+     "Edhas and Bhagat",
+     "Either (1) or (2)",
+     "Bhagat and Daljeet"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Which of the following two students choose German?",
+    "dir": "Directions for questions 40 to 44: Answer the questions on the basis of the information given below.\n\nEach of the six students, namely Aman, Bhagat, Chatur, Daljeet, Edhas, and Falgu, is asked to choose\nthree languages out of six different options: Hindi, English, French, German, Japanese, and Sanskrit.\nEach of the given languages is chosen by at least one of the students. The number of students who\nchoose Hindi, English, French, German, and Sanskrit is shown in the bar graph given below.\nThe additional information is also known that:\n\n(i) Falgu has chosen Sanskrit and Japanese, while Edhas did not choose English.\n\n(ii) Bhagat has chosen exactly one language, which Edhas did not choose.\n\n(iii) There are exactly two languages that have been chosen by Aman as well as Chatur.\n\n(iv) The languages not chosen by Chatur were also the ones not chosen by Falgu.\n\n[IMG sf-img-16]",
+    "img": [
+     "sf-img-16.gif"
+    ]
+   },
+   "20": {
+    "q": "Which of the following statements is/are correct?\n\nI. The Japanese language has been chosen only by Chatur and Falgu.\n\nII. The French language has been chosen by either Bhagat or Daljeet, and Ethas.",
+    "opts": [
+     "I only",
+     "II only",
+     "Both I & II",
+     "Neither I nor II"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Which of the following statements is/are correct? I. The Japanese language has been chosen only by Chatur and Falgu. II. The French language has been chosen by either Bhagat or Daljeet, and Ethas.",
+    "dir": "Directions for questions 40 to 44: Answer the questions on the basis of the information given below.\n\nEach of the six students, namely Aman, Bhagat, Chatur, Daljeet, Edhas, and Falgu, is asked to choose\nthree languages out of six different options: Hindi, English, French, German, Japanese, and Sanskrit.\nEach of the given languages is chosen by at least one of the students. The number of students who\nchoose Hindi, English, French, German, and Sanskrit is shown in the bar graph given below.\nThe additional information is also known that:\n\n(i) Falgu has chosen Sanskrit and Japanese, while Edhas did not choose English.\n\n(ii) Bhagat has chosen exactly one language, which Edhas did not choose.\n\n(iii) There are exactly two languages that have been chosen by Aman as well as Chatur.\n\n(iv) The languages not chosen by Chatur were also the ones not chosen by Falgu.\n\n[IMG sf-img-16]",
+    "img": [
+     "sf-img-16.gif"
+    ]
+   }
+  },
+  "QA": {
+   "1": {
+    "q": "A retailer bought 40 kg wheat at a discount of 10%. Besides 1 kg wheat was freely offered to him\nby the wholesaler at the purchase of 20 kg wheat. Now he sells all the wheat at the marked price\nto a customer. What is profit percentage of retailer?",
+    "opts": [
+     "13.89%",
+     "16.67%",
+     "18.33%",
+     "24.67%"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "A retailer bought 40 kg wheat at a discount of 10%. Besides 1 kg wheat was freely offered to him by the wholesaler at the purchase of 20 kg wheat. Now he sells all the wheat at the marked price to a customer. What is profit percentage of retailer?",
+    "dir": "",
+    "img": []
+   },
+   "2": {
+    "q": "Let ABC be an acute angled triangle and AD be the altitude on BC through A. If BC = 32 cm and AD\n= 24 cm, then the distance (in cm) between the midpoints of BD and AC is",
+    "opts": [
+     "16",
+     "18",
+     "20",
+     "24"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Let ABC be an acute angled triangle and AD be the altitude on BC through A. If BC = 32 cm and AD = 24 cm, then the distance (in cm) between the midpoints of BD and AC is",
+    "dir": "",
+    "img": []
+   },
+   "3": {
+    "q": "If A_(1), A_(2), A_(3), … , A_(27) are in arithmetic progression and A_(4) + A_(8) + A_(12) + A_(16) + A_(20) + A_(24) = 288, then the\nsum of the series A_(1), A_(2), A_(3) + … + A_(27) is",
+    "opts": [],
+    "ans": "1296",
+    "pkey": null,
+    "raw": "If A_(1), A_(2), A_(3), … , A_(27) are in arithmetic progression and A_(4) + A_(8) + A_(12) + A_(16) + A_(20) + A_(24) = 288, then the sum of the series A_(1), A_(2), A_(3) + … + A_(27) is",
+    "dir": "",
+    "img": []
+   },
+   "4": {
+    "q": "The number of integers lying between 1000 and 10000 (excluding 1000 and 10000) which have at\nleast two digits equal is",
+    "opts": [
+     "4464",
+     "5974",
+     "5975",
+     "4463"
+    ],
+    "ans": "4",
+    "pkey": null,
+    "raw": "The number of integers lying between 1000 and 10000 (excluding 1000 and 10000) which have at least two digits equal is",
+    "dir": "",
+    "img": []
+   },
+   "5": {
+    "q": "Manish drives from his home to the railway station to catch a train. He drives 40 km in the first\nhour, but realizes that he will be 1 hour 15 minutes late if he continues at this speed. He increases\nhis speed by 20 km per hour for the rest of the way to the railway station and arrives 15 minutes\nearly. How many km is the railway station from his home?",
+    "opts": [],
+    "ans": "220",
+    "pkey": null,
+    "raw": "Manish drives from his home to the railway station to catch a train. He drives 40 km in the first hour, but realizes that he will be 1 hour 15 minutes late if he continues at this speed. He increases his speed by 20 km per hour for the rest of the way to the railway station and arrives 15 minutes early. How many km is the railway station from his home?",
+    "dir": "",
+    "img": []
+   },
+   "6": {
+    "q": "There was a fundraising effort for a party being organized by Ravi. 60% of the participants contributed\n80% of the funds. The average contribution of all the people who attended is Rs. 150. What is the\naverage contribution (in Rs.) of the remaining 40% of the people?",
+    "opts": [],
+    "ans": "75",
+    "pkey": null,
+    "raw": "There was a fundraising effort for a party being organized by Ravi. 60% of the participants contributed 80% of the funds. The average contribution of all the people who attended is Rs. 150. What is the average contribution (in Rs.) of the remaining 40% of the people?",
+    "dir": "",
+    "img": []
+   },
+   "7": {
+    "q": "The external length, breadth, and height of a closed box are 12 cm, 10 cm, and 8 cm respectively.\nThe total inner surface area of the box is 286 sq. cm. If the walls of the box are of uniform thickness\n‘t’ cm, then ‘t’ is equal to:",
+    "opts": [
+     "1/2",
+     "3/2",
+     "5/2",
+     "17/2"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "The external length, breadth, and height of a closed box are 12 cm, 10 cm, and 8 cm respectively. The total inner surface area of the box is 286 sq. cm. If the walls of the box are of uniform thickness ‘t’ cm, then ‘t’ is equal to:",
+    "dir": "",
+    "img": []
+   },
+   "8": {
+    "q": "[IMG]",
+    "opts": [
+     "4",
+     "16",
+     "64",
+     "128"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "[IMG]",
+    "dir": "",
+    "img": [
+     "QA52q_0.gif"
+    ]
+   },
+   "9": {
+    "q": "There are 12 teams at a sports club, each consisting of 8 members. On Children’s day, all the\nmembers of a team exchange chocolate boxes with each other. In addition every team gives one\nbox of chocolates to every other team. How many chocolate boxes are required for this whole\nevent, if no chocolate box is reused?",
+    "opts": [],
+    "ans": "804",
+    "pkey": null,
+    "raw": "There are 12 teams at a sports club, each consisting of 8 members. On Children’s day, all the members of a team exchange chocolate boxes with each other. In addition every team gives one box of chocolates to every other team. How many chocolate boxes are required for this whole event, if no chocolate box is reused?",
+    "dir": "",
+    "img": []
+   },
+   "10": {
+    "q": "There is an alloy (A) of silver and copper. A certain weight of this alloy is mixed with 20 kg of pure\nsilver and melted, the new alloy (B) is found to contain 80% of silver. If the alloy (A) is mixed with 15 kg of a\n80% silver alloy, the new alloy (C) is found to contain 75% silver. What is the ratio of the weights of silver and copper in alloy (A)?",
+    "opts": [
+     "48 : 17",
+     "3 : 1",
+     "11 : 4",
+     "49 : 18"
+    ],
+    "ans": "1",
+    "pkey": null,
+    "raw": "There is an alloy (A) of silver and copper. A certain weight of this alloy is mixed with 20 kg of pure silver and melted, the new alloy (B) is found to contain 80% of silver. If the alloy (A) is mixed with 15 kg of a 80% silver alloy, the new alloy (C) is found to contain 75% silver. What is the ratio of the weights of silver and copper in alloy (A)?",
+    "dir": "",
+    "img": []
+   },
+   "11": {
+    "q": "A parallelogram is inscribed in a circle. If the area of the circle is 962.5 cm2 and one of the sides of\nthe parallelogram is 21 cm, what is the area (in sq. cm) of the parallelogram?",
+    "opts": [
+     "660",
+     "540",
+     "588",
+     "Cannot be determined"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "A parallelogram is inscribed in a circle. If the area of the circle is 962.5 cm2 and one of the sides of the parallelogram is 21 cm, what is the area (in sq. cm) of the parallelogram?",
+    "dir": "",
+    "img": []
+   },
+   "12": {
+    "q": "For how many integral values of ‘x’, the inequalities |x – 1| – |x| + |2x + 3| ≥ 2x + 4 and |x| < 10 holds?",
+    "opts": [],
+    "ans": "10",
+    "pkey": null,
+    "raw": "For how many integral values of ‘x’, the inequalities |x – 1| – |x| + |2x + 3| ≥ 2x + 4 and |x| < 10 holds?",
+    "dir": "",
+    "img": []
+   },
+   "13": {
+    "q": "Two consecutive natural numbers are such that the square of their sum is 84 more than the sum of their squares. What is the absolute difference of their squares?",
+    "opts": [
+     "9",
+     "11",
+     "13",
+     "15"
+    ],
+    "ans": "3",
+    "pkey": null,
+    "raw": "Two consecutive natural numbers are such that the square of their sum is 84 more than the sum of their squares. What is the absolute difference of their squares?",
+    "dir": "",
+    "img": []
+   },
+   "14": {
+    "q": "Let quadratic equations x^(2) + 4x + N = 0 and x^(2) + 4x – N = 0 have distinct rational roots where N is\nan integer. The number of possible values for N are:",
+    "opts": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "Let quadratic equations x^(2) + 4x + N = 0 and x^(2) + 4x – N = 0 have distinct rational roots where N is an integer. The number of possible values for N are:",
+    "dir": "",
+    "img": []
+   },
+   "15": {
+    "q": "Ten men start constructing a road on the first day. On day 2, four more men join. But on day 3,\nthree men quit. Again, on day 4, four new men join while on next day three others leave. This\npattern continues until the road is finished in exactly 13 days. If every man works with equal\nefficiency, then how many days will it take for 38 men to complete the road together?",
+    "opts": [],
+    "ans": "5",
+    "pkey": null,
+    "raw": "Ten men start constructing a road on the first day. On day 2, four more men join. But on day 3, three men quit. Again, on day 4, four new men join while on next day three others leave. This pattern continues until the road is finished in exactly 13 days. If every man works with equal efficiency, then how many days will it take for 38 men to complete the road together?",
+    "dir": "",
+    "img": [
+     "QA59q_0.gif"
+    ]
+   },
+   "16": {
+    "q": "A bakery shop had 4 customers yesterday who purchased cakes. The first customer purchased half the stock of cakes plus half a cake. The second customer purchased half the remaining stock of cakes plus half a cake. The same pattern was observed with the third and fourth customers. After the fourth customer left, there were 10 cakes left in the stock. What is the difference between the number of cakes bought by the first and the third customers?",
+    "opts": [
+     "88",
+     "66",
+     "44",
+     "33"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "A bakery shop had 4 customers yesterday who purchased cakes. The first customer purchased half the stock of cakes plus half a cake. The second customer purchased half the remaining stock of cakes plus half a cake. The same pattern was observed with the third and fourth customers. After the fourth customer left, there were 10 cakes left in the stock. What is the difference between the number of cakes bought by the first and the third customers?",
+    "dir": "",
+    "img": []
+   },
+   "17": {
+    "q": "Let f(x) = 2x^(3) + px^(2) + qx – 4 and f(2) = 0, where p and q are non-zero. If a, b, and c be three integral\nroots of f(x) = 0 such that a = b, then find the value of q – p.",
+    "opts": [
+     "–2",
+     "2",
+     "10",
+     "18"
+    ],
+    "ans": "4",
+    "pkey": null,
+    "raw": "Let f(x) = 2x^(3) + px^(2) + qx – 4 and f(2) = 0, where p and q are non-zero. If a, b, and c be three integral roots of f(x) = 0 such that a = b, then find the value of q – p.",
+    "dir": "",
+    "img": []
+   },
+   "18": {
+    "q": "Which of the following CAN be the area (in sq. units) enclosed by the graphs y = |x + a| and y = b\nwhere a and b are natural numbers?",
+    "opts": [
+     "24",
+     "49",
+     "54",
+     "75"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "Which of the following CAN be the area (in sq. units) enclosed by the graphs y = |x + a| and y = b where a and b are natural numbers?",
+    "dir": "",
+    "img": []
+   },
+   "19": {
+    "q": "A group of 80 students participated in National Talent Hunt Exam consisting of three papers:\nMathematics (M), Science (S), and History (H). Out of them, 24 students passed in ‘M’, 31 passed\nin ‘S’, and 35 passed in ‘H’. Further, 49 passed in atleast one of M and S, 59 passed in atleast one\nof S and H, and 54 passed in atleast one of M and H. Only 2 students managed to pass all three\npapers. How many students did not pass any of the three papers?",
+    "opts": [],
+    "ans": "6",
+    "pkey": null,
+    "raw": "A group of 80 students participated in National Talent Hunt Exam consisting of three papers: Mathematics (M), Science (S), and History (H). Out of them, 24 students passed in ‘M’, 31 passed in ‘S’, and 35 passed in ‘H’. Further, 49 passed in atleast one of M and S, 59 passed in atleast one of S and H, and 54 passed in atleast one of M and H. Only 2 students managed to pass all three papers. How many students did not pass any of the three papers?",
+    "dir": "",
+    "img": []
+   },
+   "20": {
+    "q": "Among 12 pipes attached to a tank, some serve as fill pipes and others are drain pipes. Each fill pipe\ntakes 8 hours to fill the empty tank, while each drain pipe takes 6 hours to empty the full tank. When all pipes\nare opened together, the empty tank fills in 24 hours. How many pipes are drain pipes?",
+    "opts": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "ans": "1",
+    "pkey": null,
+    "raw": "Among 12 pipes attached to a tank, some serve as fill pipes and others are drain pipes. Each fill pipe takes 8 hours to fill the empty tank, while each drain pipe takes 6 hours to empty the full tank. When all pipes are opened together, the empty tank fills in 24 hours. How many pipes are drain pipes?",
+    "dir": "",
+    "img": []
+   },
+   "21": {
+    "q": "PQRS is a fixed rectangle with PQ = 6 cm and QR = 12 cm. ABCD is a rectangle such that P, Q,\nR, and S lie on AB, BC, CD, and DA respectively. Then the maximum possible area (in sq. cm) of\nABCD is:",
+    "opts": [
+     "154",
+     "162",
+     "188",
+     "204"
+    ],
+    "ans": "2",
+    "pkey": null,
+    "raw": "PQRS is a fixed rectangle with PQ = 6 cm and QR = 12 cm. ABCD is a rectangle such that P, Q, R, and S lie on AB, BC, CD, and DA respectively. Then the maximum possible area (in sq. cm) of ABCD is:",
+    "dir": "",
+    "img": []
+   },
+   "22": {
+    "q": "How many integer solutions exist if |x + 7| + |x – 7| = 14?",
+    "opts": [],
+    "ans": "15",
+    "pkey": null,
+    "raw": "How many integer solutions exist if |x + 7| + |x – 7| = 14?",
+    "dir": "",
+    "img": []
+   }
+  }
+ },
+ "sol": {
+  "VARC": {
+   "1": "This statement captures the two main features that the author mentions as proof that medieval thinkers started the scientific revolution: the consideration of mechanics as a core part of physics and the mathematical treatment of weights, forces and resistances. It also uses the same words and phrases as the passage, such as \"mathematical techniques\", \"mechanics\" and \"core part of physics\".\n\nWrong Options:\n\n1) They laid the foundation to new laws and principles of Mechanics that were unknown to previous generations.\n\nThis statement is too vague and inaccurate. It does not specify what kind of mathematical techniques or how they viewed mechanics. It also implies that medieval thinkers only prepared for the scientific revolution, rather than started it. Moreover, it suggests that they discovered new laws and principles of mechanics, which is not necessarily true. They may have refined or revised existing ones, or applied them to new problems or contexts.\n\n3) They studied physical principles with a mathematical emphasis as they believed that mechanics was the core of physics.\n\nThis statement is too specific and misleading. It does not mention weights, forces and resistances, which are mentioned in the passage. It also uses the term \"physical principles\", which is broader than mechanics and may include other branches of physics. Furthermore, it implies that medieval thinkers had a personal belief that mechanics was the core of physics, rather than a rational argument or evidence for it.\n\n4) They contributed to a new scientific thought process in Mechanics with the mathematical treatment.\n\nThis statement is too incomplete and ambiguous. It does not mention how they viewed mechanics or what kind of mathematical treatment they used. It also uses the term \"scientific thought process\", which is vague and unclear. What does it mean by a new scientific thought process? How did it differ from the previous or later ones? How did it relate to mechanics? These questions are left unanswered by this statement.",
+   "2": "The passage does not say that mechanics originated in the Middle Ages, but that it serves to illuminate the Middle Ages and its place in the history of scientific thought. The passage suggests that mechanics is often overlooked as a discipline that can shed light on the medieval understanding of nature and its relation to modern science.\n\nWrong Options:\n\n1) Greek culture played a significant role in the advancement of natural science and philosophy.\n\nThe passage states that the ancient Greeks were the first Western philosophers who opened the doors to a particular way of thinking that provided the roots for the Western intellectual tradition, including modern science. They also developed proto-scientific explanations of the natural world and challenged the traditional ways of living and believing². The passage also mentions some of the prominent Greek philosophers, such as Thales, Pythagoras, Socrates, Plato and Aristotle, who contributed to various fields of natural science and philosophy.\n\n2) Scientific revolution was a period of significant innovation in the understanding of nature.\n\nThe passage implies that the scientific revolution, which occurred after the Middle Ages, was a time of great discovery and innovation in the study of nature. It mentions some of the key figures of the scientific revolution, such as Copernicus, Galileo and Newton, who revolutionized astronomy, physics and mathematics. It also states that the scientific revolution went hand in hand with the conception of nature as a universal mechanism, which enabled physicists to harness empirical methods and mathematical rigour to elucidate its functioning.\n\n4) Natural world in the passage refers to both the physical and the biological aspects of nature.\n\nThe passage uses the term natural world to refer to both the physical and the biological aspects of nature. For example, it mentions the motion of inanimate bodies as well as the complex organisation of animate bodies as subjects of study by physicists and mechanical philosophers. It also contrasts nature with human living and ethical matters, implying that nature encompasses both living and non-living phenomena.",
+   "3": "2) Modern science owes a debt to the medieval tradition of Mechanics.\n\nThis option captures the idea that the medieval tradition of mechanics was a long, rich and persisting one that transmitted its knowledge and achievements to modern philosophers and scientists. It also acknowledges the contribution and influence of the medieval thinkers on the development of modern science. It is consistent with the author's claim that the medieval thinkers started the scientific revolution, rather than just laid the foundations for it.\n\nWrong Options\n\n1) Middle Ages saw significant advancements in Mechanics that helped to establish its significance.\n\nThis option is too weak and incomplete. It does not mention the relation between the medieval tradition of mechanics and modern science. It also does not imply that modern science owes a debt to the medieval tradition of mechanics. It only states a fact that the passage supports, but does not capture the author's main point.\n\n3) The redefinition of mechanics by modern scientists is the reason for its current importance.\n\nThis option is too narrow and misleading. It does not mention the medieval tradition of mechanics or its role in shaping modern science. It also contradicts the author's claim that the redefinition of mechanics and its scope paved the way for the modern identification of the subject of natural philosophy with the laws studied by mechanics. It suggests that modern scientists were solely responsible for the importance of mechanics, which is not true.\n\n4) Modern science has rejected the medieval tradition of Mechanics.\n\nThis option is factually invalid according to the given passage.",
+   "4": "This option captures the author's purpose of challenging the common perception of the Middle Ages as a time of stagnancy in science and of introducing the discipline of mechanics as a way of illuminating the medieval achievements and their place in the history of scientific thought. It also uses the same words and phrases as the passage, such as \"importance of mechanics\", \"mediaeval scientific thought\" and \"period of scientific stagnancy\".\n\nWrong Options:\n\n1) To elaborate the underappreciated field of Mechanics and how it sheds light on the Middle Ages, along with its role in the development of scientific thought.\n\nThis option is too weak and incomplete. It does not mention the idea that the Middle Ages were a time of stagnancy in science or how the author refutes it. It also does not imply that the author raises a question, but rather that he provides an explanation or a description. It suggests that the author's main focus is on mechanics, rather than on the medieval science.\n\n2) To show how outdated the idea of the dark ages is and how dynamic the Middle Ages' understanding of science and the natural world was.\n\nThis option is too narrow and inaccurate. It does not mention the importance of mechanics or its role in mediaeval scientific thought. It also uses the term \"dark ages\", which is different from \"stagnancy\" and may have other connotations. It suggests that the author's main goal is to show how wrong or ignorant people are about the Middle Ages, rather than to explore or illuminate them.\n\n4) To dispel its embarrassing analogy and show that the Middle Ages are seen as being as essential to the Greek period and the scientific revolution.\n\nThis option is too vague and misleading. It does not mention mechanics or its importance for science. It also uses the term \"embarrassing analogy\", which is unclear and confusing. What analogy is the author referring to? How is it embarrassing? It suggests that the author's main argument is that the Middle Ages are equal or comparable to the Greek period and the scientific revolution, which is not true.",
+   "5": "The passage states that researchers placed newly-hatched chicks into a box with two screens showing videos of moving balls, one moving upwards and the other moving downwards. Most chicks slowly made their way towards the screen showing the upward-moving ball, demonstrating that they are innately attracted to objects moving against gravity. Computer software tracked the motion of the chicks, and the findings of the experiment confirmed that the chicks showed a preference for the upward-moving ball, in spite of having no previous visual experiences. Thus, the fundamental conclusion of the experiment is that upward-moving objects trigger attention in chicks before they have any life experience.\n\nWrong Options:\n\nOption 1) The concept of gravity is one that chicks consciously comprehend.\n\nThe passage does not provide any evidence to support the claim that the concept of gravity is one that chicks can naturally comprehend. The experiment only shows that chicks have an innate predisposition to prefer objects that move against gravity. Thus, this option is incorrect. The behavior not only shows an innate predisposition for objects that move against gravity, but it also shows that the chicks have some understanding—whether conscious or unconscious—of how gravity works.\n\nOption 2) Compared to static objects, chicks show an intrinsic preference for moving objects.\n\nThe experiment only tested the chicks' preference between moving objects. The passage does not provide any evidence to support the claim that chicks have an intrinsic preference for moving objects when compared to static ones. Therefore, this option is incorrect.\n\nOption 3) Chicks have a greater propensity to prefer upward moving objects.\n\nWhile it is true that the experiment showed that chicks prefer the upward-moving ball over the downward-moving one, C is not as precise and complete a conclusion as option D, which more clearly describes the outcomes of the experiment.",
+   "6": "This is the incorrect inference. The passage 3rd para implies that the chicks may use the movement against gravity as a criterion to distinguish between animate and inanimate objects. It states that \"the ability to self-propel against the force of gravity is more likely to be associated with living animals\" and that \"inanimate objects, on the other hand, are unlikely to move consistently against gravity\". Therefore, this inference contradicts the passage.\n\nWrong Options:\n\n1) The chicks have some understanding of how gravity works.\n\nThis is a correct inference. The passage 3rd para states that the chicks not only investigated the ball that appeared to work against the pull of gravity, but also approached it first and faster, in addition to spending more time exploring it. It also says that the behaviour shows that the chicks have some understanding—whether conscious or unconscious—of how gravity works. Therefore, this inference is supported by the passage.\n\n2) It's possible that the chicks associate objects that defy gravity with living things.\n\nThis is a correct inference. The passage speculates that the chicks may have an innate predisposition for objects that move against gravity because they are more likely to be associated with living animals. It text also says that going against gravity in a consistent way is associated with animate objects in the ecological world. Therefore, this inference is plausible based on the passage.\n\n4) The chicks are curious and exploratory when they encounter novel objects.\n\nThis is a correct inference. The passage 3rd para describes how the chicks observed and investigated the balls, especially the one that moved against gravity. It also says that they approached it first and faster, and spent more time exploring it. Therefore, this inference reflects the chicks' behaviour as shown by the passage.",
+   "7": "It states that chicks have \"evolutionary predispositions\" or \"priors\" that are built into the brain from birth and guide their decisions before they have any lived experiences. These are also called evolutionary biases, as they are shaped by natural selection and help the chicks survive and adapt to their environment.\n\nWrong Options:\n\n1) Due to their ability to respond to the environmental stimuli.\n\nThe 2nd para implies that chicks do not rely on environmental stimuli to perform relatively complex actions very soon after birth, but rather on their innate impulses. Environmental stimuli may affect their choices later on, but they are not the primary factor for their early actions.\n\n2) Due to their cognitive abilities that trigger their responses.\n\nThe 2nd para suggests that chicks do not have sophisticated cognitive abilities that trigger their responses very soon after birth, but rather simple impulses that are built into the brain from birth. Cognitive abilities may develop over time, but they are not the main reason for their early actions.\n\n4) They build sophisticated abilities depending on their innate propensities.\n\nThe 2nd para indicates that chicks do not build sophisticated abilities very soon after birth, but rather perform relatively complex actions based on their innate propensities. Sophisticated abilities may emerge later on, but they are not the result of their early actions.",
+   "8": "This option directly strengthens the author’s arguments by providing evidence from the experiment itself. The fact that the chicks displayed a preference for objects moving against gravity despite having no prior visual experiences reinforces the idea that this preference is an innate predisposition.\n\nWrong Options:\n\n1) This information is relevant to the experiment's setup but does not directly strengthen the author's arguments about the innate preference for objects moving against gravity.\n\n2) This option supports the author's argument about the difficulty of studying predispositions in human infants. However, the main focus of the passage is on the chick experiment and the implications of its findings.\n\n4) While this option provides a speculative explanation for the preference, the use of the word ‘humans’ makes it incorrect as the passage deals with new born chicks.",
+   "9": "This is the correct answer. The value transformations refer to the changes in the exchange value and use value of commodities that occur when they are bought and sold. Exchange value is the amount of money or other commodities that a commodity can be traded for, while use value is the utility or satisfaction that a commodity provides to its user. For example, when a farmer sells wheat to a baker for money, the exchange value of the wheat changes from its original cost of production to its market price, while the use value of the wheat changes from being a raw material for the farmer to being an ingredient for the baker. The velocity of money does not reflect these value transformations, because it only measures how fast money circulates in the economy, not how much value is created or destroyed in each transaction.\n\nWrong Options:\n\n1) The exchange of material use-values among producers and consumers.\n\nThis is a correct inference, because the velocity of money does reflect the exchange of material use-values among producers and consumers. Material use-values are the physical properties or qualities of commodities that make them useful or desirable for human needs or wants. For example, the use-value of a car is its ability to transport people and goods from one place to another. The velocity of money reflects the exchange of material use-values among producers and consumers, because it measures how often money is used to buy goods and services that have use-value for different agents in the economy. For example, when a consumer buys a car from a producer, money is exchanged for a commodity that has use-value for both parties.\n\n2) The frequency of economic transactions in a given period.\n\nThis is a correct inference, because the velocity of money does reflect the frequency of economic transactions in a given period. Economic transactions are exchanges of goods, services, or money between two or more parties that involve a transfer of ownership or entitlement. For example, when a consumer buys a pizza from a restaurant, an economic transaction takes place that transfers ownership of the pizza from the restaurant to the consumer and entitlement to money from the consumer to the restaurant. The velocity of money reflects the frequency of economic transactions in a given period, because it measures how many times money is used to facilitate such exchanges in an economy. For example, if there are more economic transactions in a given period, then more money will change hands and the velocity of money will be higher.\n\n3) The continuous exchange of matter among individuals in the society.\n\nThis is also a correct inference, because the velocity of money does reflect the continuous exchange of matter among individuals in the society. Refer to the statement in the first para “the velocity of that currency reflects the rapidity with which commodities change their forms”. The velocity of money reflects the continuous exchange of matter among individuals in the society, because it measures how fast money is used to purchase goods and services that consist of matter or involve matter transformation. For example, when a consumer buys gasoline from a gas station, money is exchanged for matter that can be used to power a car engine.",
+   "10": "This is an incorrect inference because the passage states that the general public attribute this retardation to a quantitative deficiency in the circulating medium, but this is not the real cause of the problem. The real cause of the problem is the stagnation in the change of form, and therefore, in the social interchange of matter.\n\nWrong Options:\n\n1) It reduces the market's visibility and availability of money.\n\nThis is a correct inference because the passage states that the general public see money appear and disappear less frequently at the periphery of circulation, which means that money is less visible and available in the market.\n\n2) The flow of money itself cannot account for it.\n\nThis is a correct inference because the passage states that the circulation itself gives no clue to the origin of this stagnation, which means that the flow of money itself cannot explain the currency retardation.\n\n3) It results from the separation of the purchasing and selling operations.\n\nThis is a correct inference because the passage states that the retardation of the currency reflects the separation of these two processes into isolated antithetical phases, which means that the currency retardation results from the separation of the purchasing and selling operations.",
+   "11": "This option does not contradict the scenario when the prices remain constant, because it implies that the demand for money may decrease as more transactions can be facilitated with less money. This may offset the effect of an increase in velocity of currency on the price level. For example, if people use electronic payments, credit cards, or digital currencies more often, they may need less cash or bank deposits to buy goods and services. This means that the quantity of money in circulation may not decrease as much as the velocity of currency increases, and the price level may remain stable.\n\nWrong Options:\n\n1) If the quantity of the circulating medium increases due to an increase in money supply by the central bank, then the price level may not increase proportionally.\n\nThis option contradicts the scenario when the prices remain constant, because it implies that an increase in money supply would increase the price level, unless other factors intervene. This is based on the assumption that the demand for money is relatively stable and depends on the level of income and interest rates. If the central bank increases the money supply by printing more money or buying bonds, then there will be more money chasing the same amount of goods and services, and the price level will rise. The only way this option could be true is if other factors such as inflation expectations, exchange rates, or productivity also change and affect the demand for money or its purchasing power.\n\n3) If both the number of circulating commodities and the velocity of currency decrease due to an economic recession, then the quantity of the circulating medium may not decrease proportionally.\n\nThis option contradicts the scenario when the prices remain constant, because it implies that a decrease in both the number of circulating commodities and the velocity of currency would decrease the price level, unless people hoard money or face liquidity constraints. This is based on the assumption that the supply of money is relatively fixed and depends on the central bank's policy. If there is an economic recession, then there will be less production and trade of goods and services, and less spending and income. This means that both the number of circulating commodities and the velocity of currency will decrease, and less money will be needed to facilitate transactions. The quantity of money in circulation will also decrease, unless people hold more money for precautionary motives or cannot access credit markets. The price level will fall as less money will be chasing fewer goods at a slower speed.\n\n4) If both the number of circulating commodities and the velocity of currency increase due to an economic boom, then the quantity of the circulating medium will increase even more.\n\nThis option contradicts the scenario when the prices remain constant, because it implies that an increase in both the number of circulating commodities and the velocity of currency would increase the price level, unless the supply of money is restricted. This is based on the assumption that the demand for money is relatively elastic and depends on the level of transactions and opportunities. If there is an economic boom, then there will be more production and trade of goods and services, and more spending and income. This means that both the number of circulating commodities and the velocity of currency will increase, and more money will be needed to facilitate transactions. The quantity of money in circulation will also increase, unless the central bank limits the money supply by selling bonds or raising interest rates. The price level will rise as more money will be chasing more goods at a faster speed.",
+   "12": "This is an incorrect inference, because the passage assumes that the quantity of money in circulation is determined by the demand for money, which depends on the sum of the prices to be realized, the number of commodities, and the velocity of currency. The passage does not consider the supply of money or its determinants, such as the central bank's policy or the banking system's behaviour. If the supply of money changes independently of the demand for money, then the quantity of money in circulation will not match the sum of the prices to be realized, and the price level will change accordingly.\n\nWrong Options:\n\n2) The quantity theory of money does not hold in the short run.\n\nThis is a correct inference, because the passage implies that the price level may not be proportional to the quantity of money in circulation due to variations in the other factors, such as the number of commodities and the velocity of currency. The quantity theory of money states that the general price level is proportional to the quantity of money in circulation, assuming that other factors are constant or irrelevant. The passage shows that this assumption does not hold in the short run, as other factors may change and affect the demand for money and its purchasing power.\n\n3) The quantity of money in circulation is relatively stable in the long run.\n\nThis is a correct inference, because the passage suggests that the variations in the other factors may cancel out each other and keep the sum of the prices to be realized constant. This means that the quantity of money in circulation will also remain constant in the long run, as it will match the sum of the prices to be realized. The passage also states that the deviations from the average level of the quantity of money current in any country are much smaller than expected, especially if long periods are considered.\n\n4) There may be periods of excessive perturbations in the quantity of money in circulation.\n\nThis is a correct inference, because the passage acknowledges that there may be periods of excessive perturbations in the quantity of money in circulation due to industrial and commercial crises or fluctuations\n\nin the value of money. These are events that may disrupt the normal functioning of the economy and cause sudden changes in the supply or demand of money, the number of commodities, or the velocity of currency.\n\nThese events may create inflationary or deflationary pressures that affect the price level and the quantity\n\nof money in circulation.",
+   "13": "This option captures the definition of anger, which is that anger is a feeling that seduces one to lose oneself in a rage and to act in ways that are normally prohibited. The passage says that anger offers a holiday from the self and licenses acts ordinarily proscribed, which means the same thing as this option.\n\nWrong Options:\n\n2) Anger is not a feeling that is closely related to irritation, while irritation is a feeling that is inadequately expressed.\n\nThis option is wrong because it states incorrect fact.\n\n3) Irritation is a feeling that expresses one's dissatisfaction with the present situation.\n\nThis option is wrong because it oversimplifies irritation to a feeling of dissatisfaction, while the passage suggests it is more complex and nuanced. The passage says that irritation is anger's meaner little sibling, that it hovers at anger's threshold, and that it knows its repertoire of decisive actions are inappropriate responses to the present situation. These phrases imply that irritation is more than just dissatisfaction. Also, irritation is stated as a feeling which is inadequately expressed.\n\n4) Irritation is an emotion that one may act upon, however anger is a mood that causes one to do terrible deeds.\n\nThis option is wrong because it reverses incorrectly states irritation an emotion that one is permitted to act on, which is contradictory to the passage. The passage says that one is not moved to commit appalling acts due to irritation, nor is one permitted to do so. It also says that there are no crimes of irritation, no clemency for the irate. These phrases suggest that irritation is a feeling that does not lead to drastic actions, but rather to huffs and sighs. On the other hand, the passage says that anger seduces one to lose oneself in a rage and to act in ways that are normally prohibited. These phrases suggest that anger is a feeling that leads to violent and extreme actions.",
+   "14": "Irritation can be a difficult feeling to control, but not impossible to overcome. This is a correct inference. The author states that irritation is inaccessible for reflection, perhaps because the person knows that their feelings are baseless or exaggerated. Perhaps for the same reason, irritation is inadequately expressed. Mostly it is endured, which implies that people supress irritation rather than act upon it.\n\nWrong Options:\n\n1) Irritation can have positive effects on personal relationships\n\nIncorrect. This is a wrong inference because it is contradicted by the text’s statement that “when we are irritable, we do not make it easy for those around us.” This suggests that irritation can have negative effects on personal relationships, such as causing conflict, resentment, or misunderstanding. And there are no specific statement which explain that Irritation can lead to positive effects on personal relationships\n\n3) The author notes that virtually anything can provoke irritation.\n\nThis is a wrong inference because it is not an inference at all, but a direct quotation from the text. The text says: “When one is suitably attuned, virtually anything is liable to provoke it.” An inference is a logical conclusion based on evidence or reasoning, not a restatement of facts.\n\n4) The author suggests that irritation is often a baseless feeling.\n\nThis is a wrong inference because it is an exaggeration of what the text actually says. The text says: “The irate know their claims against the world to be baseless or at least wildly exaggerated.” This implies that irritation can be sometimes baseless or exaggerated, but not always. There may be some valid reasons for feeling irritated, even if they are not proportionate to the feeling.",
+   "15": "The author provided their personal experience to explain how irritation is a feeling that is always looking for causes, even when there may not be a significant reason for it. The author notes that \"irritation is a feeling in search of causes: it goes out into the world, and finds them.\"\n\nWrong Options:\n\n1. Irritation may sometimes be accompanied by a sense of calm: This option is incorrect. The passage doesn't suggest that irritation can sometimes be accompanied by feelings of calm. In fact, the author notes that irritation is an \"empty and tautological feeling\" and that the irritable know that their claims against the world are \"baseless or at least wildly exaggerated.\" The overall tone of the passage is one of frustration and annoyance rather than calmness.\n\n2. Irritation is a feeling that is inaccessible to social reflection: This option is incorrect. The use of the word ‘social’ makes it vague and hence cannot be inferred from the passage.\n\n4. Irritation can sometimes lead to a positive effect on personal relationships: This option is incorrect. While the author's personal experience provides insight into how irritation can be passed between two individuals, the overall tone of the passage suggests that irritation is an unpleasant feeling that can create negative experiences and strained relations.",
+   "16": "This is the correct answer because the passage states that irritation is \"a feeling in search of causes\" and that it \"goes out into the world, and finds them\". This implies that irritation is not necessarily caused by external factors, but rather by the internal state of the person who feels it.\n\nWrong Options:\n\n1) It is caused by both trivial and serious matters\n\nThis is incorrect because the passage does not suggest that irritation is caused by serious matters. It only gives examples of trivial or everyday situations that can provoke irritation, such as phone calls, traffic, or manners. The passage also implies that irritation is not really about the things that trigger it, but rather about the feeling itself.\n\n3) It is concealed by everyday experiences.\n\nThis is incorrect because the passage does not say that everyday experiences conceal irritation. It says that irritation conceals a paradox, which is that it is a feeling that looks for reasons to exist. The passage also suggests that irritation is very noticeable and expressive, as it goes out into the world and finds causes.\n\n4) It is provoked by both actions and inactions\n\nThis is incorrect because the passage does not say that irritation is provoked by inactions. It says that it can be provoked by virtually anything, including actions and inactions. However, this does not mean that inactions are a specific or significant cause of irritation. The passage also implies that irritation is not really provoked by anything, but rather by the feeling itself.",
+   "17": "Solution: 3241.\n\nThe proper sequencing of the order of the sentences is 3-2-4-1. This is because:\n\n- Sentence 3 introduces the topic of the paragraph, which is the anxiety caused by the summer holidays.\n\n- Sentence 2 provides the background information of the narrator's situation, which explains why the summer holidays were tricky for them.\n\n- Sentence 4 shows the contrast between the narrator's mum's desire and the narrator's lack of options for escape.\n\n- Sentence 1. gives an example of how the narrator felt aimless and bored during the summer holidays.",
+   "18": "Solution: 4231.\n\nThe proper sequencing of the order of the sentences is 4-2-3-1.:\n\n4) While people may be able to accept the logic of Sandel and Harden in theory, it would be very hard to organise society if, in practice, people weren’t incentivised by the prospect of a reward for what feels like their efforts.\n\nThe paragraph starts with this sentence, which is a general idea that both Sandel and Harden's theories may be correct in theory but difficult to apply in practice without incentives. This sentence serves as a link between the previous paragraph's discussion and the new ideas introduced in this paragraph.\n\n2) And both authors struggle to offer pragmatic suggestions on how to reduce the fixation on merit.\n\nThis sentence follows up on the previous one, indicating that both Sandel and Harden struggled to provide practical solutions to reduce the fixation on merit. The author introduces the idea that although Sandel and Harden's work is acknowledged and respected, it is not enough to address the problems with the current approach.\n\n3) Harden, writing for a US audience, merely proposes the kind of welfare state common in Europe, which, while obviously preferable, still leaves huge inequalities.\n\nThis sentence discusses Harden's proposed solution to the problem of meritocracy. Harden suggests a welfare state, which would be like those found in Europe, but the author brings up the fact that this kind of welfare state may still leave significant inequalities.\n\n1.) Sandel pushes for a redistribution of status based on civic and moral worth rather than just financial success, which simply changes the definition of merit to one he’s more comfortable with.\n\nThis final sentence talks about Sandel's suggestion for reducing the fixation on merit. Sandel believes that status should be distributed based on civic and moral worth rather than financial success. This sentence ties the ideas together and concludes the paragraph by summarizing Sandel's perspective.",
+   "19": "Solution: 2.\n\nThe synthesis of organic compounds from inorganic substances by various researchers in the early 19th century challenged the prevailing view of Berzelius and paved the way for prebiotic chemistry as a field of study.\n\nThis option is correct because it accurately summarizes the main idea of the passage. It mentions the synthesis of organic compounds from inorganic substances by various researchers, which was the main achievement of the early 19th century. It also mentions how this challenged the view of Berzelius, who dismissed the idea that organic matter could arise from inorganic substances. Finally, it mentions how this paved the way for prebiotic chemistry as a field of study, which was the ultimate outcome of these experiments.\n\nWrong Options:\n\n1. The early 19th century saw the emergence of prebiotic chemistry as a field of study, motivated by the synthesis of organic compounds from inorganic substances by various researchers.\n\nThis option is incorrect because it implies that prebiotic chemistry was already established as a field of study in the early 19th century, and that the researchers were motivated by this goal. However, the passage states that the researchers were not initially interested in prebiotic chemistry, and that their experiments marked the beginning of prebiotic chemistry as a means to better understand the emergence of life.\n\n3. The early 19th century witnessed the synthesis of organic compounds from inorganic substances by various researchers, who were mainly interested in understanding biochemical processes in green plants rather than prebiotic chemistry.\n\nThis option is incorrect because it omits some important details from the passage. It does not mention how the synthesis of organic compounds from inorganic substances challenged the view of Berzelius, which was a significant contribution of the early 1.9th century. It also does not mention how this paved the way for prebiotic chemistry as a field of study, which was the ultimate outcome of these experiments. It only focuses on one aspect of the researchers' motivation, which was to understand biochemical processes in green plants.\n\n4. The synthesis of organic compounds from inorganic substances by various researchers in the early 19th century was inspired by Darwin's warm little pond hypothesis and led to the development of prebiotic chemistry as a field of study.\n\nThis option is incorrect because it contradicts some facts from the passage. It claims that the synthesis of organic compounds from inorganic substances was inspired by Darwin's warm little pond hypothesis, which was a speculation about how life might have originated on Earth. However, the passage states that these syntheses were performed in an attempt to understand biochemical processes in green plants, rather than being considered simulations of Darwin's warm little pond. It also claims that this led to the development of prebiotic chemistry as a field of study, which is too strong a statement. The passage states that these experiments marked the beginning of prebiotic chemistry as a means to better understand the emergence of life, not that they developed it as a field of study.",
+   "20": "Solution: 4.\n\nOption 4 is the correct answer because it provides a clear continuation of the previous sentences that discuss the approval process required to construct a new power grid. It refers to a real-life example of how a transmission line proposed by the largest power company in Arizona was finally approved after 1.8 years of legal battles and hearings, highlighting the substantial time and effort that goes into constructing transmission lines. The sentence adds context to the discussion of the difficulties in creating a new power grid and the subsequent sentence gives more details about the TransWest Express project.\n\nWrong Options:\n\nOption 1. is incorrect because it doesn't introduce a continuation of the discussion from the previous sentences, nor does it fit the context of the paragraph that discusses building a power grid.\n\nOption 2 is also incorrect because it provides more information about building a new power grid, which is already covered in the earlier sentences. It doesn't provide a clear continuation of ideas.\n\nOption 3 is incorrect because it introduces a new topic that does not relate to the paragraph's discussion about building a power grid. The sentence is about infrastructure development in general, whereas the paragraph is specifically about constructing a new power grid.",
+   "21": "Solution: 3214.\n\n3 introduces the context of the paragraph with the MVVM, and the concepts of the View & View Model.\n\n2 follows 3, elaborating the View updates itself based on changes to the View Model. So, 32 is a pair.\n\n1 introduces a new concept of Data binding between the View and the Model.\n\nThis in 4 refers to the “is synchronization”.\n\n1 and 4 are a pair.\n\nThe pair of 14, ideally follows the 32 pair, as the data binding concept explains the binding between the View and the Model. Hence 3214 is the correct order.",
+   "22": "Solution: 2.\n\nMathematics is a beautiful but difficult subject that has evolved from different cultural and religious origins, and has been enhanced by scientific discoveries and logical methods over time.\n\nThis option is the best summary of the passage. It covers the main points of the passage and uses words that are similar in meaning to the original ones. It mentions the beauty and difficulty of mathematics, which are important themes in the passage. It also mentions the different cultural and religious origins of mathematics, such as the ancient cultures that had different ways of counting and calculating based on sacred or mysterious beliefs. It also mentions the scientific discoveries and logical methods that advanced mathematics over time, such as algebra, geometry, calculus, statistics and cryptography.\n\nWrong Options:\n\n1. The development of mathematics was influenced by various factors, such as culture, religion, science and logic, and it involved complex and abstract concepts that are hard to relate to everyday life.\n\nThis option is too vague and does not capture the essence of the passage. It does not mention the beauty or difficulty of mathematics, which are important themes in the passage. It also does not use words that are similar in meaning to the original ones, such as recondite, abstruse, antediluvian, sacrosanct, esoteric, etc. It also does not specify the historical periods or regions where mathematics developed.\n\n3. Different ways of counting and calculating were based on sacred or mysterious beliefs in ancient times, but later mathematics became more logical and scientific, and introduced new concepts and techniques that are hard to understand.\n\nThis option is too focused on the ancient times and does not mention the logic or beauty of mathematics. It only covers part of the passage and does not include the main themes or points. It also does not use words that are similar in meaning to the original ones, such as recondite, abstruse, antediluvian, sacrosanct, esoteric, etc. It also does not specify the historical periods or regions where mathematics developed.\n\n4. Mathematical logic was not a natural outcome of human thinking, but a result of cultural, religious and scientific influences that created new forms of reasoning and proof, and made mathematics more abstract and challenging.\n\nThis option is too narrow and does not mention the cultural and religious factors or the scientific breakthroughs that influenced mathematics. It only covers one aspect of the passage and does not include the main themes or points. It also does not use words that are similar in meaning to the original ones, such as recondite, abstruse, antediluvian, sacrosanct, esoteric, etc. It also does not specify the historical periods or regions where mathematics developed.",
+   "23": "Solution: 3.\n\nOption 3 is correct because it is the example sentence that illustrates how an organism may learn to seek the highest ambient temperature when feeding, depending on the variability of the environment. The sentence fits here because it supports the previous sentence and leads to the next sentence.\n\nWrong Options:\n\nOption 1. is incorrect because it is the introductory sentence of the paragraph, which gives the main idea of how organisms deal with different environmental conditions. The sentence does not fit here because it is too specific and does not introduce the topic of learning.\n\nOption 2 is incorrect because it is the transition sentence that contrasts the previous sentence and introduces the idea of phenotypic plasticity and learning. The sentence does not fit here because it does not explain what phenotypic plasticity is or how it works.\n\nOption 4 is incorrect because it is the concluding sentence of the paragraph, which summarizes the main points and implications of the paragraph. The sentence does not fit here because it does not conclude anything or provide a logical ending to the paragraph.",
+   "24": "Solution: 2.\n\nGlobalization challenges human freedom by enabling bad faith, self-deception, which prevent us from facing our finite existence.\n\nThis option best captures the essence of the passage by mentioning the key concepts of existentialism, such as human freedom, bad faith, self-deception and finite existence. It also relates them to the current context of globalization and its impact on human responsibility.\n\nWrong Options:\n\n1. The dangers of globalization undermine human freedom and responsibility by creating a false sense of reality.\n\nThis option is too vague and does not specify how globalization creates a false sense of reality. It also does not mention the existential themes of the passage, such as bad faith, self-deception and rationalization.\n\n3. Modern age poses a threat to human freedom by using technology to manipulate our choices and actions.\n\nThis option is too narrow and focuses only on technology as the source of the threat to human freedom. It also does not mention the existential themes of the passage, such as bad faith, self-deception and finite existence.\n\n4. Technology creates a condition of existential crisis, where human responsibility is compromised by self-deception and rationalization.\n\nThis option is similar to 3. but uses a different term for technology (technological society). It also does not mention the existential themes of the passage, such as human freedom and finite existence. It also implies that technology is the cause of the existential crisis, rather than a factor that influences it."
+  },
+  "DILR": {
+   "1": "[IMG sf-img-11]\n\nA can have maximum of 76 candies.",
+   "2": "[IMG sf-img-11]\n\nSixty can never be the difference between the number of candies with A and E.",
+   "3": "[IMG sf-img-11]\n\nF or C can have the minimum number of candies.",
+   "4": "[IMG sf-img-11]\n\n25 to 26 will be the appropriate range.",
+   "5": "[IMG sf-img-11]\n\nFour different values (i.e., 12, 28, 36, 42) are possible for C.",
+   "6": "[IMG sf-img-13]\n\nIt is clear from the table that Y got the first prize and S was at the last position.",
+   "7": "[IMG sf-img-13]\n\nRequired ratio = 3 : 2.",
+   "8": "[IMG sf-img-13]\n\nAverage of each of these parameters is as follows:\n\nBalance = 39/11\n\nStrength = 36/11\n\nAgility = 46/11\n\nCoordination = 37/11\n\nHence, the highest average was for Agility.",
+   "9": "[IMG sf-img-13]\n\nThe average score of W is 3.",
+   "10": "[IMG sf-img-13]\n\nIt is clear from the table that P, R, T, U, V, Y, and Z got an average score of 3.5 or more.\nHence, the correct answer is 7.",
+   "11": "[IMG sf-img-15]\n\nRequired number of persons = 65 + 70 = 135.",
+   "12": "[IMG sf-img-15]\n\nRequired number of people = (60 + 40) + (65 + 55) = 220.",
+   "13": "[IMG sf-img-15]\n\nThose men who were between 45 and 49 years of age in 2022 would have been between 37 and 41 years in 2014\nand between 41 and 45 years in 2018.\n\nThe number of men who did not use online banking in 2014 = 125 – 75 = 50\n\nThe number of men who did not use online banking in 2018 = 125 – 95 = 30\n\nHence, required percentage decrease = (50 – 30)/50 × 100 = 40%.",
+   "14": "[IMG sf-img-15]\n\nRequired percentage increase = (125 – 100)/100 × 100 = 25%.",
+   "15": "[IMG sf-img-15]\n\nIn 2014, number of men who did not use online banking = 500 – (90 + 80 + 75 + 65) = 190\n\nIn 2014, number of women who did not use online banking = 500 – (95 + 90 + 80 + 70) = 165\n\nHence, required ratio = 190 : 165 = 38 : 33.",
+   "16": "[IMG sf-img-17]\n\nWe can uniquely determine for Aman, Chatur, Edhas, and Falgu.",
+   "17": "[IMG sf-img-17]\n\nAman choose three languages Hindi, English, and Sanskrit.",
+   "18": "[IMG sf-img-17]\n\nChatur and Falgu did not choose Hindi.",
+   "19": "[IMG sf-img-17]\n\nEdhas and either Bhagat or Daljeet choose German.",
+   "20": "[IMG sf-img-17]\n\nBoth statements I & II are correct."
+  },
+  "QA": {
+   "1": "Let the marked price of 1 kg wheat be Re.1.\n\nThen, cost price of 40 kg wheat = 40 × 0.9 = Rs.36\n\n1 kg wheat was freely offered to him by the wholesaler at the purchase of 20 kg wheat.\n\nNow, cost price of 42 kg wheat = Rs.36\n\nSelling price of 42 kg wheat = Rs.42\n\nHence, required profit percentage = (42 – 36)/36 × 100 = 16.67%.",
+   "2": "[IMG]",
+   "3": "[IMG]",
+   "4": "Total number of integers lying between 1000 and 10000 (excluding 1000 and 10000) is 9 × 10 × 10 × 10 – 1 = 8999.\n\nTotal number of integers without repetition in the same range = 9 × 9 × 8 × 7 = 4536\n\nHence, total number of integers which have at least two-digits repeated is 8999 – 4536 = 4463.",
+   "5": "[IMG]",
+   "6": "Let the number of people be 100.\n\nThen, the total amount raised was Rs. 15,000.\n\nSo 60 people contributed Rs. 12,000.\n\nThe remaining 40 contributed Rs. 3,000.\n\nHence, average contribution of these 40 is Rs. 75.",
+   "7": "[IMG]",
+   "8": "[IMG]",
+   "9": "Number of exchanges within a team = 12 × 8 × 7 = 672\n\nNumber of exchanges between teams = 12 × 11 = 132\n\nHence, total number of chocolate boxes = 672 + 132 = 804.",
+   "10": "[IMG]",
+   "11": "A parallelogram inscribed in a circle has to be a rectangle.\n\nThe diagonal of the rectangle will be the diameter of the circle and is of length 35 cm.\n\nSince one side of the rectangle is 21 cm and diagonal is 35 cm, the adjacent side has to be 28 cm and the area of the\nrectangle is 21 × 28 = 588 sq. cm.",
+   "12": "[IMG]",
+   "13": "[IMG]",
+   "14": "The roots of x^(2) + 4x – N = 0 are distinct and rational if 16 + 4N is a perfect square.\n\nThis is possible if 4N is equal to 0 (or) or any other value, making the sum a perfect square.\n\nThe only condition for x^(2) + 4x + N = 0 to have distinct rational roots is that 16 – 4N is a perfect square. This is valid for\n4N = 0 or any other value, making it a perfect square.\n\nHence, the common value in each case is 0.",
+   "15": "[IMG]",
+   "16": "[IMG]",
+   "17": "[IMG]",
+   "18": "[IMG]",
+   "19": "[IMG]",
+   "20": "[IMG]",
+   "21": "[IMG]",
+   "22": "The equation holds true for all values of x from –7 to +7. This implies there are 15 integral values of x."
+  }
+ },
+ "orig": {
+  "VARC1": 1,
+  "VARC2": 2,
+  "VARC3": 3,
+  "VARC4": 4,
+  "VARC5": 5,
+  "VARC6": 6,
+  "VARC7": 7,
+  "VARC8": 8,
+  "VARC9": 9,
+  "VARC10": 10,
+  "VARC11": 11,
+  "VARC12": 12,
+  "VARC13": 13,
+  "VARC14": 14,
+  "VARC15": 15,
+  "VARC16": 16,
+  "VARC17": 17,
+  "VARC18": 18,
+  "VARC19": 19,
+  "VARC20": 20,
+  "VARC21": 21,
+  "VARC22": 22,
+  "VARC23": 23,
+  "VARC24": 24,
+  "DILR1": 25,
+  "DILR2": 26,
+  "DILR3": 27,
+  "DILR4": 28,
+  "DILR5": 29,
+  "DILR6": 30,
+  "DILR7": 31,
+  "DILR8": 32,
+  "DILR9": 33,
+  "DILR10": 34,
+  "DILR11": 35,
+  "DILR12": 36,
+  "DILR13": 37,
+  "DILR14": 38,
+  "DILR15": 39,
+  "DILR16": 40,
+  "DILR17": 41,
+  "DILR18": 42,
+  "DILR19": 43,
+  "DILR20": 44,
+  "QA1": 45,
+  "QA2": 46,
+  "QA3": 47,
+  "QA4": 48,
+  "QA5": 49,
+  "QA6": 50,
+  "QA7": 51,
+  "QA8": 52,
+  "QA9": 53,
+  "QA10": 54,
+  "QA11": 55,
+  "QA12": 56,
+  "QA13": 57,
+  "QA14": 58,
+  "QA15": 59,
+  "QA16": 60,
+  "QA17": 61,
+  "QA18": 62,
+  "QA19": 63,
+  "QA20": 64,
+  "QA21": 65,
+  "QA22": 66
+ }
+}

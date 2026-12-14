@@ -33,7 +33,7 @@ P.rc(6, "V2", "Inference", "3", "Medium", "Which one is supported?",
  steps(("The line", ev(3, "to the formulation of international agreements ensuring the responsible and sustainable use of extraterrestrial resources")),
        ("Choosing", p("Tricky issues needing agreements among parties: option 3 is true."))) + final("Option 3"),
  "except", [("1", "It ‘transcends’ earthly concerns; not escape."), ("2", "The disputes are analogous, not colonisation itself."), ("4", "No weighing is given.")])
-P.rc(7, "V2", "Strengthen_Weaken", "1", "Easy", "A ‘driving force’ needs people to care.",
+P.rc(7, "V2", "Weaken", "1", "Easy", "A ‘driving force’ needs people to care.",
  steps(("Choosing", p("If most people are indifferent or hostile, it can’t drive culture: option 1."))) + final("Option 1"),
  "weaken", [("2", "Commercial funding doesn’t end curiosity."), ("3", "Inaccessibility doesn’t stop it inspiring."), ("4", "Personal motives fit.")])
 P.rc(8, "V2", "Detail", "4", "Easy", "The first paragraph defines it.",

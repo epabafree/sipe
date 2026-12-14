@@ -12,7 +12,8 @@ def pj(P, qno):
 def ms(P, qno):
     s = P.Q["VARC"][qno]["q"]; i = s.index("Sentence:")
     sent, para = s[i + 9:].strip().split("\n\n", 1)
-    para = re.sub(r"\s*__(\d)__\s*\.?\s*", r" ___(\1)___ ", para).strip()
+    para = re.sub(r"^\s*Paragraph:\s*", "", para)
+    para = re.sub(r"\s*_{2,}\s*(\d)\s*\.?\s*_{2,}\s*\.?\s*", r" ___(\1)___ ", para).strip()
     return f'<p>{P.MS_DIR}</p><p class="quote"><b>Sentence:</b> {sent}</p><p class="quote"><b>Paragraph:</b> {para}</p>'
 
 

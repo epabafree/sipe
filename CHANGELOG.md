@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.50.0
+
+Added Cope Launcher PC 9 and PC 10 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 122 questions and 16 set cards.
+
+- DILR: the gymnastics set ends with every grade in points; the online-banking survey is split into men’s and women’s tables, with each 2022 age group followed back through the years; the language set and the debate-team set show how each placement is forced.
+- DILR: the rail network is redrawn as a map with running times on every link; the dealer-cashback set lists each dealer’s items, revenue and cashback, with the open cases for one dealer.
+- QA: the parallel-lines triangle and the shaded rectangle get redrawn figures; the log chain, the minimum-value expression and the bracketed series are typeset as maths.
+- Missing-sentence cards no longer repeat the “Paragraph:” label, and blanks written as “1.” now show as numbered gaps.
+
 ## v0.49.0
 
 Added Cope Launcher PC 7 and PC 8 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 116 questions and 15 set cards.
