@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.51.0
+
+Added Cope Launcher PC 11 and PC 12 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 118 questions and 17 set cards.
+
+- DILR: the test-prep batch set rules out every batch size but one; the square-table set fixes each side’s total from Ekta’s pair and counts the eight seatings; the production network is redrawn with times on every step.
+- DILR: the kingdoms set works from prime factorisations of the final armies; the aptitude-test set lists every grade split each candidate could have had; the four-centre timetable ends with the complete grid; the coded addition shows both working sums; the radar chart is a table of formal-shoe shares.
+- QA: the trisector triangle, the letter diamond, the pinwheel square and the row of circles get redrawn figures; the log, function and sequence questions that were images are written out in full.
+
 ## v0.50.0
 
 Added Cope Launcher PC 9 and PC 10 (2023) to `06 Papers & Mocks ▸ Cope Launcher ▸ 2023`: 122 questions and 16 set cards.
